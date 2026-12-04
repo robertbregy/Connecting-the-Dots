@@ -1,0 +1,73 @@
+{
+  "observedOn": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://newgtldprogram.icann.org/en/application-rounds/round2/reveal-day-contention-sets.csv",
+      "publicURL": "https://newgtldprogram.icann.org/en/application-rounds/round2/reveal-day-contention-sets.csv",
+      "method": "GET",
+      "requestJSON": null,
+      "publicationOrUpdateAtUTC": null,
+      "retrievedAtUTC": "2026-12-04T21:31:50.318245+00:00",
+      "requestStartedAtUTC": "2026-12-04T21:31:41.820798+00:00",
+      "httpStatus": 200,
+      "rawFile": "data/evidence/round-2026-followup-20261204/reveal-day-contention-sets.csv",
+      "rawBytes": 46481,
+      "rawSHA256": "86f2ebd3764d1f3ea21d5d844cff004e271a443a3431e8ac440da7f72c67e2bf",
+      "publicationDateNote": "No independently stated publication timestamp was located; acquisition is not publication.",
+      "publicationEventDate": "2026-10-07",
+      "previousSource": {
+        "rawFile": "data/evidence/string-confirmation-2026-11-17/live/reveal-day-contention-sets.csv",
+        "rawSHA256": "86f2ebd3764d1f3ea21d5d844cff004e271a443a3431e8ac440da7f72c67e2bf"
+      },
+      "sameBytesAsPreviousObservation": true,
+      "newSubstantiveExport": false
+    },
+    {
+      "url": "https://newgtldprogram.icann.org/en/application-rounds/round2/string-confirmation-contention-sets.csv",
+      "publicURL": "https://newgtldprogram.icann.org/en/application-rounds/round2/string-confirmation-contention-sets.csv",
+      "method": "GET",
+      "requestJSON": null,
+      "publicationOrUpdateAtUTC": null,
+      "retrievedAtUTC": "2026-12-04T21:30:05.552577+00:00",
+      "requestStartedAtUTC": null,
+      "httpStatus": 200,
+      "rawFile": "data/evidence/round-2026-followup-20261204/string-confirmation-contention-sets.csv",
+      "rawBytes": 36820,
+      "rawSHA256": "0c65e67703c57794e3c038607feeae4b9dc8126f4739766737d0066d55d76b4f",
+      "publicationDateNote": "No independently stated publication timestamp was located; acquisition is not publication.",
+      "publicationEventDate": "2026-11-17",
+      "previousSource": {
+        "rawFile": "data/evidence/string-confirmation-2026-11-17/live/string-confirmation-contention-sets.csv",
+        "rawSHA256": "0c65e67703c57794e3c038607feeae4b9dc8126f4739766737d0066d55d76b4f"
+      },
+      "sameBytesAsPreviousObservation": true,
+      "newSubstantiveExport": false
+    }
+  ],
+  "comparisons": [
+    {
+      "source": "reveal-day-contention-sets.csv",
+      "equal_bytes": true,
+      "sha256": "86f2ebd3764d1f3ea21d5d844cff004e271a443a3431e8ac440da7f72c67e2bf",
+      "baseline_sha256": "86f2ebd3764d1f3ea21d5d844cff004e271a443a3431e8ac440da7f72c67e2bf",
+      "rows": 891,
+      "distinct_application_ids": 891,
+      "set_ids": 263,
+      "added_ids": [],
+      "removed_ids": [],
+      "changed_fields_by_id": {}
+    },
+    {
+      "source": "string-confirmation-contention-sets.csv",
+      "equal_bytes": true,
+      "sha256": "0c65e67703c57794e3c038607feeae4b9dc8126f4739766737d0066d55d76b4f",
+      "baseline_sha256": "0c65e67703c57794e3c038607feeae4b9dc8126f4739766737d0066d55d76b4f",
+      "rows": 705,
+      "distinct_application_ids": 705,
+      "set_ids": 226,
+      "added_ids": [],
+      "removed_ids": [],
+      "changed_fields_by_id": {}
+    }
+  ]
+}

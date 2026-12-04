@@ -1,0 +1,39 @@
+{
+  "url": "https://newgtldprogram-aps.icann.org/aps/applications/50362648T-T39052/change-requests",
+  "method": "GET",
+  "request_body": null,
+  "request_headers": {
+    "Accept": "application/json",
+    "User-Agent": "Mozilla/5.0"
+  },
+  "request_started_utc": "2026-12-04T21:32:06.889634+00:00",
+  "publication_timestamp": "2026-12-03T23:30:15.355Z",
+  "publication_timestamp_note": "Set only when explicitly stated by the source. HTTP Date and acquisition time are not publication dates.",
+  "response_status": 200,
+  "response_headers": {
+    "date": "Fri, 04 Dec 2026 21:32:09 GMT",
+    "content-type": "application/json",
+    "server": "envoy",
+    "vary": "origin,access-control-request-method,access-control-request-headers,accept-encoding",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "1; mode=block",
+    "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+    "pragma": "no-cache",
+    "expires": "0",
+    "strict-transport-security": "max-age=31536000 ; includeSubDomains",
+    "x-frame-options": "DENY",
+    "permissions-policy": "geolocation=(),camera=(),display-capture=(),microphone=()",
+    "referrer-policy": "origin-when-cross-origin",
+    "x-ratelimit-limit": "5, 5;w=1",
+    "x-ratelimit-remaining": "3",
+    "x-ratelimit-reset": "1",
+    "x-envoy-upstream-service-time": "151",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+  },
+  "final_url": "https://newgtldprogram-aps.icann.org/aps/applications/50362648T-T39052/change-requests",
+  "completed_at_utc": "2026-12-04T21:32:09.829421+00:00",
+  "bytes": 1267,
+  "sha256": "c3b794efb268a4bc9ef74661e38588255ae07709ddb13282831c295259d00ebe",
+  "local_path": "data/evidence/round-2026-followup-20261204/change-requests/50362648T-T39052.json"
+}

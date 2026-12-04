@@ -108,7 +108,9 @@ async function verifyState(page,language,native){
     confirmedApplications:window.CTD_APS_2026?.contention?.publicConfirmedApplications,
     confirmedSnapshot:window.CTD_APS_2026?.contention?.officialConfirmedSnapshotOn,
     sourceCSV:window.CTD_APS_2026?.sourceCSVFile,
+    exportActive:window.CTD_APS_2026?.counts?.visibleProceedingApplications,
     exportWithdrawn:window.CTD_APS_2026?.counts?.visibleWithdrawnApplications,
+    statisticsActive:window.CTD_APS_2026?.counts?.apsStatisticsActiveApplications,
     statisticsWithdrawn:window.CTD_APS_2026?.counts?.apsStatisticsWithdrawnApplications,
     docWidth:document.documentElement.scrollWidth,viewport:document.documentElement.clientWidth,
     canonical:document.querySelector('link[rel=canonical]')?.href,
@@ -117,15 +119,17 @@ async function verifyState(page,language,native){
    assert.equal(loaded.lang,lang);
    assert.equal(loaded.total,1614);
    assert.equal(loaded.replacement,1169);
-   assert.equal(loaded.exact,222,'Current exact-string groups must use the 27 November export');
-   assert.equal(loaded.exactApplications,650,'Current exact-string applications must exclude later withdrawals');
+   assert.equal(loaded.exact,213,'Current exact-string groups must use the 4 December export');
+   assert.equal(loaded.exactApplications,615,'Current exact-string applications must exclude later withdrawals');
    assert.equal(loaded.contentionClassification,'project-derived-current-exact-primary-string-overlaps');
    assert.equal(loaded.confirmedSets,226,'Official String Confirmation sets must remain separately preserved');
    assert.equal(loaded.confirmedApplications,705,'Official String Confirmation applications must remain separately preserved');
    assert.equal(loaded.confirmedSnapshot,'2026-11-17','Historical contention counts must retain their source date');
-   assert.equal(loaded.sourceCSV,'data/applications_2026_aps_followup_20261127.csv','Atlas must serve the reviewed current export');
-   assert.equal(loaded.exportWithdrawn,61,'Export withdrawal families must retain their own source scope');
-   assert.equal(loaded.statisticsWithdrawn,72,'APS Statistics withdrawals must remain separately sourced');
+   assert.equal(loaded.sourceCSV,'data/applications_2026_aps_followup_20261204.csv','Atlas must serve the reviewed current export');
+   assert.equal(loaded.exportActive,1522,'Export active families must retain their own source scope');
+   assert.equal(loaded.exportWithdrawn,92,'Export withdrawal families must retain their own source scope');
+   assert.equal(loaded.statisticsActive,1523,'APS Statistics active applications must remain separately sourced');
+   assert.equal(loaded.statisticsWithdrawn,92,'APS Statistics withdrawals must remain separately sourced');
    assert.equal(loaded.cards,30);
    assert.equal(loaded.languageLinks,5);
    assert.ok(loaded.canonical.endsWith('/applications/'+lang+'/'));
@@ -135,6 +139,11 @@ async function verifyState(page,language,native){
    await page.waitForTimeout(50);
    assert.equal(await page.locator('.apsCard').count(),1,lang+' ID lookup');
    assert.ok((await page.locator('.apsCard').first().innerText()).includes('lugano'));
+   const lugano=await page.evaluate(()=>{
+    const app=window.CTD_APS_2026.apps.find(item=>item.id==='CDL2651T-T31516');
+    return {status:app.status,stage:app.stage,changeRequest:app.flags.includes('Change Request'),requestIds:app.changeRequestEvidence?.publishedRequestIds,detailsAbsent:app.changeRequestEvidence?.hasFlagButNoPublishedDetails};
+   });
+   assert.deepEqual(lugano,{status:'Active',stage:'String Evaluation Processing',changeRequest:true,requestIds:[],detailsAbsent:true},lang+' .lugano flag must not imply a changed application status or published request details');
    await page.locator('.apsCard summary').first().click();
    const links=await page.locator('.apsCardDetails a[target="_blank"]').evaluateAll(nodes=>nodes.map(n=>n.href));
    assert.ok(links.some(s=>s==='https://newgtldprogram-aps.icann.org/applications/CDL2651T-T31516/summary'));
@@ -142,7 +151,7 @@ async function verifyState(page,language,native){
    assert.ok(links.some(s=>s.endsWith('/CDL2651T-T31516/documents')));
    metrics.linkChecks+=3;metrics.searchChecks++;
    if(width===390){
-    for(const [id,primary] of [['NA2626T-T30508','ace'],['MEI2627T-T58035','maker']]){
+    for(const [id,primary] of [['NA2626T-T30508','ace'],['MEI2627T-T58035','maker'],['A2652T-T59922','operator'],['APEC2611T-T18932','human']]){
      await page.locator('#apsSearch').fill(id);
      const card=page.locator('.apsCard');
      await card.first().waitFor();
@@ -159,7 +168,7 @@ async function verifyState(page,language,native){
    await page.locator('#apsSearch').fill('');
    await page.locator('#apsRole').selectOption('exact');
    let shown=await page.locator('#apsResultCount').innerText();
-   assert.ok(shown.replace(/[^0-9]/g,'').endsWith('650'),'All 650 current active exact-primary matches must be filterable '+lang+': '+shown);
+   assert.ok(shown.replace(/[^0-9]/g,'').endsWith('615'),'All 615 current active exact-primary matches must be filterable '+lang+': '+shown);
    metrics.filterChecks++;
    await page.locator('#apsRole').selectOption('replacement');
    shown=await page.locator('#apsResultCount').innerText();

@@ -29,7 +29,8 @@ KEYS=(
  "languageLabel","themeLabel","breadcrumbLabel","skipToContent",
  "apsAtlasObservedStatusNote","apsAtlasFooter","apsAtlasOpen",
  "apsAtlasSelectedReplacement","apsAtlasStatusActive","apsAtlasStatusWithdrawn",
- "apsAtlasStatusDeactivated","apsAtlasCurrentCSV"
+ "apsAtlasStatusDeactivated","apsAtlasCurrentCSV",
+ "apsAtlasChangeRequest","apsAtlasChangeRequestPending"
 )
 
 def q(x):

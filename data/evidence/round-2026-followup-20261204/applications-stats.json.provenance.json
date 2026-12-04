@@ -1,0 +1,32 @@
+{
+  "url": "https://newgtldprogram-aps.icann.org/aps/applications/stats",
+  "method": "GET",
+  "request_body": null,
+  "acquired_at_utc": "2026-12-04T21:30:00.424015+00:00",
+  "status": 200,
+  "final_url": "https://newgtldprogram-aps.icann.org/aps/applications/stats",
+  "headers": {
+    "date": "Fri, 04 Dec 2026 21:30:00 GMT",
+    "content-type": "application/json",
+    "server": "envoy",
+    "vary": "origin,access-control-request-method,access-control-request-headers,accept-encoding",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "1; mode=block",
+    "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+    "pragma": "no-cache",
+    "expires": "0",
+    "strict-transport-security": "max-age=31536000 ; includeSubDomains",
+    "x-frame-options": "DENY",
+    "permissions-policy": "geolocation=(),camera=(),display-capture=(),microphone=()",
+    "referrer-policy": "origin-when-cross-origin",
+    "x-ratelimit-limit": "5, 5;w=1",
+    "x-ratelimit-remaining": "4",
+    "x-ratelimit-reset": "1",
+    "x-envoy-upstream-service-time": "137",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+  },
+  "byte_count": 3154,
+  "sha256": "8ffc7bda8da9a027b4abeaea4005762a723636b2b0cd958198d2bfb9d095c93c",
+  "path": "applications-stats.json"
+}

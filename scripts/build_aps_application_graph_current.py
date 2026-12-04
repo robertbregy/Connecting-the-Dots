@@ -21,10 +21,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 D = ROOT / "data"
-SOURCE = D / "applications_2026_aps_followup_20261127.csv"
-PROV = D / "applications_2026_aps_followup_20261127_provenance.json"
-PREVIOUS = D / "applications_2026_aps_followup_20261122.csv"
-PREVIOUS_PROV = D / "applications_2026_aps_followup_20261122_provenance.json"
+SOURCE = D / "applications_2026_aps_followup_20261204.csv"
+PROV = D / "applications_2026_aps_followup_20261204_provenance.json"
+PREVIOUS = D / "applications_2026_aps_followup_20261127.csv"
+PREVIOUS_PROV = D / "applications_2026_aps_followup_20261127_provenance.json"
 BASELINE = D / "applications_2026_aps_string_confirmation_20261117.csv"
 BASELINE_PROV = D / "applications_2026_aps_string_confirmation_20261117_provenance.json"
 CONFIRMED_CONTENTION = D / "evidence/string-confirmation-2026-11-17/live/string-confirmation-contention-sets.csv"
@@ -611,7 +611,7 @@ def build():
         or counts["statisticsVsPublicWithdrawnGap"] != gaps["statisticsMinusPublicWithdrawnApplications"]
         or counts["statisticsVsPublicApplicationFamilyGap"] != gaps["statisticsMinusPublicFamilies"]
         or gaps["causalExplanation"] is not None
-        or gaps["additionalWithdrawnApplicationIds"] is not None
+        or gaps["additionalWithdrawnApplicationIds"] != ([] if counts["statisticsVsPublicWithdrawnGap"] == 0 else None)
     ):
         raise ValueError("The documented cross-source discrepancy changed or acquired an unsupported attribution")
 
@@ -711,7 +711,7 @@ def build():
         },
         "coverage": {
             "APSListing": True,
-            "applicationSummaryPages": "42 newly withdrawn applications corroborated against individually archived official summaries; all other summaries linked",
+            "applicationSummaryPages": str(len(summaries_by_record)) + " newly withdrawn applications corroborated against individually archived official summaries; earlier corroboration remains in the dated archives and all summaries are linked",
             "archivedWithdrawalSummaryCount": len(summaries_by_record),
             "archivedChangeRequestApplicationFamilies": len(requests_by_family),
             "questionnairePDFsDownloaded": False,
@@ -756,7 +756,7 @@ def build():
         },
         "limitations": [
             "The public listing excludes WDO2627T-T45217. Its separately published notice is dated 7 October; that notice does not establish its current internal state or reconcile the current withdrawal discrepancy.",
-            "The current public export is acquired on 27 November 2026; its publication timestamp is not stated. APS Statistics has its own publication and acquisition timestamps. The public export contains 61 Withdrawn application families while Statistics declares 72; no eleven additional IDs or causal reconciliation are inferred.",
+            "The current public export was acquired on 4 December 2026; its publication timestamp is not stated. APS Statistics has its own publication and acquisition timestamps. Both sources count 92 Withdrawn applications, while Statistics contains one more total and Active application than the export. No unverified identity or cause is assigned to that gap.",
             "The official String Confirmation contention CSV remains frozen at 226 sets / 705 application rows. Current exact-primary overlaps are project-derived from visible Active records and are not a new official contention determination.",
             "A -R record is linked to a stable base Application ID; a selected replacement remains the effective string if its status subsequently becomes Withdrawn.",
             "13 variant links are string relationships, not additional applications.",

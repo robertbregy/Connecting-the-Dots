@@ -116,13 +116,13 @@ def derive_counts(root: Path) -> dict:
     assert file_digest(root, graph["sourceCSVFile"]) == current_provenance["normalizedCSVSHA256"]
     assert graph_manifest["sourceSha256"] == current_provenance["normalizedCSVSHA256"]
     counts = graph_manifest["counts"]
-    assert counts["visibleProceedingApplications"] == 1553
-    assert counts["visibleWithdrawnApplications"] == 61
+    assert counts["visibleProceedingApplications"] == 1522
+    assert counts["visibleWithdrawnApplications"] == 92
     assert counts["selectedReplacementRecords"] == 152
-    assert counts["proceedingNewPrimaryApplications"] == 1547
-    assert counts["newPrimaryStrings"] == 1119
-    assert counts["derivedExactPrimaryMatchGroups"] == 222
-    assert counts["applicationsInExactPrimaryMatches"] == 650
+    assert counts["proceedingNewPrimaryApplications"] == 1516
+    assert counts["newPrimaryStrings"] == 1114
+    assert counts["derivedExactPrimaryMatchGroups"] == 213
+    assert counts["applicationsInExactPrimaryMatches"] == 615
     assert counts["officialConfirmedContentionSets"] == 226
     assert counts["officialConfirmedContentionApplications"] == 705
     assert counts["unresolvedAnnouncementPublicationGap"] == 0
@@ -291,9 +291,9 @@ def build_catalog(root: Path = ROOT, discovery_manifest: dict | None = None) -> 
             note="The original announcement/public-file discrepancy was resolved by ICANN's corrected announcement, observed on 22 November. The frozen CSV and its original acquisition notes are unchanged; see the separately dated follow-up evidence.",
         ),
         dataset(
-            "aps-current-followup-listing", "ICANN APS public listing · 27 November follow-up", current_graph["sourceCSVFile"],
+            "aps-current-followup-listing", "ICANN APS public listing · 4 December follow-up", current_graph["sourceCSVFile"],
             "APS listing row", counts["aps2026Current"]["publicListingRows"],
-            "Separately captured current public listing; 42 application families changed from Active to Withdrawn since the 22 November observation. Thirty-six Change Request label rows changed across 34 application families.",
+            "Separately captured current public listing; 31 application families changed from Active to Withdrawn since the 27 November observation. Change Request flags changed on 172 rows across 99 application families; five Comments flags also changed. A flag does not identify the request contents or an application outcome.",
             current_graph["sourceProvenanceFile"], current_aps_provenance["retrievedAtUTC"], layer="source-records",
             sourceUrl=current_aps_provenance["sourceExportURL"],
             note="Current active exact-string overlaps are project derivations. The official 17 November contention CSV remains independently dated at 226 sets / 705 applications; withdrawn families remain in the listing.",

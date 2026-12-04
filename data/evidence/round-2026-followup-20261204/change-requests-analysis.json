@@ -1,0 +1,3103 @@
+{
+  "classification": "Elaborazione sui dati ufficiali APS; non totali dichiarati da ICANN",
+  "scope": "99 famiglie con label Change Request FALSE→TRUE fra export del 27 novembre e acquisizione del 4 dicembre; 172 righe includendo i record -R",
+  "base_application_ids_requested": 99,
+  "successful_responses": 99,
+  "application_families_with_published_request_details": 93,
+  "application_families_with_flag_but_empty_request_list": [
+    "CCS2640T-T56644",
+    "CDL2651T-T31516",
+    "DTL2673T-T54519",
+    "KCL2693T-T23960",
+    "KCL2693T-T31879",
+    "RC2658T-T44326"
+  ],
+  "unique_change_request_ids": 15,
+  "published_change_request_entries": 93,
+  "request_type_counts": {
+    "organizationChangeRequest": 1,
+    "applicationChangeRequest": 9,
+    "financialChangeRequest": 4,
+    "stakeholderChangeRequest": 1
+  },
+  "approval_date_range": {
+    "earliest": "2026-11-30T18:29:43.320Z",
+    "latest": "2026-12-03T13:47:22.410Z"
+  },
+  "public_question_counts": {
+    "10": 1,
+    "15": 1,
+    "104": 1
+  },
+  "textual_original_final_differences": [
+    {
+      "application_id": "50362648T-T39052",
+      "change_request_id": "CR-50362648T-001",
+      "approval_date": "2026-12-03T13:47:22.410Z",
+      "question_text": "AGB Q10. Website URL",
+      "original_response": "https://www.jt.com/",
+      "final_response": "https://www.jbs.co.jp/",
+      "responses_equal": false
+    },
+    {
+      "application_id": "50362648T-T39052",
+      "change_request_id": "CR-50362648T-001",
+      "approval_date": "2026-12-03T13:47:22.410Z",
+      "question_text": "AGB Q15. Stock Symbol",
+      "original_response": "2914",
+      "final_response": "5036",
+      "responses_equal": false
+    },
+    {
+      "application_id": "NA2646T-T24210",
+      "change_request_id": "CR-NA2646T-Org ID-001",
+      "approval_date": "2026-12-02T13:43:44.640Z",
+      "question_text": "AGB 104. List all directors of the applying entity.",
+      "original_response": "Louis Houle, Claude Ménard",
+      "final_response": "Normand Fortier, Louis-Philippe Bourgeois, Alain Lupien, Louis Houle, Claude Ménard",
+      "responses_equal": false
+    }
+  ],
+  "document_metadata_comparisons": [],
+  "applications": [
+    {
+      "application_id": "50362648T-T39052",
+      "primary_string": {
+        "aLabel": "jbs",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/50362648T-T39052/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/50362648T-T39052/change-requests",
+      "last_published_at": "2026-12-03T23:30:15.355Z",
+      "acquired_at": "2026-12-04T21:32:09.829421+00:00",
+      "source_sha256": "c3b794efb268a4bc9ef74661e38588255ae07709ddb13282831c295259d00ebe",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/50362648T-T39052.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-50362648T-001",
+          "type": "organizationChangeRequest",
+          "approval_date": "2026-12-03T13:47:22.410Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving an organization change request submitted by the applicant. Updates were made to the following organization question response(s): \n • Updated public questions: AGB Q10 and AGB Q15.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": [
+            {
+              "question_text": "AGB Q10. Website URL",
+              "original_response": "https://www.jt.com/",
+              "final_response": "https://www.jbs.co.jp/",
+              "responses_equal": false
+            },
+            {
+              "question_text": "AGB Q15. Stock Symbol",
+              "original_response": "2914",
+              "final_response": "5036",
+              "responses_equal": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "application_id": "AP2691T-T42689",
+      "primary_string": {
+        "aLabel": "anthropic",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/AP2691T-T42689/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/AP2691T-T42689/change-requests",
+      "last_published_at": "2026-12-02T23:30:39.943Z",
+      "acquired_at": "2026-12-04T21:32:09.776115+00:00",
+      "source_sha256": "968e1aef1715b6433a1cfeb7e2959974dc8132412ad8da1352ac74acc719be5b",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/AP2691T-T42689.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-AP2691T-T42689-001",
+          "type": "applicationChangeRequest",
+          "approval_date": "2026-12-01T18:14:06.760Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this application were made as a result of ICANN approving an application change request submitted by the applicant. Updates were made to the following application question response(s): \n • Updated confidential questions: AGB Q.176.3.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "AP2691T-T50608",
+      "primary_string": {
+        "aLabel": "claude",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/AP2691T-T50608/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/AP2691T-T50608/change-requests",
+      "last_published_at": "2026-12-02T23:30:38.765Z",
+      "acquired_at": "2026-12-04T21:32:13.177497+00:00",
+      "source_sha256": "9522df0d6a4ab0846504d10e40714d4c8d335f8139609bf9b8289df8e6f5d5d5",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/AP2691T-T50608.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-AP2691T-T50608-001",
+          "type": "applicationChangeRequest",
+          "approval_date": "2026-12-01T18:29:04.570Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this application were made as a result of ICANN approving an application change request submitted by the applicant. Updates were made to the following application question response(s): \n • Updated confidential questions: AGB Q.176.3.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "ARSI2666T-T15666",
+      "primary_string": {
+        "aLabel": "leo",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/ARSI2666T-T15666/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/ARSI2666T-T15666/change-requests",
+      "last_published_at": "2026-12-02T23:30:24.926Z",
+      "acquired_at": "2026-12-04T21:32:12.983093+00:00",
+      "source_sha256": "c250b6cbfcf699247de058d19e509f82b777dc874b6c6a139511586ad6486e45",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/ARSI2666T-T15666.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-ARSI2666T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-12-02T13:52:16.280Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "ARSI2666T-T50233",
+      "primary_string": {
+        "aLabel": "alexa",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/ARSI2666T-T50233/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/ARSI2666T-T50233/change-requests",
+      "last_published_at": "2026-12-02T23:30:24.280Z",
+      "acquired_at": "2026-12-04T21:32:12.981052+00:00",
+      "source_sha256": "7453096d33c0d54d3026362f31ca10d3664fa6aa397e40552f28430118b5b3da",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/ARSI2666T-T50233.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-ARSI2666T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-12-02T13:52:16.280Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "ARSI2666T-T58152",
+      "primary_string": {
+        "aLabel": "echo",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/ARSI2666T-T58152/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/ARSI2666T-T58152/change-requests",
+      "last_published_at": "2026-12-02T23:30:24.921Z",
+      "acquired_at": "2026-12-04T21:32:16.337627+00:00",
+      "source_sha256": "49856e3c79ed1a4630e983fa1a40aaac2312042a56c72ddab568de9b5d1d9b2e",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/ARSI2666T-T58152.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-ARSI2666T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-12-02T13:52:16.280Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "ARSI2666T-T66071",
+      "primary_string": {
+        "aLabel": "eero",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/ARSI2666T-T66071/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/ARSI2666T-T66071/change-requests",
+      "last_published_at": "2026-12-02T23:30:23.516Z",
+      "acquired_at": "2026-12-04T21:32:16.332033+00:00",
+      "source_sha256": "0c8aad27f3fbf984fa01b6863f194cd2cbfa28034a556a38dd5d4a86e43ffddf",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/ARSI2666T-T66071.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-ARSI2666T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-12-02T13:52:16.280Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "ARSI2666T-T73990",
+      "primary_string": {
+        "aLabel": "ring",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/ARSI2666T-T73990/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/ARSI2666T-T73990/change-requests",
+      "last_published_at": "2026-12-02T23:30:24.321Z",
+      "acquired_at": "2026-12-04T21:32:16.340512+00:00",
+      "source_sha256": "a50c6220db6dbfd7cab58efbedd8c2e89c1069782fc1fa4c95c49a4291ba3913",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/ARSI2666T-T73990.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-ARSI2666T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-12-02T13:52:16.280Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "ARSI2666T-T81909",
+      "primary_string": {
+        "aLabel": "twitch",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/ARSI2666T-T81909/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/ARSI2666T-T81909/change-requests",
+      "last_published_at": "2026-12-02T23:30:24.371Z",
+      "acquired_at": "2026-12-04T21:32:20.185571+00:00",
+      "source_sha256": "037fe5c53a8ec25d8fff87964c948b09ce31cc70078296b58ceea36a7675b988",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/ARSI2666T-T81909.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-ARSI2666T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-12-02T13:52:16.280Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "ARSI2666T-T89828",
+      "primary_string": {
+        "aLabel": "kuiper",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/ARSI2666T-T89828/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/ARSI2666T-T89828/change-requests",
+      "last_published_at": "2026-12-02T23:30:24.392Z",
+      "acquired_at": "2026-12-04T21:32:20.179103+00:00",
+      "source_sha256": "4f1257f822a5e6014ba081f67a4384435c8ba20502cd67a6a4285a26feb3ebec",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/ARSI2666T-T89828.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-ARSI2666T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-12-02T13:52:16.280Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "ARSI2666T-T97747",
+      "primary_string": {
+        "aLabel": "kgs",
+        "uLabel": ""
+      },
+      "application_status": "Withdrawn",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/ARSI2666T-T97747/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/ARSI2666T-T97747/change-requests",
+      "last_published_at": "2026-12-02T23:30:24.892Z",
+      "acquired_at": "2026-12-04T21:32:20.270419+00:00",
+      "source_sha256": "7d373befa3416b9daab555c2b1efca76c02b560a0b9899ff3787dae931d0eec2",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/ARSI2666T-T97747.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-ARSI2666T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-12-02T13:52:16.280Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "BDGC2627T-T17686",
+      "primary_string": {
+        "aLabel": "beijing",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/BDGC2627T-T17686/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/BDGC2627T-T17686/change-requests",
+      "last_published_at": "2026-11-30T23:30:29.518Z",
+      "acquired_at": "2026-12-04T21:32:23.970761+00:00",
+      "source_sha256": "4126c91d02472bf55e093df4118970e6bc3c3b7b6baba7b4afe718fec226a9be",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/BDGC2627T-T17686.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-BDGC2627T-T17686-001",
+          "type": "applicationChangeRequest",
+          "approval_date": "2026-11-30T21:42:09.860Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this application were made as a result of ICANN approving an application change request submitted by the applicant. Updates were made to the following application question response(s): \n • Updated confidential questions: AGB Q161.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "CCS2640T-T19940",
+      "primary_string": {
+        "aLabel": "aio",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/CCS2640T-T19940/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/CCS2640T-T19940/change-requests",
+      "last_published_at": "2026-11-30T23:32:11.122Z",
+      "acquired_at": "2026-12-04T21:32:23.832315+00:00",
+      "source_sha256": "79eb57e8a8e09ae3eced10742041c9dd38a3f9d044cbfc05b449996248a20d6e",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/CCS2640T-T19940.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-CCS2640T-T19940-001",
+          "type": "applicationChangeRequest",
+          "approval_date": "2026-11-30T18:29:43.320Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this application were made as a result of ICANN approving an application change request submitted by the applicant. Updates were made to the following application question response(s): \n • Updated confidential questions: AGB Q.176.1, AGB Q.176.2, AGB Q.176.3, AGB Q177.1, and AGB Q177.2.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "CCS2640T-T40806",
+      "primary_string": {
+        "aLabel": "only",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/CCS2640T-T40806/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/CCS2640T-T40806/change-requests",
+      "last_published_at": "2026-11-30T23:32:17.425Z",
+      "acquired_at": "2026-12-04T21:32:23.845857+00:00",
+      "source_sha256": "ddfee80abb6a5562abb0d99cf9b0cf3d974653e0a2e32cbe91eaffa561479aa4",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/CCS2640T-T40806.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-CCS2640T-T40806-001",
+          "type": "applicationChangeRequest",
+          "approval_date": "2026-11-30T20:08:20.830Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this application were made as a result of ICANN approving an application change request submitted by the applicant. Updates were made to the following application question response(s): \n • Updated confidential questions: AGB Q.176.1, AGB Q.176.2, AGB Q.176.3, AGB Q177.1, and AGB Q177.2.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "CCS2640T-T56644",
+      "primary_string": {
+        "aLabel": "connect",
+        "uLabel": ""
+      },
+      "application_status": "Deactivated",
+      "application_processing_stage": "Pre-Evaluation Processing",
+      "has_change_requests": false,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/CCS2640T-T56644/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/CCS2640T-T56644/change-requests",
+      "last_published_at": "2026-11-17T16:51:25.099Z",
+      "acquired_at": "2026-12-04T21:32:26.989743+00:00",
+      "source_sha256": "ed1b43adae84eb205747ec675962f55714ff253d95bc5cd2631338d1cacfc6c6",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/CCS2640T-T56644.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "FALSE",
+      "change_requests": []
+    },
+    {
+      "application_id": "CCS2640T-T83292",
+      "primary_string": {
+        "aLabel": "uwu",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/CCS2640T-T83292/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/CCS2640T-T83292/change-requests",
+      "last_published_at": "2026-11-30T23:32:11.435Z",
+      "acquired_at": "2026-12-04T21:32:26.971636+00:00",
+      "source_sha256": "e20811bcd4600c8ec0046905ac38c96807084a843281ead212464b5fc59435ff",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/CCS2640T-T83292.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-CCS2640T-T83292-001",
+          "type": "applicationChangeRequest",
+          "approval_date": "2026-11-30T21:41:20.410Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this application were made as a result of ICANN approving an application change request submitted by the applicant. Updates were made to the following application question response(s): \n • Updated confidential questions: AGB Q.176.1, AGB Q.176.2, AGB Q.176.3, AGB Q.176.4, AGB Q177.1, and AGB Q177.2.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "CCS2640T-T97997",
+      "primary_string": {
+        "aLabel": "cams",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/CCS2640T-T97997/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/CCS2640T-T97997/change-requests",
+      "last_published_at": "2026-11-30T23:32:29.820Z",
+      "acquired_at": "2026-12-04T21:32:26.980235+00:00",
+      "source_sha256": "ff68d1e855e2659659208586e007b0c50f1419d378e529f37c4f90407655655e",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/CCS2640T-T97997.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-CCS2640T-T97997-001",
+          "type": "applicationChangeRequest",
+          "approval_date": "2026-11-30T20:39:30.370Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this application were made as a result of ICANN approving an application change request submitted by the applicant. Updates were made to the following application question response(s): \n • Updated confidential questions: AGB Q.176.1, AGB Q.176.2, AGB Q.176.3, AGB Q177.1, and AGB Q177.2.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "CDL2651T-T31516",
+      "primary_string": {
+        "aLabel": "lugano",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/CDL2651T-T31516/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/CDL2651T-T31516/change-requests",
+      "last_published_at": "2026-11-30T23:30:08.918Z",
+      "acquired_at": "2026-12-04T21:30:42.887668+00:00",
+      "source_sha256": "7377d3d5ea09ccb85a5bb4e3e9143791b413d736c48e9d282dde4810f851b627",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/CDL2651T-T31516.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": []
+    },
+    {
+      "application_id": "DTL2673T-T54519",
+      "primary_string": {
+        "aLabel": "trump",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/DTL2673T-T54519/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/DTL2673T-T54519/change-requests",
+      "last_published_at": "2026-12-02T23:30:08.875Z",
+      "acquired_at": "2026-12-04T21:32:31.345535+00:00",
+      "source_sha256": "2ce2b056952d2da0ead0664c7da5f3142440c1cbe25772ede8d9b778e78fdd66",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/DTL2673T-T54519.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": []
+    },
+    {
+      "application_id": "IG2663T-T46205",
+      "primary_string": {
+        "aLabel": "con",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IG2663T-T46205/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IG2663T-T46205/change-requests",
+      "last_published_at": "2026-11-30T23:33:03.759Z",
+      "acquired_at": "2026-12-04T21:32:31.397374+00:00",
+      "source_sha256": "0e30c64abf7a8999452dd790215f73808020aa07cda4e0946a46919ebc0bbbd0",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IG2663T-T46205.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IG2663T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:45:56.600Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IG2663T-T85800",
+      "primary_string": {
+        "aLabel": "official",
+        "uLabel": ""
+      },
+      "application_status": "Deactivated",
+      "application_processing_stage": "Pre-Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IG2663T-T85800/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IG2663T-T85800/change-requests",
+      "last_published_at": "2026-11-30T23:33:05.907Z",
+      "acquired_at": "2026-12-04T21:32:31.504733+00:00",
+      "source_sha256": "c14337d90f1f05fae46577543a2092dead6d43e32f351852f6cdae496659d96e",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IG2663T-T85800.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IG2663T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:45:56.600Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T15412",
+      "primary_string": {
+        "aLabel": "brand",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T15412/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T15412/change-requests",
+      "last_published_at": "2026-11-30T23:32:51.503Z",
+      "acquired_at": "2026-12-04T21:32:34.808529+00:00",
+      "source_sha256": "3323d94413d93db824583076def4432d1465ebe5a4235793df988ca17b186c27",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T15412.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T16795",
+      "primary_string": {
+        "aLabel": "url",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T16795/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T16795/change-requests",
+      "last_published_at": "2026-11-30T23:32:49.418Z",
+      "acquired_at": "2026-12-04T21:32:34.817815+00:00",
+      "source_sha256": "ed0f1eaf4dc5e7e3a51feeaf74212e16e935a9b113786fed9599a2b439bafdac",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T16795.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T18569",
+      "primary_string": {
+        "aLabel": "pal",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T18569/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T18569/change-requests",
+      "last_published_at": "2026-11-30T23:30:09.543Z",
+      "acquired_at": "2026-12-04T21:32:34.810983+00:00",
+      "source_sha256": "c6fc2489ef837553fb9ae5f5910b420d4f21d65f4b0976a62929d96b5af19faf",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T18569.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T20440",
+      "primary_string": {
+        "aLabel": "files",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T20440/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T20440/change-requests",
+      "last_published_at": "2026-11-30T23:32:46.982Z",
+      "acquired_at": "2026-12-04T21:32:38.197046+00:00",
+      "source_sha256": "3a9da5fe025516f308185f1e2e7e6e8f480ba8905aacad4d8fdf346d31513577",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T20440.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T24714",
+      "primary_string": {
+        "aLabel": "vibe",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T24714/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T24714/change-requests",
+      "last_published_at": "2026-11-30T23:32:47.312Z",
+      "acquired_at": "2026-12-04T21:32:38.202406+00:00",
+      "source_sha256": "ab05c98962f12fa44cb45ae56b9a07b7ee927a3b6f50e3be131d83079155161b",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T24714.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T25468",
+      "primary_string": {
+        "aLabel": "platform",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T25468/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T25468/change-requests",
+      "last_published_at": "2026-11-30T23:32:47.297Z",
+      "acquired_at": "2026-12-04T21:32:38.201247+00:00",
+      "source_sha256": "91298a7fd27876d192d8ffa30e3c01545eee7bb47365d55da9dc0ee9b58be908",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T25468.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T26488",
+      "primary_string": {
+        "aLabel": "product",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T26488/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T26488/change-requests",
+      "last_published_at": "2026-11-30T23:30:13.721Z",
+      "acquired_at": "2026-12-04T21:32:42.318028+00:00",
+      "source_sha256": "c4f722d2ac71dd4969c979b89402315f00200884b5829e252e55381677616833",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T26488.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T28109",
+      "primary_string": {
+        "aLabel": "find",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T28109/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T28109/change-requests",
+      "last_published_at": "2026-11-30T23:32:26.862Z",
+      "acquired_at": "2026-12-04T21:32:42.172464+00:00",
+      "source_sha256": "76656dc5671f172680a19cab6b6dca7688c7552c037ff590db9a73c6056ac03f",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T28109.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T28359",
+      "primary_string": {
+        "aLabel": "forms",
+        "uLabel": ""
+      },
+      "application_status": "Deactivated",
+      "application_processing_stage": "Pre-Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T28359/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T28359/change-requests",
+      "last_published_at": "2026-11-30T23:32:51.510Z",
+      "acquired_at": "2026-12-04T21:32:42.155078+00:00",
+      "source_sha256": "724b29914f09bb799062b60d7c54c1969883b2a579a8b86e4bc057beeec8c360",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T28359.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T31250",
+      "primary_string": {
+        "aLabel": "corporation",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T31250/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T31250/change-requests",
+      "last_published_at": "2026-11-30T23:32:51.803Z",
+      "acquired_at": "2026-12-04T21:32:45.409416+00:00",
+      "source_sha256": "20fe44cd2da6abff7135888dce9c33a959d4b85497a8eec2004a24388bb17f0e",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T31250.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T32633",
+      "primary_string": {
+        "aLabel": "vid",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T32633/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T32633/change-requests",
+      "last_published_at": "2026-11-30T23:32:42.529Z",
+      "acquired_at": "2026-12-04T21:32:45.498475+00:00",
+      "source_sha256": "e8c57b9bd24acc8168b8fa7142625990f56a1a984a2fc0c476405a178cbd8d6e",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T32633.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T33387",
+      "primary_string": {
+        "aLabel": "pod",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T33387/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T33387/change-requests",
+      "last_published_at": "2026-11-30T23:32:51.488Z",
+      "acquired_at": "2026-12-04T21:32:45.376960+00:00",
+      "source_sha256": "dd7120ae676edeaef2767b8a9de0d0ebb1f1c7943859134fb5c08a1f0736191b",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T33387.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T33645",
+      "primary_string": {
+        "aLabel": "mind",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T33645/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T33645/change-requests",
+      "last_published_at": "2026-11-30T23:31:05.215Z",
+      "acquired_at": "2026-12-04T21:32:48.562823+00:00",
+      "source_sha256": "3efd20721713819b79f3676865731dc7cf684da4ad2ec1eed9bc4a65835ec8c9",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T33645.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T34407",
+      "primary_string": {
+        "aLabel": "account",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T34407/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T34407/change-requests",
+      "last_published_at": "2026-11-30T23:30:13.999Z",
+      "acquired_at": "2026-12-04T21:32:48.577340+00:00",
+      "source_sha256": "d1fea140b02c392c1b935a3915a4e45dba1dc1a599b6456632c1ed3783380c27",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T34407.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T36028",
+      "primary_string": {
+        "aLabel": "stupid",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T36028/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T36028/change-requests",
+      "last_published_at": "2026-11-30T23:32:26.107Z",
+      "acquired_at": "2026-12-04T21:32:48.655204+00:00",
+      "source_sha256": "337693684fbd79cae4b529177e2ee0655f47d88025f21f7ac1801c56732e9980",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T36028.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T36278",
+      "primary_string": {
+        "aLabel": "get",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T36278/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T36278/change-requests",
+      "last_published_at": "2026-11-30T23:32:42.814Z",
+      "acquired_at": "2026-12-04T21:32:51.822889+00:00",
+      "source_sha256": "894c07964dd52f704df9aa867fac2e9dc1029d57bd51a0452b8db0113d533019",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T36278.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T39169",
+      "primary_string": {
+        "aLabel": "cast",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T39169/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T39169/change-requests",
+      "last_published_at": "2026-11-30T23:32:43.255Z",
+      "acquired_at": "2026-12-04T21:32:51.823573+00:00",
+      "source_sha256": "daf7e6f8ccf13b8b3bc5639ae9c0888bb20e1ed9e2576ec9060a8abefa7c5ebe",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T39169.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T40552",
+      "primary_string": {
+        "aLabel": "visit",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T40552/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T40552/change-requests",
+      "last_published_at": "2026-11-30T23:32:51.547Z",
+      "acquired_at": "2026-12-04T21:32:51.929999+00:00",
+      "source_sha256": "596e969ee7aefc7a581173f85efd0cd5701ae787f575411ce4e5cc894de52dc5",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T40552.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T41306",
+      "primary_string": {
+        "aLabel": "profile",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T41306/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T41306/change-requests",
+      "last_published_at": "2026-11-30T23:32:47.279Z",
+      "acquired_at": "2026-12-04T21:32:55.104465+00:00",
+      "source_sha256": "6fe2dd1137247f063bbbab6fd2a45093216140bfdeb453e0a6d76f38aec2e246",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T41306.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T41564",
+      "primary_string": {
+        "aLabel": "portal",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T41564/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T41564/change-requests",
+      "last_published_at": "2026-11-30T23:31:41.741Z",
+      "acquired_at": "2026-12-04T21:32:55.241227+00:00",
+      "source_sha256": "5aa4fc8d9ac7392ec1e4f8aaa272955c936b2fa683c8a86566d8e9b3765b0388",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T41564.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T44197",
+      "primary_string": {
+        "aLabel": "good",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T44197/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T44197/change-requests",
+      "last_published_at": "2026-11-30T23:32:51.533Z",
+      "acquired_at": "2026-12-04T21:32:55.094655+00:00",
+      "source_sha256": "7b503ef793bae1fc98ae9bff97eff9317a416ea1abae1593ce22a4b2a4a3b9ae",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T44197.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T44455",
+      "primary_string": {
+        "aLabel": "cart",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T44455/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T44455/change-requests",
+      "last_published_at": "2026-11-30T23:31:05.267Z",
+      "acquired_at": "2026-12-04T21:32:59.276823+00:00",
+      "source_sha256": "d43da4d9dba2b9806c3e1ad8dbc13fec7782c4974b597f371184f3a75270db3f",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T44455.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T47088",
+      "primary_string": {
+        "aLabel": "create",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T47088/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T47088/change-requests",
+      "last_published_at": "2026-11-30T23:32:51.501Z",
+      "acquired_at": "2026-12-04T21:32:59.393007+00:00",
+      "source_sha256": "cb4b29234c7bfded0fbbf9f49a64690e9ef7c2a16aca42491b0cf81358935873",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T47088.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T48471",
+      "primary_string": {
+        "aLabel": "wallet",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T48471/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T48471/change-requests",
+      "last_published_at": "2026-11-30T23:32:42.428Z",
+      "acquired_at": "2026-12-04T21:32:59.275202+00:00",
+      "source_sha256": "5b1800aae6af84521e4a8a0c56d79c84be99c2522fdddcf18c90befbfb6889b5",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T48471.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T49225",
+      "primary_string": {
+        "aLabel": "robot",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T49225/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T49225/change-requests",
+      "last_published_at": "2026-11-30T23:32:51.494Z",
+      "acquired_at": "2026-12-04T21:33:02.551222+00:00",
+      "source_sha256": "be33b5c6933c91d1e37261e97f08dc478cae209ece6fcc2dadc4304cad0d8792",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T49225.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T52374",
+      "primary_string": {
+        "aLabel": "comedy",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T52374/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T52374/change-requests",
+      "last_published_at": "2026-11-30T23:31:02.972Z",
+      "acquired_at": "2026-12-04T21:33:02.543110+00:00",
+      "source_sha256": "e31e671cdbc1d7ac26924ab8028e45c126e062a722d244bba8659fb0c4b39add",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T52374.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T53136",
+      "primary_string": {
+        "aLabel": "agent",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T53136/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T53136/change-requests",
+      "last_published_at": "2026-11-30T23:30:10.560Z",
+      "acquired_at": "2026-12-04T21:33:02.654957+00:00",
+      "source_sha256": "7012fcb2eb802cab9e2c5798ee8b6b7be89943ad08ffcad3612ad346cdb61916",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T53136.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T56656",
+      "primary_string": {
+        "aLabel": "say",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T56656/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T56656/change-requests",
+      "last_published_at": "2026-11-30T23:30:13.701Z",
+      "acquired_at": "2026-12-04T21:33:05.490535+00:00",
+      "source_sha256": "0ee6752db8603576692f9cb94138ffd67719112fa08cc14a8290b13227f45fbe",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T56656.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T57144",
+      "primary_string": {
+        "aLabel": "legacy",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T57144/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T57144/change-requests",
+      "last_published_at": "2026-11-30T23:32:51.605Z",
+      "acquired_at": "2026-12-04T21:33:05.633355+00:00",
+      "source_sha256": "48008cb1b66df5c71f2ffbbc70da48711912bdfaf1a4d1d089e0417f4930319b",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T57144.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T57402",
+      "primary_string": {
+        "aLabel": "project",
+        "uLabel": ""
+      },
+      "application_status": "Deactivated",
+      "application_processing_stage": "Pre-Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T57402/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T57402/change-requests",
+      "last_published_at": "2026-11-30T23:31:34.647Z",
+      "acquired_at": "2026-12-04T21:33:05.550257+00:00",
+      "source_sha256": "00775f369165f7bdfda05762bbaca7225a8056411facbfc13089e99f8ec2e778",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T57402.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T60293",
+      "primary_string": {
+        "aLabel": "consult",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T60293/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T60293/change-requests",
+      "last_published_at": "2026-11-30T23:31:05.236Z",
+      "acquired_at": "2026-12-04T21:33:08.705437+00:00",
+      "source_sha256": "f43854cc5a7897a3fb24e0d1cb0301431a700fa349328381bbe4c642aa3d2211",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T60293.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T61055",
+      "primary_string": {
+        "aLabel": "crypto",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T61055/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T61055/change-requests",
+      "last_published_at": "2026-11-30T23:30:13.992Z",
+      "acquired_at": "2026-12-04T21:33:08.665441+00:00",
+      "source_sha256": "0fdc71669d0614ce26bf5882e7bb6e8c88eb1e4a20095ee083b4ac818f678f5e",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T61055.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T65063",
+      "primary_string": {
+        "aLabel": "list",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T65063/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T65063/change-requests",
+      "last_published_at": "2026-11-30T23:32:47.335Z",
+      "acquired_at": "2026-12-04T21:33:08.669233+00:00",
+      "source_sha256": "116e2ed814d74f4bc5cff0a2fabef04bf85436d0fa8231afc6d22d8c2f2e5ab6",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T65063.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T65321",
+      "primary_string": {
+        "aLabel": "real",
+        "uLabel": ""
+      },
+      "application_status": "Deactivated",
+      "application_processing_stage": "Pre-Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T65321/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T65321/change-requests",
+      "last_published_at": "2026-11-30T23:31:34.593Z",
+      "acquired_at": "2026-12-04T21:33:12.774457+00:00",
+      "source_sha256": "005baaa2785f78fa964b6b795133a1325d9756f5e8afbba5954f1a6e98d8ad69",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T65321.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T65817",
+      "primary_string": {
+        "aLabel": "all",
+        "uLabel": ""
+      },
+      "application_status": "Deactivated",
+      "application_processing_stage": "Pre-Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T65817/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T65817/change-requests",
+      "last_published_at": "2026-11-30T23:32:43.228Z",
+      "acquired_at": "2026-12-04T21:33:12.910969+00:00",
+      "source_sha256": "dda01bf655c9339f8cd22dac09e044ae5b8429ec46c5070acb0f1d26fcaec153",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T65817.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T67954",
+      "primary_string": {
+        "aLabel": "hub",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T67954/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T67954/change-requests",
+      "last_published_at": "2026-11-30T23:32:47.288Z",
+      "acquired_at": "2026-12-04T21:33:12.756278+00:00",
+      "source_sha256": "b83d36377e25768512fe8c8dc7d64e8d1ca1deb438a7d63ddb930eb4ba45609d",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T67954.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T68212",
+      "primary_string": {
+        "aLabel": "gaming",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T68212/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T68212/change-requests",
+      "last_published_at": "2026-11-30T23:31:02.527Z",
+      "acquired_at": "2026-12-04T21:33:17.582702+00:00",
+      "source_sha256": "661a0bc129eeea78e5e64ed9a3c14f01a4aff556f2ac8b7a74e8a1fded997b41",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T68212.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T68974",
+      "primary_string": {
+        "aLabel": "nft",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T68974/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T68974/change-requests",
+      "last_published_at": "2026-11-30T23:30:10.547Z",
+      "acquired_at": "2026-12-04T21:33:17.690484+00:00",
+      "source_sha256": "3fb3e0cb42dadc9658700f0fb74436880f27fd5b9de63f98ebaa5d6479a7bc87",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T68974.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T70845",
+      "primary_string": {
+        "aLabel": "donate",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T70845/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T70845/change-requests",
+      "last_published_at": "2026-11-30T23:32:51.471Z",
+      "acquired_at": "2026-12-04T21:33:17.626984+00:00",
+      "source_sha256": "5f0642941058ecf1f63bb229ab1eb468cf5c4b49c332f89d15c60e47e840d481",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T70845.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T72228",
+      "primary_string": {
+        "aLabel": "yes",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T72228/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T72228/change-requests",
+      "last_published_at": "2026-11-30T23:32:42.822Z",
+      "acquired_at": "2026-12-04T21:33:21.418316+00:00",
+      "source_sha256": "c640b1d7b96b5e1e707979416d4d6c78ba6c337e560da52c0141d1f386a975f4",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T72228.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T72982",
+      "primary_string": {
+        "aLabel": "max",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T72982/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T72982/change-requests",
+      "last_published_at": "2026-11-30T23:32:49.404Z",
+      "acquired_at": "2026-12-04T21:33:21.522221+00:00",
+      "source_sha256": "0d2b7b15f166cbbe1424b1af543f629091ff9ef47cd5dc5268c392f427dd450a",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T72982.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T73240",
+      "primary_string": {
+        "aLabel": "wealth",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T73240/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T73240/change-requests",
+      "last_published_at": "2026-11-30T23:31:05.191Z",
+      "acquired_at": "2026-12-04T21:33:21.416044+00:00",
+      "source_sha256": "b56af7946fc41d309f7016b06241d2d3ac7880204227b5d2adc8aadad83efb87",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T73240.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T73736",
+      "primary_string": {
+        "aLabel": "ask",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T73736/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T73736/change-requests",
+      "last_published_at": "2026-11-30T23:32:47.275Z",
+      "acquired_at": "2026-12-04T21:33:24.860555+00:00",
+      "source_sha256": "4dd32ec081f18e6a045f068fa06e72b89e209342b2cfb29763e55f9320540a49",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T73736.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T75119",
+      "primary_string": {
+        "aLabel": "share",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T75119/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T75119/change-requests",
+      "last_published_at": "2026-11-30T23:32:51.523Z",
+      "acquired_at": "2026-12-04T21:33:24.973395+00:00",
+      "source_sha256": "7f819564fec36a09415ecc33760ffa30db2a23537311067067fa2164eda99de7",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T75119.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T75873",
+      "primary_string": {
+        "aLabel": "impact",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T75873/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T75873/change-requests",
+      "last_published_at": "2026-11-30T23:32:47.344Z",
+      "acquired_at": "2026-12-04T21:33:24.863529+00:00",
+      "source_sha256": "28ed2ca237fe0afbfabc65a63713c9cf13fd2e8d021b9751a9a066bd9e019268",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T75873.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T76893",
+      "primary_string": {
+        "aLabel": "lend",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T76893/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T76893/change-requests",
+      "last_published_at": "2026-11-30T23:30:13.954Z",
+      "acquired_at": "2026-12-04T21:33:29.389328+00:00",
+      "source_sha256": "90cf239f60af12160a44623323e03d52cc7745dbe25a57567805e1b2e94f2883",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T76893.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T78764",
+      "primary_string": {
+        "aLabel": "demo",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T78764/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T78764/change-requests",
+      "last_published_at": "2026-11-30T23:32:51.504Z",
+      "acquired_at": "2026-12-04T21:33:29.362525+00:00",
+      "source_sha256": "3a07da919f445e7b0e7eb36d0ac8a1e9468c0d3cf0c7c177e0d6b7a866423a88",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T78764.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T79264",
+      "primary_string": {
+        "aLabel": "plex",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T79264/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T79264/change-requests",
+      "last_published_at": "2026-11-30T23:33:03.988Z",
+      "acquired_at": "2026-12-04T21:33:29.429418+00:00",
+      "source_sha256": "46e4aabafc3535272c19e07826bac559fa2e7e86d538e470338501560d1a5bee",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T79264.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T80147",
+      "primary_string": {
+        "aLabel": "zen",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T80147/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T80147/change-requests",
+      "last_published_at": "2026-11-30T23:32:47.272Z",
+      "acquired_at": "2026-12-04T21:33:34.562836+00:00",
+      "source_sha256": "9c474f89324857a40be58384c015f90b7e81dd4a608c9c907feecf53c0b60305",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T80147.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T80405",
+      "primary_string": {
+        "aLabel": "commerce",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T80405/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T80405/change-requests",
+      "last_published_at": "2026-11-30T23:31:41.727Z",
+      "acquired_at": "2026-12-04T21:33:34.605350+00:00",
+      "source_sha256": "4b96d2b97e36a10dfdf699e4c09dc30085f1d06ebada50eafe93bdac7b4ae6d2",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T80405.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T80651",
+      "primary_string": {
+        "aLabel": "owl",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T80651/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T80651/change-requests",
+      "last_published_at": "2026-11-30T23:32:26.078Z",
+      "acquired_at": "2026-12-04T21:33:34.679236+00:00",
+      "source_sha256": "c70ba4ab3c3a6734a060a96812f429611b79ab8f03d6a380d695ea7f49c85695",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T80651.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T81159",
+      "primary_string": {
+        "aLabel": "well",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T81159/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T81159/change-requests",
+      "last_published_at": "2026-11-30T23:31:02.384Z",
+      "acquired_at": "2026-12-04T21:33:38.088742+00:00",
+      "source_sha256": "2db43416c4aec3e6a7bd08b7506078a6e0d6a93f03034a40771da7af38d1fdc0",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T81159.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T81655",
+      "primary_string": {
+        "aLabel": "backup",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T81655/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T81655/change-requests",
+      "last_published_at": "2026-11-30T23:32:47.334Z",
+      "acquired_at": "2026-12-04T21:33:38.195675+00:00",
+      "source_sha256": "2e09be7c0c0d27cbeb57f0aeaddee434d25fcfb89bc139c930f4c8aafecff3f4",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T81655.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T83038",
+      "primary_string": {
+        "aLabel": "slides",
+        "uLabel": ""
+      },
+      "application_status": "Deactivated",
+      "application_processing_stage": "Pre-Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T83038/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T83038/change-requests",
+      "last_published_at": "2026-11-30T23:32:49.420Z",
+      "acquired_at": "2026-12-04T21:33:38.095344+00:00",
+      "source_sha256": "ad9e0180fd5166396f4355121dd90b44989a529d8d7cca9b707d5813d8337832",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T83038.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T83792",
+      "primary_string": {
+        "aLabel": "invite",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T83792/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T83792/change-requests",
+      "last_published_at": "2026-11-30T23:32:47.266Z",
+      "acquired_at": "2026-12-04T21:33:42.501859+00:00",
+      "source_sha256": "fb14b7cf91c84c782edb09a3e56a2b8f5cdb67278a82561b0a11ee41ba3b5525",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T83792.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T86683",
+      "primary_string": {
+        "aLabel": "creator",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T86683/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T86683/change-requests",
+      "last_published_at": "2026-11-30T23:32:43.217Z",
+      "acquired_at": "2026-12-04T21:33:42.342682+00:00",
+      "source_sha256": "e6279f0da178e5658cc980f5e50571bfb6bf6b40e4aaea42d4ce96c05bf385b1",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T86683.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T88066",
+      "primary_string": {
+        "aLabel": "sell",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T88066/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T88066/change-requests",
+      "last_published_at": "2026-11-30T23:32:49.424Z",
+      "acquired_at": "2026-12-04T21:33:42.356833+00:00",
+      "source_sha256": "4d46269d8a325fad51ed6c8f9aedcf0f1a86db15378d53010607effe2ee57e6b",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T88066.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T88324",
+      "primary_string": {
+        "aLabel": "hello",
+        "uLabel": ""
+      },
+      "application_status": "Deactivated",
+      "application_processing_stage": "Pre-Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T88324/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T88324/change-requests",
+      "last_published_at": "2026-11-30T23:31:34.636Z",
+      "acquired_at": "2026-12-04T21:33:45.777552+00:00",
+      "source_sha256": "0d2103d9a619dff279bf1af2067290ef21b75d2cc397c9b56d262735c9cf97f8",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T88324.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T88332",
+      "primary_string": {
+        "aLabel": "globe",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T88332/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T88332/change-requests",
+      "last_published_at": "2026-11-30T23:30:09.575Z",
+      "acquired_at": "2026-12-04T21:33:45.769610+00:00",
+      "source_sha256": "4a0329b20ad475b4f887b0ba6e7ab0108f7cbd1353e3fcf1679a0f5622f87ef5",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T88332.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T88820",
+      "primary_string": {
+        "aLabel": "merch",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T88820/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T88820/change-requests",
+      "last_published_at": "2026-11-30T23:32:47.288Z",
+      "acquired_at": "2026-12-04T21:33:45.777408+00:00",
+      "source_sha256": "f27a7a960bed2b85b76f74f50abbd4b6020b57d287548f1257835338fe1ac7da",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T88820.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T89574",
+      "primary_string": {
+        "aLabel": "big",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T89574/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T89574/change-requests",
+      "last_published_at": "2026-11-30T23:32:43.215Z",
+      "acquired_at": "2026-12-04T21:33:49.333141+00:00",
+      "source_sha256": "d8f16062c4a76d9bd890597a747445314f27fd1ed2e713feeadd87c14cc7f4f3",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T89574.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T90957",
+      "primary_string": {
+        "aLabel": "stats",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T90957/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T90957/change-requests",
+      "last_published_at": "2026-11-30T23:32:47.289Z",
+      "acquired_at": "2026-12-04T21:33:49.168527+00:00",
+      "source_sha256": "6abde7dd0200d81be14ecfabf4d946c775b6458b5c9247b1171ba35e2b201c49",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T90957.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T91711",
+      "primary_string": {
+        "aLabel": "learn",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T91711/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T91711/change-requests",
+      "last_published_at": "2026-11-30T23:32:51.535Z",
+      "acquired_at": "2026-12-04T21:33:49.166874+00:00",
+      "source_sha256": "c9df6eb70bc1b84b0cb95c07af6f32a64e7c426b8a6250d62fbc39b86445dac0",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T91711.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T91969",
+      "primary_string": {
+        "aLabel": "great",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T91969/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T91969/change-requests",
+      "last_published_at": "2026-11-30T23:31:02.906Z",
+      "acquired_at": "2026-12-04T21:33:53.028858+00:00",
+      "source_sha256": "b83d78b4d81ba58eb9640083dbe22d3f4942cc3bbc57b02c9455d12c59c52806",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T91969.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T92731",
+      "primary_string": {
+        "aLabel": "look",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T92731/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T92731/change-requests",
+      "last_published_at": "2026-11-30T23:30:09.372Z",
+      "acquired_at": "2026-12-04T21:33:52.993429+00:00",
+      "source_sha256": "78b431d51a10e854cbf6edecde6612c659edefcd4918867836052f24df05ca2b",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T92731.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T94602",
+      "primary_string": {
+        "aLabel": "fam",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T94602/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T94602/change-requests",
+      "last_published_at": "2026-11-30T23:32:51.453Z",
+      "acquired_at": "2026-12-04T21:33:52.916019+00:00",
+      "source_sha256": "c0762351caa09e94d967aea5f450b4ebb7d3c0afffae2ed75630a60bbcd87dba",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T94602.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T96739",
+      "primary_string": {
+        "aLabel": "omg",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T96739/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T96739/change-requests",
+      "last_published_at": "2026-11-30T23:32:42.791Z",
+      "acquired_at": "2026-12-04T21:33:56.700146+00:00",
+      "source_sha256": "7727095eae9f6cba35bbdbdc7bb54f75047be882f0fd204ccfc4fe6f408026a2",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T96739.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T96997",
+      "primary_string": {
+        "aLabel": "wiz",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T96997/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T96997/change-requests",
+      "last_published_at": "2026-11-30T23:31:41.691Z",
+      "acquired_at": "2026-12-04T21:33:56.741655+00:00",
+      "source_sha256": "337428f0f16c5b56743fd459815628951bc49ffd69bdaa6e52bd35d1ba7e8b70",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T96997.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T97493",
+      "primary_string": {
+        "aLabel": "brain",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T97493/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T97493/change-requests",
+      "last_published_at": "2026-11-30T23:32:47.294Z",
+      "acquired_at": "2026-12-04T21:33:56.753384+00:00",
+      "source_sha256": "bfb9f4bf44954c59fabc41e42ba2424a9ac3e8200e50a8091c2a6d382d7696fb",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T97493.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T98876",
+      "primary_string": {
+        "aLabel": "trip",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T98876/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T98876/change-requests",
+      "last_published_at": "2026-11-30T23:32:51.525Z",
+      "acquired_at": "2026-12-04T21:34:00.173914+00:00",
+      "source_sha256": "1f2d42446d0faf9c3de994ce9f6a80b4428acb437a3f1775c2194bf105125574",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T98876.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "IRI2679T-T99888",
+      "primary_string": {
+        "aLabel": "hire",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/IRI2679T-T99888/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/IRI2679T-T99888/change-requests",
+      "last_published_at": "2026-11-30T23:31:04.031Z",
+      "acquired_at": "2026-12-04T21:34:00.029571+00:00",
+      "source_sha256": "58e5d41fd3c926f4d92fed8d9efe6e1de5d07be8e0669f52f70bc2bc890bae9d",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/IRI2679T-T99888.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-IRI2679T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:43:11.340Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q201.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "KCL2693T-T23960",
+      "primary_string": {
+        "aLabel": "xn--kbt444f",
+        "uLabel": "官网"
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/KCL2693T-T23960/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/KCL2693T-T23960/change-requests",
+      "last_published_at": "2026-12-03T23:30:41.493Z",
+      "acquired_at": "2026-12-04T21:34:00.024802+00:00",
+      "source_sha256": "57d2ff0f2013ec5e19837df38f23b73589d98aad44a94b1fd79bbb164fe313eb",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/KCL2693T-T23960.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": []
+    },
+    {
+      "application_id": "KCL2693T-T31879",
+      "primary_string": {
+        "aLabel": "xn--jvr800e",
+        "uLabel": "品牌"
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/KCL2693T-T31879/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/KCL2693T-T31879/change-requests",
+      "last_published_at": "2026-12-03T23:30:44.051Z",
+      "acquired_at": "2026-12-04T21:34:03.316894+00:00",
+      "source_sha256": "038c41fc2f2da65f75b623fe6a0680de89b541a512177d24dc824bf2528dade3",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/KCL2693T-T31879.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": []
+    },
+    {
+      "application_id": "NA2646T-T24210",
+      "primary_string": {
+        "aLabel": "xn--qubec-csa",
+        "uLabel": "québec"
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/NA2646T-T24210/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/NA2646T-T24210/change-requests",
+      "last_published_at": "2026-12-02T23:30:48.447Z",
+      "acquired_at": "2026-12-04T21:34:03.424828+00:00",
+      "source_sha256": "db92623fcf8fc9ce71ca0e639884a46ea597bfb87e09abd866c5b4a3c699282e",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/NA2646T-T24210.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-NA2646T-Org ID-001",
+          "type": "stakeholderChangeRequest",
+          "approval_date": "2026-12-02T13:43:44.640Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this application were made as a result of ICANN approving a stakeholder change request submitted by the applicant. Updates were made to the following stakeholder question response(s): \n • Updated public questions: AGB 104.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": [
+            {
+              "question_text": "AGB 104. List all directors of the applying entity.",
+              "original_response": "Louis Houle, Claude Ménard",
+              "final_response": "Normand Fortier, Louis-Philippe Bourgeois, Alain Lupien, Louis Houle, Claude Ménard",
+              "responses_equal": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "application_id": "RC2658T-T44326",
+      "primary_string": {
+        "aLabel": "railway",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/RC2658T-T44326/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/RC2658T-T44326/change-requests",
+      "last_published_at": "2026-12-02T23:30:22.646Z",
+      "acquired_at": "2026-12-04T21:34:03.326738+00:00",
+      "source_sha256": "0e067644dadb185eaecefbb9e27c877d7ae9b481e6253b1f846a477dc9c4d977",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/RC2658T-T44326.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": []
+    },
+    {
+      "application_id": "SDI2694T-T24464",
+      "primary_string": {
+        "aLabel": "swi",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/SDI2694T-T24464/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/SDI2694T-T24464/change-requests",
+      "last_published_at": "2026-11-30T23:32:28.218Z",
+      "acquired_at": "2026-12-04T21:34:06.784570+00:00",
+      "source_sha256": "6d4271fa3d52edf562536e3c2af0e44670ee302fa31d250afa08d9c1e92b45cd",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/SDI2694T-T24464.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-SDI2694T-FCP-001",
+          "type": "financialChangeRequest",
+          "approval_date": "2026-11-30T21:45:13.120Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this organization were made as a result of ICANN approving a financial profile change request submitted by the applicant. Updates were made to the following financial profile question response(s): \n • Updated confidential questions: AGB Q213 and AGB Q215.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "SL2624T-T22323",
+      "primary_string": {
+        "aLabel": "stripe",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/SL2624T-T22323/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/SL2624T-T22323/change-requests",
+      "last_published_at": "2026-12-02T23:31:03.916Z",
+      "acquired_at": "2026-12-04T21:34:06.784982+00:00",
+      "source_sha256": "0273d8cbe19a4d4c2daf672911ea04f25004308c3d0a798545e493604d7c6b1c",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/SL2624T-T22323.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-SL2624T-T22323-001",
+          "type": "applicationChangeRequest",
+          "approval_date": "2026-11-30T21:50:20.850Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this application were made as a result of ICANN approving an application change request submitted by the applicant. Updates were made to the following application question response(s): \n • Updated confidential questions: AGB Q.176.3.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    },
+    {
+      "application_id": "YFTZ2669T-T39431",
+      "primary_string": {
+        "aLabel": "yueyang",
+        "uLabel": ""
+      },
+      "application_status": "Active",
+      "application_processing_stage": "String Evaluation Processing",
+      "has_change_requests": true,
+      "source_url": "https://newgtldprogram-aps.icann.org/aps/applications/YFTZ2669T-T39431/change-requests",
+      "public_page_url": "https://newgtldprogram-aps.icann.org/applications/YFTZ2669T-T39431/change-requests",
+      "last_published_at": "2026-11-30T23:30:29.478Z",
+      "acquired_at": "2026-12-04T21:34:06.782840+00:00",
+      "source_sha256": "2ed29b97c737d2b5f545f4b7975981e1eb73ffbf677b74aee7923cffa870ab4b",
+      "local_raw_file": "data/evidence/round-2026-followup-20261204/change-requests/YFTZ2669T-T39431.json",
+      "prior_individual_change_request_page_available": false,
+      "export_label_before": "FALSE",
+      "export_label_after": "TRUE",
+      "change_requests": [
+        {
+          "change_request_id": "CR-YFTZ2669T-T39431-001",
+          "type": "applicationChangeRequest",
+          "approval_date": "2026-11-30T21:39:28.980Z",
+          "approval_explicitly_stated": true,
+          "public_summary": "Updates to this application were made as a result of ICANN approving an application change request submitted by the applicant. Updates were made to the following application question response(s): \n • Updated confidential questions: AGB Q161.",
+          "public_comment_start": null,
+          "public_comment_end_machine_field": null,
+          "questions": []
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "La versione precedente verificabile è la label nel CSV storico del 27 novembre; i confronti original/final provengono dalle risposte pubblicate attualmente dalla fonte ufficiale.",
+    "L’etichetta Change Request non prova da sola che una richiesta sia approvata; approvazione e data vengono riportate soltanto quando esplicitamente pubblicate dalla fonte.",
+    "Una lista di richieste vuota con flag true significa che i dettagli non sono pubblicati nella risposta consultata; non consente di determinare contenuto o motivo della richiesta.",
+    "I documenti allegati non sono stati scaricati né confrontati nel contenuto. Si confrontano soltanto i metadati pubblici presenti nel JSON.",
+    "Le date lastPublishedAt sono date di pubblicazione della scheda e non stabiliscono la data effettiva della modifica o del ritiro.",
+    "Il conteggio delle richieste e dei tipi è una elaborazione sui JSON acquisiti; richieste di organizzazione possono essere ripetute in più domande e non equivalgono a domande distinte."
+  ],
+  "published_entry_type_counts": {
+    "organizationChangeRequest": 1,
+    "applicationChangeRequest": 9,
+    "financialChangeRequest": 82,
+    "stakeholderChangeRequest": 1
+  },
+  "request_type_count_scope": "Unique published change request IDs; published_entry_type_counts counts repetitions across application families.",
+  "generated_at_utc": "2026-12-04T21:34:15.835196+00:00"
+}

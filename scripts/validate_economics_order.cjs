@@ -22,8 +22,9 @@ const baselineIds=[
  'reader-brief-economics','reader-brief-economics-title','reader-start-economics','round-application-fees',
  'sector-chart-caption','tld-market-reach'
 ].sort();
-// The 22 November additions travel inside two existing preserved partitions.
-// Keep every original destination and admit only these four additional IDs.
+// The dated additions travel inside their existing preserved partitions.
+// Keep every original destination, the four 22 November IDs and exactly the
+// two 4 December IDs for the official operational update.
 const baselineDestinations=Object.fromEntries(Object.entries({
  hub:['economics-cemetery-link','economics-part-9','economics-reading-guide','reader-brief-economics','reader-brief-economics-title','reader-start-economics'],
  cases:['econ-case-ai','econ-case-auctions','econ-case-comnet','econ-case-entry-fee','econ-case-io','econ-case-org','econ-case-tv','econ-case-withdrawals',
@@ -36,16 +37,18 @@ const baselineDestinations=Object.fromEntries(Object.entries({
 }).flatMap(([destination,ids])=>ids.map(id=>[id,destination])));
 assert.deepEqual(Object.keys(baselineDestinations).sort(),baselineIds,'Original fragment destinations must cover the immutable 53-ID baseline');
 const newsPanels={
- 'news22-dnib-q3':{destination:'market',parent:'economics-chapter-reach',
+ 'news22-dnib-q3':{destination:'market',parent:'economics-chapter-reach',reviewedOn:'2026-11-22',
   source:'https://verisigninc.gcs-web.com/news-releases/news-release-details/dnibcom-reports-internet-has-4116-million-domain-name'},
- 'news22-domain-options':{destination:'cases',parent:'economics-chapter-cases',
-  source:'https://www.businesswire.com/news/home/20261110723636/en/Identity-Digital-and-Deqo-Launch-Domain-Options-to-Improve-Capital-Efficiency-for-Investors'}
+ 'news22-domain-options':{destination:'cases',parent:'economics-chapter-cases',reviewedOn:'2026-11-22',
+  source:'https://www.businesswire.com/news/home/20261110723636/en/Identity-Digital-and-Deqo-Launch-Domain-Options-to-Improve-Capital-Efficiency-for-Investors'},
+ 'round-december-update':{destination:'round-2026',parent:'economics-chapter-round2026',reviewedOn:'2026-12-04',
+  source:'https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en'}
 };
 const newsAnchors=Object.fromEntries(Object.entries(newsPanels).flatMap(([id,panel])=>[[id,panel.destination],[id+'-title',panel.destination]]));
 const currentIds=[...baselineIds,...Object.keys(newsAnchors)].sort();
 
 function validateAnchorMap(anchors,label){
- assert.deepEqual(Object.keys(anchors).sort(),currentIds,label+' must map all 53 original fragments and exactly four reviewed additions');
+ assert.deepEqual(Object.keys(anchors).sort(),currentIds,label+' must map all 53 original fragments, four 22 November additions and two 4 December additions');
  for(const [id,destination] of Object.entries({...baselineDestinations,...newsAnchors}))
   assert.equal(anchors[id],destination,label+' fragment destination changed: '+id);
 }
@@ -144,8 +147,8 @@ function validatePreservation(){
   assert.equal(marketInventory.length,100,lang+' original market row data lost');
   // Each reviewed addition contributes one article ID, one heading ID and
   // one source link; all other original inventory counts remain unchanged.
-  assert.deepEqual(evidence.summary,{originalIds:57,originalLinks:98,protectedLinks:92,explorerActions:6,replacedNavigationLinks:6,tables:7,models:8,cases:8,metrics:22},
-   lang+' content inventory changed beyond the two reviewed news panels');
+  assert.deepEqual(evidence.summary,{originalIds:59,originalLinks:99,protectedLinks:93,explorerActions:6,replacedNavigationLinks:6,tables:7,models:8,cases:8,metrics:22},
+   lang+' content inventory changed beyond the three reviewed news panels');
   for(const [id,key] of Object.entries(evidence.anchors)){
    assert.equal(documents[key].querySelectorAll('[id="'+id+'"]').length,1,lang+' lost canonical fragment '+id);
    assert.equal(documents.hub.querySelectorAll('[id="'+id+'"]').length,1,lang+' lost native legacy fragment '+id);
@@ -153,7 +156,7 @@ function validatePreservation(){
   for(const [id,panel] of Object.entries(newsPanels)){
    const article=documents[panel.destination].getElementById(id);
    assert.equal(article?.tagName,'ARTICLE',lang+' missing reviewed news article '+id);
-   assert.equal(article.getAttribute('data-news-review'),'2026-11-22',lang+' undated news article '+id);
+   assert.equal(article.getAttribute('data-news-review'),panel.reviewedOn,lang+' news review date changed '+id);
    assert.equal(article.getAttribute('aria-labelledby'),id+'-title',lang+' news heading relationship changed '+id);
    assert.equal(article.querySelectorAll('#'+id+'-title').length,1,lang+' missing news heading '+id);
    assert.ok(article.closest('#'+panel.parent),lang+' news article left its reviewed partition '+id);
@@ -163,7 +166,7 @@ function validatePreservation(){
   }
   for(const [key,document] of Object.entries(documents))uniqueIds(document,lang+'/'+key);
  }
- return {languages:4,blocks:blocksChecked,originalFragmentsPerLanguage:53,addedFragmentsPerLanguage:4,tablesPerLanguage:7,metricsPerLanguage:22,linksChecked};
+ return {languages:4,blocks:blocksChecked,originalFragmentsPerLanguage:53,addedFragmentsPerLanguage:6,tablesPerLanguage:7,metricsPerLanguage:22,linksChecked};
 }
 
 function validateEconomicsOrder(){

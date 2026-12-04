@@ -1,0 +1,28 @@
+{
+  "file": "aps-about.html",
+  "url": "https://newgtldprogram-aps.icann.org/about",
+  "method": "GET",
+  "requestPayload": null,
+  "requestedAt": "2026-12-04T21:29:52.606209+00:00",
+  "acquiredAt": "2026-12-04T21:30:00.445659+00:00",
+  "finalUrl": "https://newgtldprogram-aps.icann.org/about",
+  "httpStatus": 200,
+  "contentType": "text/html;charset=UTF-8",
+  "responseHeaders": {
+    "date": "Fri, 04 Dec 2026 21:30:00 GMT",
+    "content-type": "text/html;charset=UTF-8",
+    "server": "envoy",
+    "cache-control": "no-cache, must-revalidate",
+    "expires": "0",
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "origin-when-cross-origin",
+    "x-ratelimit-limit": "20, 20;w=1",
+    "x-ratelimit-remaining": "19",
+    "x-ratelimit-reset": "1",
+    "x-envoy-upstream-service-time": "163",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+  },
+  "bytes": 11373,
+  "sha256": "474528936e38a1c9255fc07c99d8f7a7e21ab832f43ba74a77dffdeeee7d393c"
+}

@@ -1,0 +1,122 @@
+{
+  "classification": "Structured transcription of table rows parsed from the official ICANN Community Wiki HTML; notifications are not determinations.",
+  "source_url": "https://icann-community.atlassian.net/wiki/spaces/26R/pages/1360363550/Singular+Plural+Notifications",
+  "source_sha256": "467581f868fe70a7b7bae628dc1bd9def538e7315ecd58bd5ecdc2add5c92d7f",
+  "source_raw_file": "data/evidence/round-2026-followup-20261204/singular-plural-notifications.html",
+  "page_shows_updated_date": "2026-12-01",
+  "acquired_at_utc": "2026-12-04T21:34:06.750214+00:00",
+  "notifications": [
+    {
+      "submission_id": "SP20261121",
+      "received_date": "2026-11-21",
+      "strings": [
+        "product",
+        "products"
+      ],
+      "application_ids": [
+        "IRI2679T-T26488",
+        "XL2625T-T40181",
+        "NS2662T-T60793"
+      ],
+      "determination_published": false,
+      "determination_date": null,
+      "identifiers_present_in_raw_source": true,
+      "received_date_source_text": "Nov 21, 2026",
+      "determination_source_text": "-",
+      "determination_date_source_text": "-",
+      "parsed_source_row_verified": true
+    },
+    {
+      "submission_id": "SP20261121-1",
+      "received_date": "2026-11-21",
+      "strings": [
+        "industry",
+        "industries"
+      ],
+      "application_ids": [
+        "LFGL2683T-T94977-R"
+      ],
+      "determination_published": false,
+      "determination_date": null,
+      "identifiers_present_in_raw_source": true,
+      "received_date_source_text": "Nov 21, 2026",
+      "determination_source_text": "-",
+      "determination_date_source_text": "-",
+      "parsed_source_row_verified": true
+    },
+    {
+      "submission_id": "SP20261123",
+      "received_date": "2026-11-23",
+      "strings": [
+        "advisor",
+        "advisors"
+      ],
+      "application_ids": [
+        "ASBL2626T-T32129",
+        "GEL2647T-T58027"
+      ],
+      "determination_published": false,
+      "determination_date": null,
+      "identifiers_present_in_raw_source": true,
+      "received_date_source_text": "Nov 23, 2026",
+      "determination_source_text": "-",
+      "determination_date_source_text": "-",
+      "parsed_source_row_verified": true
+    },
+    {
+      "submission_id": "SP20261123-1",
+      "received_date": "2026-11-23",
+      "strings": [
+        "lab",
+        "labs"
+      ],
+      "application_ids": [
+        "APEC2611T-T95731",
+        "NA2626T-T54761",
+        "WEI2642T-T36415",
+        "MADI2580-T89840",
+        "HU2684T-T81042",
+        "LFGL2683T-T36528",
+        "DDNP2635T-T57777",
+        "RTIS2674T-T67708",
+        "XL2625T-T80530",
+        "SS2654T-T60797"
+      ],
+      "determination_published": false,
+      "determination_date": null,
+      "identifiers_present_in_raw_source": true,
+      "received_date_source_text": "Nov 23, 2026",
+      "determination_source_text": "-",
+      "determination_date_source_text": "-",
+      "parsed_source_row_verified": true
+    },
+    {
+      "submission_id": "SP20261201",
+      "received_date": "2026-12-01",
+      "strings": [
+        "glass",
+        "glasses"
+      ],
+      "application_ids": [
+        "VSL2635T-T54257"
+      ],
+      "determination_published": false,
+      "determination_date": null,
+      "identifiers_present_in_raw_source": true,
+      "received_date_source_text": "Dec 1, 2026",
+      "determination_source_text": "-",
+      "determination_date_source_text": "-",
+      "parsed_source_row_verified": true
+    }
+  ],
+  "limits": [
+    "The live wiki is updated on a rolling basis and is separate from the APS CSV label.",
+    "The absence of an APS Singular/Plural label must not be interpreted as the absence of a published notification.",
+    "No determination or determination date was published in the five displayed rows at acquisition.",
+    "Application IDs are reproduced from the official wiki and may include applications now withdrawn."
+  ],
+  "parsed_rows_file": "data/evidence/round-2026-followup-20261204/singular-plural-wiki-parsed-rows.json",
+  "program_source_url": "https://newgtldprogram.icann.org/en/application-rounds/round2/applicant-journey/community-input/singular-plural-notifications",
+  "program_source_raw_file": "data/evidence/round-2026-followup-20261204/singular-plural-program.html",
+  "program_source_sha256": "6a803f599704d859bff338e239668ece05be00e092276e425736c094263f370e"
+}

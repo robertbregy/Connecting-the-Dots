@@ -1,0 +1,655 @@
+{
+  "completed_at_utc": "2026-12-04T21:34:15.827435+00:00",
+  "results": [
+    {
+      "path": "application-summaries/A2652T-T59922-R.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/APEC2611T-T18932.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/APEC2611T-T69337.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/APEC2611T-T95731.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/ARSI2666T-T97747.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/C2595-T79030.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/CA2682T-T28621.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/CAME2598-T58164.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/HKZI2636T-T13529.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/HKZI2636T-T79772.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/LFGL2683T-T20815.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/LFGL2683T-T46709.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/LFGL2683T-T58148.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/LFGL2683T-T66067.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/LFGL2683T-T89824.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/LFGL2683T-T94852.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/LFGL2683T-T94977-R.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/LL2624T-T62551.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/LL2624T-T70470.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/MADI2580-T89840.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/NA2626T-T72240.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/NIF2590-T63192.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/NPL2622T-T22956.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/NPL2622T-T38794.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/NSL2674T-T89586.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/RAI2657T-T39048.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/RAI2657T-T70724.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/SL2630T-T63434.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/XI2694T-T39173.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/XL2625T-T69224.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "application-summaries/XL2625T-T80284.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/50362648T-T39052.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/AP2691T-T42689.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/AP2691T-T50608.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/ARSI2666T-T15666.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/ARSI2666T-T50233.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/ARSI2666T-T58152.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/ARSI2666T-T66071.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/ARSI2666T-T73990.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/ARSI2666T-T81909.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/ARSI2666T-T89828.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/ARSI2666T-T97747.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/BDGC2627T-T17686.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/CCS2640T-T19940.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/CCS2640T-T40806.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/CCS2640T-T56644.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/CCS2640T-T83292.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/CCS2640T-T97997.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/CDL2651T-T31516.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/DTL2673T-T54519.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IG2663T-T46205.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IG2663T-T85800.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T15412.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T16795.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T18569.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T20440.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T24714.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T25468.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T26488.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T28109.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T28359.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T31250.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T32633.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T33387.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T33645.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T34407.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T36028.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T36278.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T39169.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T40552.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T41306.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T41564.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T44197.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T44455.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T47088.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T48471.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T49225.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T52374.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T53136.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T56656.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T57144.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T57402.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T60293.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T61055.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T65063.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T65321.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T65817.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T67954.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T68212.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T68974.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T70845.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T72228.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T72982.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T73240.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T73736.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T75119.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T75873.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T76893.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T78764.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T79264.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T80147.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T80405.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T80651.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T81159.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T81655.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T83038.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T83792.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T86683.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T88066.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T88324.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T88332.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T88820.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T89574.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T90957.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T91711.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T91969.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T92731.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T94602.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T96739.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T96997.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T97493.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T98876.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/IRI2679T-T99888.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/KCL2693T-T23960.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/KCL2693T-T31879.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/NA2646T-T24210.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/RC2658T-T44326.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/SDI2694T-T24464.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/SL2624T-T22323.json",
+      "reused": true,
+      "success": true
+    },
+    {
+      "path": "change-requests/YFTZ2669T-T39431.json",
+      "reused": true,
+      "success": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "file": "wdo-summary.html",
+  "url": "https://newgtldprogram-aps.icann.org/applications/WDO2627T-T45217/summary",
+  "method": "GET",
+  "requestPayload": null,
+  "requestedAt": "2026-12-04T21:29:52.608483+00:00",
+  "acquiredAt": "2026-12-04T21:30:00.617839+00:00",
+  "finalUrl": "https://newgtldprogram-aps.icann.org/applications/WDO2627T-T45217/summary",
+  "httpStatus": 200,
+  "contentType": "text/html;charset=UTF-8",
+  "responseHeaders": {
+    "date": "Fri, 04 Dec 2026 21:30:00 GMT",
+    "content-type": "text/html;charset=UTF-8",
+    "server": "envoy",
+    "cache-control": "no-cache, must-revalidate",
+    "expires": "0",
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "origin-when-cross-origin",
+    "x-ratelimit-limit": "20, 20;w=1",
+    "x-ratelimit-remaining": "16",
+    "x-ratelimit-reset": "1",
+    "x-envoy-upstream-service-time": "284",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+  },
+  "bytes": 13660,
+  "sha256": "b8837876afb51e50f4cac814887913de79f266863cadd4b2b57a545cd2ffd03c"
+}

@@ -18,6 +18,7 @@ from scripts.render_inside_round import BASE, LANGS, CSS
 
 ROOT = Path(__file__).resolve().parents[1]
 PRIMARY = (
+    "https://icann-community.atlassian.net/wiki/spaces/26R/",
     "https://www.icann.org/",
     "https://newgtldprogram-aps.icann.org/",
     "https://newgtldprogram.icann.org/",
@@ -197,7 +198,7 @@ def validate_editorial_updates(case, translations, root=ROOT):
     if not updates:
         return
     expected={
-        "reveal-day-counts":["aps-count-reconciliation","aps-publication-calendar","string-confirmation-reconciliation","official-correction-20261122","current-aps-followup-20261122","current-aps-followup-20261127"],
+        "reveal-day-counts":["aps-count-reconciliation","aps-publication-calendar","string-confirmation-reconciliation","official-correction-20261122","current-aps-followup-20261122","current-aps-followup-20261127","current-aps-followup-20261204"],
         "replacement-strings":["aps-string-reconciliation","string-confirmation-replacement-outcome","replacement-eligibility-correction-20261122"],
     }
     if [item.get("id") for item in updates]!=expected.get(case["id"]):
@@ -227,14 +228,19 @@ def validate_editorial_updates(case, translations, root=ROOT):
                 keys.append(link["labelKey"])
         if item.get("withdrawalTable"):
             table = item["withdrawalTable"]
-            if table["file"] != "data/evidence/round-2026-followup-20261127/withdrawals-42-official-summary-corroboration.json":
+            verified_tables = {
+                "current-aps-followup-20261127": ("data/evidence/round-2026-followup-20261127/withdrawals-42-official-summary-corroboration.json", 42, ("2026-11-23", "2026-11-25", "2026-11-26")),
+                "current-aps-followup-20261204": ("data/evidence/round-2026-followup-20261204/withdrawals-31-official-summary-corroboration.json", 31, ("2026-11-27", "2026-12-02")),
+            }
+            expected_file, expected_count, publication_dates = verified_tables[item["id"]]
+            if table["file"] != expected_file:
                 raise ValueError("Unexpected withdrawal corroboration source")
             records = json.loads((root / table["file"]).read_text(encoding="utf-8"))["records"]
-            if len(records) != 42 or len({r["application_id"] for r in records}) != 42:
-                raise ValueError("The dated follow-up must identify all 42 status changes")
+            if len(records) != expected_count or len({r["application_id"] for r in records}) != expected_count:
+                raise ValueError("The dated follow-up must identify every reviewed status change")
             if any(r["csv_before_status"] != "Active" or r["csv_after_status"] != "Withdrawn"
                    or not r["matches_csv_identity_and_status"]
-                   or not r["last_published_at_utc"].startswith(("2026-11-23", "2026-11-25", "2026-11-26"))
+                   or not r["last_published_at_utc"].startswith(publication_dates)
                    for r in records):
                 raise ValueError("Withdrawal table differs from the official summaries")
             keys.extend([table["summaryKey"], table["captionKey"], *table["headerKeys"]])
@@ -403,15 +409,17 @@ def load():
         if any(row["officialApplications"]!=row["visibleApplications"] or row["officialApplicants"]!=row["visibleApplicants"] for row in regions if row["code"]!="AP"):
             raise ValueError("Regional discrepancy incorrectly extends beyond Asia-Pacific")
         revisions=case.get("revisionHistory",[])
-        if (len(revisions)!=6 or revisions[0]["changeKey"]!="behindRevisionInitial" or
+        if (len(revisions)!=7 or revisions[0]["changeKey"]!="behindRevisionInitial" or
                 revisions[1]["changeKey"]!="behindRevisionReconciled" or
                 any(r["date"]!="2026-10-10" for r in revisions[:2]) or
                 revisions[2]["changeKey"]!="field18Revision" or
                 revisions[3]["changeKey"]!="behindRevisionStringConfirmation" or
                 revisions[4]["changeKey"]!="behindRevisionCorrection20261122" or
                 revisions[4]["date"]!="2026-11-22" or
-                revisions[-1]["changeKey"]!="behindRevisionFollowup20261127" or
-                revisions[-1]["date"]!="2026-11-27"):
+                revisions[5]["changeKey"]!="behindRevisionFollowup20261127" or
+                revisions[5]["date"]!="2026-11-27" or
+                revisions[-1]["changeKey"]!="behindRevisionFollowup20261204" or
+                revisions[-1]["date"]!="2026-12-04"):
             raise ValueError("The researched 2026 revision must be date and source tracked")
         validate_editorial_updates(case,translations)
         facts = {f["id"]:f for f in case["quantities"]}
