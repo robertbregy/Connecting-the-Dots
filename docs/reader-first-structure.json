@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "baseline": "639617f5b79cf5524825ab7093f4c7bb722d1d42",
-  "version": "0.8.3",
+  "version": "0.8.4",
   "native": [
     {
       "file": "en/index.html",
       "lang": "en",
-      "retainedExistingIds": 437,
+      "retainedExistingIds": 443,
       "chapters": [
         {
           "id": "how",
@@ -246,16 +246,16 @@
           "originalBlocks": 5,
           "motivationsVisible": true,
           "comparisonLabel": "Other city domains and .zuerich: a comparison",
-          "retainedExistingIds": 25,
-          "retainedLinks": 20,
+          "retainedExistingIds": 26,
+          "retainedLinks": 22,
           "evidenceUnchanged": true
         },
         "narrative": {
           "lang": "en",
           "essentialBlocks": 7,
-          "originalTranslatedItems": 1433,
-          "originalLinks": 1190,
-          "originalIds": 526,
+          "originalTranslatedItems": 1488,
+          "originalLinks": 1243,
+          "originalIds": 532,
           "removedNavigationLabels": [
             "Understand the context",
             "From extensions to individual ICANN applications",
@@ -353,7 +353,8 @@
             "Same scarcity, different vocabulary",
             "A major rule changed in 2026",
             "Who gets to control a word?",
-            "round-auctions-debate-20261106"
+            "round-auctions-debate-20261106",
+            "singular-plural-december-update"
           ],
           "after": [
             "Who gets a name when several applicants want it?",
@@ -362,9 +363,10 @@
             "Same scarcity, different vocabulary",
             "Who gets to control a word?",
             "panel crossRoundDisclosure",
-            "round-auctions-debate-20261106"
+            "round-auctions-debate-20261106",
+            "singular-plural-december-update"
           ],
-          "originalBlocks": 7
+          "originalBlocks": 8
         },
         "disputes": {
           "before": [
@@ -474,7 +476,7 @@
     {
       "file": "index.html",
       "lang": "en",
-      "retainedExistingIds": 437,
+      "retainedExistingIds": 443,
       "chapters": [
         {
           "id": "how",
@@ -714,16 +716,16 @@
           "originalBlocks": 5,
           "motivationsVisible": true,
           "comparisonLabel": "Other city domains and .zuerich: a comparison",
-          "retainedExistingIds": 25,
-          "retainedLinks": 20,
+          "retainedExistingIds": 26,
+          "retainedLinks": 22,
           "evidenceUnchanged": true
         },
         "narrative": {
           "lang": "en",
           "essentialBlocks": 7,
-          "originalTranslatedItems": 1433,
-          "originalLinks": 1190,
-          "originalIds": 526,
+          "originalTranslatedItems": 1488,
+          "originalLinks": 1243,
+          "originalIds": 532,
           "removedNavigationLabels": [
             "Understand the context",
             "From extensions to individual ICANN applications",
@@ -821,7 +823,8 @@
             "Same scarcity, different vocabulary",
             "A major rule changed in 2026",
             "Who gets to control a word?",
-            "round-auctions-debate-20261106"
+            "round-auctions-debate-20261106",
+            "singular-plural-december-update"
           ],
           "after": [
             "Who gets a name when several applicants want it?",
@@ -830,9 +833,10 @@
             "Same scarcity, different vocabulary",
             "Who gets to control a word?",
             "panel crossRoundDisclosure",
-            "round-auctions-debate-20261106"
+            "round-auctions-debate-20261106",
+            "singular-plural-december-update"
           ],
-          "originalBlocks": 7
+          "originalBlocks": 8
         },
         "disputes": {
           "before": [
@@ -942,7 +946,7 @@
     {
       "file": "it/index.html",
       "lang": "it",
-      "retainedExistingIds": 437,
+      "retainedExistingIds": 443,
       "chapters": [
         {
           "id": "how",
@@ -1182,16 +1186,16 @@
           "originalBlocks": 5,
           "motivationsVisible": true,
           "comparisonLabel": "Il confronto con gli altri domini cittadini e con .zuerich",
-          "retainedExistingIds": 25,
-          "retainedLinks": 20,
+          "retainedExistingIds": 26,
+          "retainedLinks": 22,
           "evidenceUnchanged": true
         },
         "narrative": {
           "lang": "it",
           "essentialBlocks": 7,
-          "originalTranslatedItems": 1433,
-          "originalLinks": 1190,
-          "originalIds": 526,
+          "originalTranslatedItems": 1488,
+          "originalLinks": 1243,
+          "originalIds": 532,
           "removedNavigationLabels": [
             "Per capire il contesto",
             "Dalle estensioni alle singole domande ICANN",
@@ -1289,7 +1293,8 @@
             "Stessa scarsità, vocabolario diverso",
             "Nel 2026 è cambiata una regola importante",
             "Chi può controllare una parola?",
-            "round-auctions-debate-20261106"
+            "round-auctions-debate-20261106",
+            "singular-plural-december-update"
           ],
           "after": [
             "A chi va un nome quando più candidati lo chiedono?",
@@ -1298,9 +1303,10 @@
             "Stessa scarsità, vocabolario diverso",
             "Chi può controllare una parola?",
             "panel crossRoundDisclosure",
-            "round-auctions-debate-20261106"
+            "round-auctions-debate-20261106",
+            "singular-plural-december-update"
           ],
-          "originalBlocks": 7
+          "originalBlocks": 8
         },
         "disputes": {
           "before": [
@@ -1410,7 +1416,7 @@
     {
       "file": "de/index.html",
       "lang": "de",
-      "retainedExistingIds": 437,
+      "retainedExistingIds": 443,
       "chapters": [
         {
           "id": "how",
@@ -1650,16 +1656,16 @@
           "originalBlocks": 5,
           "motivationsVisible": true,
           "comparisonLabel": "Andere Stadtdomains und .zuerich im Vergleich",
-          "retainedExistingIds": 25,
-          "retainedLinks": 20,
+          "retainedExistingIds": 26,
+          "retainedLinks": 22,
           "evidenceUnchanged": true
         },
         "narrative": {
           "lang": "de",
           "essentialBlocks": 7,
-          "originalTranslatedItems": 1433,
-          "originalLinks": 1190,
-          "originalIds": 526,
+          "originalTranslatedItems": 1488,
+          "originalLinks": 1243,
+          "originalIds": 532,
           "removedNavigationLabels": [
             "Den Zusammenhang verstehen",
             "Von Endungen zu einzelnen ICANN-Bewerbungen",
@@ -1757,7 +1763,8 @@
             "Gleiche Knappheit, anderes Vokabular",
             "2026 hat sich eine wichtige Regel geändert",
             "Wer darf ein Wort kontrollieren?",
-            "round-auctions-debate-20261106"
+            "round-auctions-debate-20261106",
+            "singular-plural-december-update"
           ],
           "after": [
             "Wer erhält einen Namen, wenn mehrere Bewerber ihn wollen?",
@@ -1766,9 +1773,10 @@
             "Gleiche Knappheit, anderes Vokabular",
             "Wer darf ein Wort kontrollieren?",
             "panel crossRoundDisclosure",
-            "round-auctions-debate-20261106"
+            "round-auctions-debate-20261106",
+            "singular-plural-december-update"
           ],
-          "originalBlocks": 7
+          "originalBlocks": 8
         },
         "disputes": {
           "before": [
@@ -1878,7 +1886,7 @@
     {
       "file": "fr/index.html",
       "lang": "fr",
-      "retainedExistingIds": 437,
+      "retainedExistingIds": 443,
       "chapters": [
         {
           "id": "how",
@@ -2118,16 +2126,16 @@
           "originalBlocks": 5,
           "motivationsVisible": true,
           "comparisonLabel": "Les autres domaines urbains et .zuerich en comparaison",
-          "retainedExistingIds": 25,
-          "retainedLinks": 20,
+          "retainedExistingIds": 26,
+          "retainedLinks": 22,
           "evidenceUnchanged": true
         },
         "narrative": {
           "lang": "fr",
           "essentialBlocks": 7,
-          "originalTranslatedItems": 1433,
-          "originalLinks": 1190,
-          "originalIds": 526,
+          "originalTranslatedItems": 1488,
+          "originalLinks": 1243,
+          "originalIds": 532,
           "removedNavigationLabels": [
             "Comprendre le contexte",
             "Des extensions aux candidatures individuelles ICANN",
@@ -2225,7 +2233,8 @@
             "Même rareté, autre vocabulaire",
             "Une règle majeure a changé en 2026",
             "Qui peut contrôler un mot ?",
-            "round-auctions-debate-20261106"
+            "round-auctions-debate-20261106",
+            "singular-plural-december-update"
           ],
           "after": [
             "À qui revient un nom lorsque plusieurs candidats le demandent ?",
@@ -2234,9 +2243,10 @@
             "Même rareté, autre vocabulaire",
             "Qui peut contrôler un mot ?",
             "panel crossRoundDisclosure",
-            "round-auctions-debate-20261106"
+            "round-auctions-debate-20261106",
+            "singular-plural-december-update"
           ],
-          "originalBlocks": 7
+          "originalBlocks": 8
         },
         "disputes": {
           "before": [
@@ -2379,7 +2389,7 @@
       "file": "behind-the-round/de/index.html",
       "lang": "de",
       "area": "ia-round",
-      "retainedExistingIds": 21
+      "retainedExistingIds": 23
     },
     {
       "file": "behind-the-round/de/objectors-eoi/index.html",
@@ -2421,7 +2431,7 @@
       "file": "behind-the-round/en/index.html",
       "lang": "en",
       "area": "ia-round",
-      "retainedExistingIds": 21
+      "retainedExistingIds": 23
     },
     {
       "file": "behind-the-round/en/objectors-eoi/index.html",
@@ -2463,7 +2473,7 @@
       "file": "behind-the-round/fr/index.html",
       "lang": "fr",
       "area": "ia-round",
-      "retainedExistingIds": 21
+      "retainedExistingIds": 23
     },
     {
       "file": "behind-the-round/fr/objectors-eoi/index.html",
@@ -2505,7 +2515,7 @@
       "file": "behind-the-round/it/index.html",
       "lang": "it",
       "area": "ia-round",
-      "retainedExistingIds": 21
+      "retainedExistingIds": 23
     },
     {
       "file": "behind-the-round/it/objectors-eoi/index.html",

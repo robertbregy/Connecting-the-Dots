@@ -1,6 +1,20 @@
 # Connecting the Dots — data directory
 
-## Current APS follow-up · acquired 27 November 2026
+## Current APS follow-up · acquired 4 December 2026
+
+`applications_2026_aps_followup_20261204.csv` is the current normalized official APS public export. Provenance is in `applications_2026_aps_followup_20261204_provenance.json`, the complete comparison in `round_2026_followup_20261204.json`, and original response bytes and corroborating sources under `evidence/round-2026-followup-20261204/`. The CSV was acquired at 21:30:12.611556 UTC; its acquisition is not a publication or application-event timestamp.
+
+The export retains 2,783 records, 1,614 base application families and 1,169 related -R records, with no added or removed IDs. It yields 1,522 Active and 92 Withdrawn families, including 31 further Active → Withdrawn changes compared with 27 November. Change Request flags turn TRUE in 172 records belonging to 99 families; Comments flags turn TRUE in five records from five families. Overall, 202 rows and 129 families change. These sets overlap and cannot be added together. The acquired request lists contain 93 occurrences across 93 families, sharing 15 distinct request IDs; six labelled families have empty public lists. Families, records and requests are distinct units.
+
+APS Statistics published at 21:26:45.747 UTC and acquired at 21:30:00.424015 UTC separately reports 1,615 applications: 1,523 Active and 92 Withdrawn, with 481 applicants, 1,127 unique primary strings and nine variants. Both sources now show 92 withdrawals; Statistics still has one additional total and Active application. That difference is preserved without assigning an identity or cause. The .wdo public summary retains its last published administrative-check statement of 7 October; it does not reveal the current internal state.
+
+For .lugano (`CDL2651T-T31516`), only the Change Request flag differs from the 27 November CSV. The string, Active status and String Evaluation Processing stage are unchanged. Its summary was last published on 30 November at 23:30:08.918 UTC; the acquired public Change Requests list is empty. The observation does not establish the request's content, submission date or outcome.
+
+The current graph derives 213 identical-string groups with 615 active applications. Its 1,516 active new-primary applications cover 1,114 distinct strings; six existing-TLD variant-only applications are separate. The 152 selected replacements remain unchanged. The official contention CSV dated 17 November is byte-identical on recheck and retains 226 sets / 705 rows. Five singular/plural notifications are separately published in ICANN's register, with no determination in those rows; FALSE export flags do not establish absence of notifications. The append-only observation history contains 13,915 rows across five dated snapshots.
+
+The current technical package follows `currentDataPackPath` in [publication.json](../publication.json). Previous observations and packages, original evidence and RR1/RR2/RR3 keep their bytes and dates. The [4 December source review](https://github.com/robertbregy/Connecting-the-Dots/blob/main/docs/aps-followup-2026-12-04.md) also documents ICANN's 3 December refund and operational-pause notice. The sections below are historical descriptions of their own snapshots.
+
+## Previous APS follow-up · acquired 27 November 2026
 
 `applications_2026_aps_followup_20261127.csv` is the current normalized public APS export. Its provenance is recorded in `applications_2026_aps_followup_20261127_provenance.json`; the source comparison is in `round_2026_followup_20261127.json`, with unchanged raw source bytes and supporting observations under `evidence/round-2026-followup-20261127/`. Acquisition time (14:08 UTC) is not a publication date: the CSV supplies no export publication timestamp.
 

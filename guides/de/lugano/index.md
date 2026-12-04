@@ -1,4 +1,4 @@
-<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/guides/de/lugano/ | Site edition: 0.8.3 | Language: de -->
+<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/guides/de/lugano/ | Site edition: 0.8.4 | Language: de -->
 
 Leitfaden
 
@@ -31,6 +31,12 @@ Die Stadt Lugano hat sich in der ICANN-Runde 2026 um .lugano beworben. Eine Bewe
 [Offizielle Seite der Stadt Lugano lesen](https://www.lugano.ch/la-mia-citta/la-citta-si-racconta/progetti/dominio-primo-livello-lugano.html) [ICANN APS ↗](https://newgtldprogram-aps.icann.org/applications) [Chronologie](https://robertbregy.github.io/Connecting-the-Dots/de/#inside-round)
 
 Offenlegung durch den Bewerber · 2. Okt. 2026 Offizieller ICANN-Reveal-Day-Datensatz · 7. Oktober 2026 · Bewerbung CDL2651T-T31516 · Città di Lugano · selbst ausgewiesene geografische Bewerbung.
+
+### 4. Dezember · Change-Request-Markierung, Status unverändert
+
+Im neuen APS-Export ändert sich bei .lugano nur die Markierung Change Request von FALSE zu TRUE. Antrag CDL2651T-T31516 bleibt Active, mit String lugano und Phase String Evaluation Processing. Die Zusammenfassung wurde zuletzt am 30. November um 23:30 UTC veröffentlicht. Die am 4. Dezember abgerufene öffentliche Antragsliste ist leer: Gegenstand und Ausgang des Änderungsantrags sind durch diese Beobachtung nicht öffentlich belegt. Die Markierung allein bedeutet weder einen Einwand noch eine Ablehnung oder einen Stringwechsel.
+
+[Offizielle Change-Requests-Seite zu .lugano öffnen](https://newgtldprogram-aps.icann.org/applications/CDL2651T-T31516/change-requests) [4. Dezember · Neuer APS-Abgleich, .lugano und die Programmmitteilung vom Dezember](https://robertbregy.github.io/Connecting-the-Dots/behind-the-round/de/#current-aps-followup-20261204)
 
 FAKT EINORDNUNG
 
@@ -279,6 +285,6 @@ Der Behauptung einer städtisch bezahlten Gebühr steht die kommunale FAQ mit pr
 
 Redaktionelle Prüfung: 17. Oktober 2026
 
-**Von Robert Bregy** · Ausgabe der Website 0.8.3 · 27. November 2026
+**Von Robert Bregy** · Ausgabe der Website 0.8.4 · 4. Dezember 2026
 
 Beobachtungsdaten stehen bei den jeweiligen Belegen. Diese Website-Ausgabe bedeutet nicht, dass alle Quellen an diesem Tag erneut überprüft wurden.

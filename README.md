@@ -1,6 +1,6 @@
-# Connecting the Dots — v0.8.3
+# Connecting the Dots — v0.8.4
 
-**v0.8.3 · 27 November 2026.** A separately dated APS export, verified application changes and explicit differences between official statistics and public records.
+**v0.8.4 · 4 December 2026.** A new APS observation, 31 further withdrawals, a carefully qualified .lugano Change Request flag, and ICANN's December programme notice.
 
 **Connecting the Dots** is an independent multilingual research and public-information project on top-level domains, application history, governance, economics and society.
 
@@ -9,6 +9,18 @@ Public site: https://robertbregy.github.io/Connecting-the-Dots/
 Current scientific release: [RR3 · String Confirmation 2026](https://doi.org/10.5281/zenodo.24325521).
 
 ## Current release
+
+**v0.8.4 - 4 December 2026**
+
+The official APS CSV acquired on 4 December at 21:30 UTC contains 2,783 rows and 1,614 application families: 1,522 Active and 92 Withdrawn. Comparison by Application ID with 27 November identifies 31 further withdrawals, Change Request flags changing in 172 records from 99 families, and Comments flags changing in five records. Overall, 202 rows from 129 families differ; these overlapping field-level sets are not additive. APS Statistics published at 21:26 UTC reports 1,523 Active and 92 Withdrawn out of 1,615 applications. Withdrawal totals now agree; the one-application total/Active difference is explicitly retained without an inferred identity or cause.
+
+For .lugano (CDL2651T-T31516), only the Change Request flag changes. The string, Active status and String Evaluation Processing stage are unchanged; the acquired public request list has no details. The current Atlas and graph use the new export. Derived identical-string groups are 213 / 615 active applications, distinct from the unchanged official 17 November contention file at 226 / 705. The observation history now has 13,915 rows across five dated snapshots. Explorer wording distinguishes the completed String Confirmation milestone, the frozen Reveal Day inventory and .wdo's last published administrative-check statement.
+
+Four-language Field Notes and the timeline also cover ICANN's 3 December announcement: an expected volume refund of approximately USD 24,000 per full-fee application, the 19 December–4 January operational pause, and the already-adjusted 16 March 2027 input and objections deadline. The notice promises timing information in early 2027, not specific dates for the draw or evaluation results. Five separately published singular/plural notifications are documented with no determination in their public register; FALSE CSV flags are not treated as evidence that no notifications exist. See the [source comparison and publication review](docs/aps-followup-2026-12-04.md).
+
+RR1/RR2/RR3, earlier observations, original evidence and previous technical packages remain unchanged. The December observation belongs to the v0.8.4 technical publication and does not extend the RR3 DOI.
+
+## Previous verified APS follow-up
 
 **v0.8.3 - 27 November 2026**
 

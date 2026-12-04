@@ -25,7 +25,10 @@ const expectedBehindSources={
     'icann-scd-announcement','icann-scd-contention','aps-scd-export','project-scd-reconciliation','project-scd-later-recheck',
     'icann-scd-announcement-updated','project-round-followup-20261122','aps-official-withdrawal','aps-followup-export',
     'aps-followup-export-20261127','aps-statistics-api-20261127','project-round-followup-20261127',
-    'aps-mai-change-request-20261124','aps-hall-change-request-20261123'
+    'aps-mai-change-request-20261124','aps-hall-change-request-20261123',
+    'aps-followup-export-20261204','aps-statistics-api-20261204','project-round-followup-20261204',
+    'aps-lugano-summary-20261204','aps-lugano-change-requests-20261204','icann-program-update-20261203',
+    'icann-singular-plural-20261201'
   ],
   'wdo-identity':['wdo-aps','wdo-cas','design-about','design-trademark','icann-guidebook','icann-period','ofac-july']
 };
@@ -193,7 +196,7 @@ for(const [language,alias] of [...languages.map(l=>[l,false]),['en',true]]){
   assert.equal(timelineStandalone.querySelector('link[rel="canonical"]')?.getAttribute('href'),base+'inside-the-round/'+language+'/',page+' chronology URL changed');
   assert.ok(behind.querySelector('[data-behind-story="reveal-day-counts"]'),page+' missing main field note');
   assert.equal(behind.querySelectorAll('[data-behind-story]').length,2,page+' two research cases not published');
-  assert.equal(behind.querySelectorAll('[data-source-id]').length,38,page+' incomplete historical and follow-up source audit across two cases');
+  assert.equal(behind.querySelectorAll('[data-source-id]').length,45,page+' incomplete historical and follow-up source audit across two cases');
   assert.equal(behind.querySelectorAll('.behindComparisonTable [data-region]').length,5,page+' regional reconciliation missing');
   assert.ok(behind.querySelector('[data-behind-story="wdo-identity"]'),page+' WDO case omitted');
   const newFieldSlugs=['objectors-eoi','replacement-strings','background-screening'];
@@ -222,7 +225,7 @@ for(const [language,alias] of [...languages.map(l=>[l,false]),['en',true]]){
   assert.equal(standaloneDocument.querySelector('link[rel="canonical"]').getAttribute('href'),base+'behind-the-round/'+language+'/',page+' field-note canonical');
   assert.equal(standaloneDocument.querySelectorAll('link[rel="alternate"][hreflang]').length,5,page+' field-note hreflang');
   assert.equal(standaloneDocument.querySelector('meta[name="robots"]').getAttribute('content'),'index,follow,max-image-preview:large',page+' field-note indexing');
-  assert.equal(standaloneDocument.querySelectorAll('[data-source-id]').length,38,page+' all historical and follow-up source links must be preserved');
+  assert.equal(standaloneDocument.querySelectorAll('[data-source-id]').length,45,page+' all historical and follow-up source links must be preserved');
   for(const [scope,label] of [[behind,'embedded'],[standaloneDocument,'standalone']])for(const story of behindStories){
     const caseNode=scope.querySelector('[data-behind-story="'+story.id+'"]');
     assert.deepEqual([...caseNode.querySelectorAll('[data-source-id]')].map(node=>node.getAttribute('data-source-id')),
@@ -235,7 +238,7 @@ for(const [language,alias] of [...languages.map(l=>[l,false]),['en',true]]){
   for(const scope of [behind,standaloneDocument])
     assert.equal(scope.querySelectorAll('[data-superseded-by="official-correction-20261122"]').length,1,page+' original String Confirmation note must retain its dated correction notice');
   assert.equal(standaloneDocument.querySelectorAll('.behindFinding').length,2,page+' explanatory statuses missing');
-  assert.equal(standaloneDocument.querySelectorAll('[data-editorial-revision]').length,7,page+' dated case histories and appended follow-up must remain visible');
+  assert.equal(standaloneDocument.querySelectorAll('[data-editorial-revision]').length,8,page+' dated case histories and appended follow-up must remain visible');
   const withdrawalEvidence=JSON.parse(fs.readFileSync(path.join(root,'data/evidence/round-2026-followup-20261127/withdrawals-42-official-summary-corroboration.json'),'utf8'));
   for(const scope of [behind,standaloneDocument]){
     const update=scope.querySelector('[data-field-update="current-aps-followup-20261127"]');
@@ -244,7 +247,17 @@ for(const [language,alias] of [...languages.map(l=>[l,false]),['en',true]]){
       assert.ok(update.textContent.includes(translations[key]),page+' translated 27 November evidence missing: '+key);
     assert.equal(update.querySelectorAll('[data-withdrawn-application]').length,42,page+' incomplete identified-withdrawal table');
     assert.deepEqual([...update.querySelectorAll('[data-withdrawn-application]')].map(row=>row.getAttribute('data-withdrawn-application')).sort(),withdrawalEvidence.records.map(record=>record.application_id).sort(),page+' withdrawal identities differ from the acquired official summaries');
-    assert.ok(scope.querySelector('[data-latest-field-update][href="#current-aps-followup-20261127"]'),page+' latest dated note must be directly reachable');
+  }
+  const currentWithdrawalEvidence=JSON.parse(fs.readFileSync(path.join(root,'data/evidence/round-2026-followup-20261204/withdrawals-31-official-summary-corroboration.json'),'utf8'));
+  assert.equal(currentWithdrawalEvidence.records.length,31,'The 4 December source must identify all newly observed withdrawals');
+  for(const scope of [behind,standaloneDocument]){
+    const update=scope.querySelector('[data-field-update="current-aps-followup-20261204"]');
+    assert.ok(update,page+' dated 4 December update missing');
+    for(const key of ['fieldDec04LiveTitle','fieldDec04ExportBody','fieldDec04StatisticsBody','fieldDec04ChangeRequestsBody','fieldDec04LuganoBody','fieldDec04OverlapBody','fieldDec04LimitsBody','fieldDec04SummaryBody','fieldDec04OpsBody','fieldDec04SingularBody'])
+      assert.ok(update.textContent.includes(translations[key]),page+' translated 4 December evidence missing: '+key);
+    assert.equal(update.querySelectorAll('[data-withdrawn-application]').length,31,page+' incomplete 4 December identified-withdrawal table');
+    assert.deepEqual([...update.querySelectorAll('[data-withdrawn-application]')].map(row=>row.getAttribute('data-withdrawn-application')).sort(),currentWithdrawalEvidence.records.map(record=>record.application_id).sort(),page+' 4 December withdrawal identities differ from the acquired official summaries');
+    assert.ok(scope.querySelector('[data-latest-field-update][href="#current-aps-followup-20261204"]'),page+' latest dated note must be directly reachable');
   }
   assert.ok(standalone.includes(translations.behindTitle)&&standalone.includes('WDO2627T-T45217'),page+' translated field note missing');
   const articleSchema=JSON.parse(standaloneDocument.querySelector('script[type="application/ld+json"]').textContent);
@@ -252,11 +265,11 @@ for(const [language,alias] of [...languages.map(l=>[l,false]),['en',true]]){
   // APS follow-up advances the collection without redating historical evidence.
   const debateReview=JSON.parse(fs.readFileSync(path.join(root,'data/round_debate_20261106.json'),'utf8'));
   assert.equal(debateReview.reviewedOn,'2026-11-06',page+' stakeholder commentary review date missing');
-  assert.equal(articleSchema.dateModified,'2026-11-27',page+' updated field-note collection review missing');
+  assert.equal(articleSchema.dateModified,'2026-12-04',page+' updated field-note collection review missing');
   assert.equal(standaloneDocument.querySelectorAll('#round-debate-20261106 [data-round-perspective]').length,2,page+' two new stakeholder cards absent');
   assert.equal(articleSchema.image,base+'assets/og-preview.png',page+' field-note Article image');
   assert.ok(translations.behindMetaDescription.length<=160,page+' overlong field-note description');
-  assert.equal(articleSchema.citation.length,38,page+' schema citation list incomplete');
+  assert.equal(articleSchema.citation.length,45,page+' schema citation list incomplete');
   assert.deepEqual(articleSchema.citation,behindStories.flatMap(story=>story.sources.map(source=>source.url)),page+' historical and follow-up schema citations must match the complete source register');
   assert.equal(articleSchema['@type'],'CollectionPage',page+' Field Notes index schema is a collection');
   assert.equal(standaloneDocument.querySelectorAll('.behindComparisonTable [data-region]').length,5,page+' regional comparison rows missing');

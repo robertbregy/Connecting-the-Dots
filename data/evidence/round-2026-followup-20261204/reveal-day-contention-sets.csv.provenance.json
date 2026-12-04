@@ -1,0 +1,31 @@
+{
+  "url": "https://newgtldprogram.icann.org/en/application-rounds/round2/reveal-day-contention-sets.csv",
+  "method": "GET",
+  "request_body": null,
+  "request_started_utc": "2026-12-04T21:31:41.820798+00:00",
+  "response_status": 200,
+  "response_headers": {
+    "date": "Fri, 04 Dec 2026 21:31:50 GMT",
+    "server": "envoy",
+    "content-security-policy": "upgrade-insecure-requests",
+    "x-content-type-options": "nosniff",
+    "vary": "Accept-Encoding",
+    "last-modified": "Wed, 07 Oct 2026 17:51:59 GMT",
+    "etag": "\"b591-65d43c59e9ad7\"",
+    "accept-ranges": "bytes",
+    "content-length": "46481",
+    "cache-control": "max-age=31536000",
+    "expires": "Sat, 04 Dec 2027 21:31:50 GMT",
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "origin-when-cross-origin",
+    "content-type": "text/csv",
+    "strict-transport-security": "max-age=48211200; preload",
+    "x-envoy-upstream-service-time": "486",
+    "connection": "close"
+  },
+  "final_url": "https://newgtldprogram.icann.org/sites/default/files/documents/reveal-day-contention-sets.csv",
+  "completed_at_utc": "2026-12-04T21:31:50.318245+00:00",
+  "bytes": 46481,
+  "sha256": "86f2ebd3764d1f3ea21d5d844cff004e271a443a3431e8ac440da7f72c67e2bf",
+  "local_path": "data/evidence/round-2026-followup-20261204/reveal-day-contention-sets.csv"
+}

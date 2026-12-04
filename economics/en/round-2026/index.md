@@ -1,4 +1,4 @@
-<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/economics/en/round-2026/ | Site edition: 0.8.3 | Language: en -->
+<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/economics/en/round-2026/ | Site edition: 0.8.4 | Language: en -->
 
 Economic analysis
 
@@ -355,6 +355,16 @@ A bank's own TLD and a term such as .bank describe very different allocation mod
 
 [ICANN · 2012 statistics ↗](https://newgtlds.icann.org/en/program-status/statistics) [ICANN APS · 2026 statistics ↗](https://newgtldprogram-aps.icann.org/statistics) [nTLDData · 2026 application index ↗](https://www.ntlddata.com/applications)
 
-**By Robert Bregy** · Site edition 0.8.3 · November 27, 2026
+### 3 December update · expected refund and operational pause
+
+ICANN expects a volume refund of approximately USD 24,000 for each application paid at the full USD 227,000 evaluation fee. Applicant Support recipients receive proportionally less. Refund procedures remain to be detailed; this is not confirmation of payment or application approval.
+
+Operations pause from 19 December 2026 at 01:00 UTC to 4 January 2027 at 16:00 UTC. The Application Comment Forum closes during the pause; other programme systems, including public APS consultation, remain available. The deadline of 16 March 2027 already accounts for the pause.
+
+ICANN expects to provide details on the timing of the Prioritization Draw and String Evaluation results in early 2027. The notice does not announce dates for the draw or publication of those results.
+
+[ICANN announcement · 3 December 2026](https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en)
+
+**By Robert Bregy** · Site edition 0.8.4 · December 4, 2026
 
 Observation dates are stated beside the evidence. This site edition does not imply that every source was checked again on this date.

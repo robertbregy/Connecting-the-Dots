@@ -1,4 +1,4 @@
-<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/economics/fr/round-2026/ | Site edition: 0.8.3 | Language: fr -->
+<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/economics/fr/round-2026/ | Site edition: 0.8.4 | Language: fr -->
 
 Analyse économique
 
@@ -355,6 +355,16 @@ Un TLD propre à une banque et un terme comme .bank relèvent de modèles d’at
 
 [ICANN · 2012 statistics ↗](https://newgtlds.icann.org/en/program-status/statistics) [ICANN APS · 2026 statistics ↗](https://newgtldprogram-aps.icann.org/statistics) [nTLDData · 2026 application index ↗](https://www.ntlddata.com/applications)
 
-**Par Robert Bregy** · Édition du site 0.8.3 · 27 novembre 2026
+### Mise à jour du 3 décembre · remboursement attendu et pause opérationnelle
+
+ICANN prévoit un remboursement lié au volume d’environ USD 24 000 par candidature ayant acquitté les frais d’évaluation pleins de USD 227 000. Les bénéficiaires de l’Applicant Support reçoivent proportionnellement moins. Les modalités restent à préciser ; il ne s’agit pas d’une confirmation de paiement ou d’approbation de la candidature.
+
+Les opérations s’arrêtent du 19 décembre 2026 à 01:00 UTC au 4 janvier 2027 à 16:00 UTC. Le forum des commentaires ferme pendant la pause ; les autres systèmes du programme, dont la consultation publique APS, restent disponibles. L’échéance du 16 mars 2027 tient déjà compte de la pause.
+
+ICANN prévoit de communiquer début 2027 des précisions sur le calendrier du Prioritization Draw et des résultats de String Evaluation. Le communiqué n’annonce pas de dates pour le tirage ou la publication de ces résultats.
+
+[Communiqué ICANN · 3 décembre 2026](https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en)
+
+**Par Robert Bregy** · Édition du site 0.8.4 · 4 décembre 2026
 
 Les dates d’observation figurent à côté des preuves. Cette édition du site ne signifie pas que toutes les sources ont été vérifiées à nouveau à cette date.

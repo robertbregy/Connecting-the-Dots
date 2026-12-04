@@ -854,7 +854,7 @@ if (manifest.get('aps_2026_official_listing',{}).get('publishedApplications')!=1
 site_base='https://robertbregy.github.io/Connecting-the-Dots/'
 graph=json_file('aps_2026_application_graph.json')
 graph_report=json_file('aps_2026_application_graph_manifest.json')
-current_prov=json_file('applications_2026_aps_followup_20261127_provenance.json')
+current_prov=json_file('applications_2026_aps_followup_20261204_provenance.json')
 if graph.get('schemaVersion')!=2 or graph.get('snapshotState')!='post-string-confirmation' or graph.get('counts',{}).get('officialPublishedApplications')!=1614:
     fail('2026 graph must have precisely 1614 published base applications')
 if len(graph.get('apps',[]))!=1614 or len({a['id'] for a in graph['apps']})!=1614:
@@ -867,46 +867,60 @@ if graph.get('notPublishedApplication',{}).get('id')!='WDO2627T-T45217':
     fail('Withheld WDO provenance missing from graph')
 if not all(a['detailUrl']=='https://newgtldprogram-aps.icann.org/applications/'+a['id']+'/summary' for a in graph['apps']):
     fail('Official application summary links are inconsistent with their IDs')
-if graph['counts'].get('derivedExactPrimaryMatchGroups')!=222 or graph['counts'].get('applicationsInExactPrimaryMatches')!=650:
-    fail('Current project-derived exact-string overlaps must reconcile to 222 groups / 650 applications')
+if graph['counts'].get('derivedExactPrimaryMatchGroups')!=213 or graph['counts'].get('applicationsInExactPrimaryMatches')!=615:
+    fail('Current project-derived exact-string overlaps must reconcile to 213 groups / 615 applications')
 if (graph['counts'].get('officialConfirmedContentionSets')!=226 or
     graph['counts'].get('officialConfirmedContentionApplications')!=705 or
-    graph['counts'].get('visibleProceedingApplications')!=1553 or
-    graph['counts'].get('visibleWithdrawnApplications')!=61 or
+    graph['counts'].get('visibleProceedingApplications')!=1522 or
+    graph['counts'].get('visibleWithdrawnApplications')!=92 or
     graph['counts'].get('unresolvedAnnouncementPublicationGap')!=0):
     fail('Current status counts, corrected announcement and historical official contention must remain distinct')
 if (graph['counts'].get('apsStatisticsTotalApplications')!=1615 or
-    graph['counts'].get('apsStatisticsActiveApplications')!=1543 or
-    graph['counts'].get('apsStatisticsWithdrawnApplications')!=72 or
+    graph['counts'].get('apsStatisticsActiveApplications')!=1523 or
+    graph['counts'].get('apsStatisticsWithdrawnApplications')!=92 or
     current_prov.get('officialStatisticsTotalApplications')!=1615 or
-    current_prov.get('officialStatisticsActiveApplications')!=1543 or
-    current_prov.get('officialStatisticsWithdrawnApplications')!=72):
+    current_prov.get('officialStatisticsActiveApplications')!=1523 or
+    current_prov.get('officialStatisticsWithdrawnApplications')!=92):
     fail('The separately published APS Statistics totals must remain distinct from the current export')
-if (graph.get('sourceCSVFile')!='data/applications_2026_aps_followup_20261127.csv' or
+if (graph.get('sourceCSVFile')!='data/applications_2026_aps_followup_20261204.csv' or
     graph.get('contention',{}).get('classification')!='project-derived-current-exact-primary-string-overlaps' or
     graph['contention'].get('publicConfirmedSets')!=226 or graph['contention'].get('publicConfirmedApplications')!=705 or
-    graph['contention'].get('currentDerivedSets')!=222 or graph['contention'].get('currentDerivedApplications')!=650):
+    graph['contention'].get('currentDerivedSets')!=213 or graph['contention'].get('currentDerivedApplications')!=615):
     fail('Current Atlas must identify its dated source and distinguish calculated overlaps from official contention')
 if graph_report.get('sourceSha256')!=current_prov['normalizedCSVSHA256']:
-    fail('Current graph provenance not pinned to the 27 November APS CSV checksum')
+    fail('Current graph provenance not pinned to the 4 December APS CSV checksum')
+current_comparison=current_prov.get('comparisonSincePreviousObservation',{})
+if (current_comparison.get('addedRecordIds')!=[] or current_comparison.get('removedRecordIds')!=[] or
+    current_comparison.get('changedRecordCount')!=202 or current_comparison.get('changedApplicationFamilyCount')!=129 or
+    current_comparison.get('changedFieldCounts')!={'Application Status':31,'Label: Change Request':172,'Label: Comments':5} or
+    len(current_prov.get('statusChangesSincePreviousObservation',[]))!=31 or
+    current_prov.get('changeRequestLabelChangedRecords')!=172 or current_prov.get('changeRequestLabelChangedFamilies')!=99):
+    fail('The complete 27 November to 4 December Application ID comparison changed')
+lugano_current=next(a for a in graph['apps'] if a['id']=='CDL2651T-T31516')
+lugano_request=lugano_current.get('changeRequestEvidence',{})
+if (lugano_current['primary']!='lugano' or lugano_current['status']!='Active' or
+    lugano_current['stage']!='String Evaluation Processing' or 'Change Request' not in lugano_current.get('flags',[]) or
+    lugano_request.get('publishedRequestIds')!=[] or lugano_request.get('hasFlagButNoPublishedDetails') is not True):
+    fail('The .lugano Change Request flag must remain distinct from its unchanged status and absent public details')
 for name,expected in graph_report.get('files',{}).items():
     file=DATA/name
     if not file.exists() or hashlib.sha256(file.read_bytes()).hexdigest()!=expected.get('sha256'):
         fail('Analytical graph output has changed: '+name)
 edges=rows('aps_2026_application_edges.csv')
 observations=rows('aps_2026_record_observations.csv')
-if len(edges)!=2796 or len(observations)!=11132:
+if len(edges)!=2796 or len(observations)!=13915:
     fail('APS primary, replacement, variant edges or snapshot event observations missing')
 if Counter(x['source_sha256'] for x in observations)!={
     '520ea8433b96322816fb03fa66072acc29e7251e16839093b4446ada401bd887':2783,
     'c41606e8b58f3e469c0e91fab48e25057c0959f9792d4385871d5c70268fe44c':2783,
     'cd7df94d073ef39206621424aed2d34782f2896a34d589b5d2109e0626288ad7':2783,
+    '15acec6ca2cfc3e742c01227bb26c99e112e9dad220bbafcd2f0bfeeef1f3c98':2783,
     current_prov['normalizedCSVSHA256']:2783}:
-    fail('APS history must retain all records from all three earlier snapshots and append the current source')
-# Exact v0.8.2 history bytes from 1f8eb058989a2eb3a22f16c431e16fbbed2aa132.
+    fail('APS history must retain all records from all four earlier snapshots and append the current source')
+# Exact v0.8.3 history bytes from 6cbfc5db131005a1f071f2a731201f7e7a2351fa.
 # New observations append to that prefix; counts alone cannot prove preservation.
-history_prefix=(DATA/'aps_2026_record_observations.csv').read_bytes()[:1459263]
-if hashlib.sha256(history_prefix).hexdigest()!='2bc2ddda26a3436cc4eae806db12dc90197114d39e2b8932bb6bdadf8a42e2eb':
+history_prefix=(DATA/'aps_2026_record_observations.csv').read_bytes()[:1977318]
+if hashlib.sha256(history_prefix).hexdigest()!='bcbf40fe091946c664e92fccf3237a063b2ddfdbef4ac014e16cb7c9df470d52':
     fail('Earlier APS observation history was rewritten instead of preserved as an exact prefix')
 if set(x['application_id'] for x in edges)!={a['id'] for a in graph['apps']}:
     fail('String relationships contain orphan or missing applications')
@@ -966,7 +980,7 @@ if node:
 # v0.7.60: the live editorial chronicle must remain independent from frozen RR1.
 chronicle=json_file('inside_the_round_events.json')
 events=chronicle.get('events', [])
-if len(events)!=15 or len({event['id'] for event in events})!=15:
+if len(events)!=17 or len({event['id'] for event in events})!=17:
     fail('Inside the Round event count or unique ids')
 if not (publication_meta['asOf'] <= chronicle.get('lastReviewed','') <= publication_meta['releasedOn']):
     fail('Inside the Round editorial review outside snapshot/publication date range')
@@ -998,12 +1012,14 @@ if (not replacement or replacement.get('state')!='observed' or replacement.get('
     replacement.get('bodyKey')!='insideReplaceCompletedBody' or
     replacement.get('revisionHistory',[])[-1].get('date')!='2026-10-30'):
     fail('Replacement period must be closed without implying confirmed applicant choices')
-if chronicle.get('lastReviewed')!='2026-11-27':
-    fail('Current technical release lacks dated 27 November timeline review')
+if chronicle.get('lastReviewed')!='2026-12-04':
+    fail('Current technical release lacks dated 4 December timeline review')
 for event_id, expected_date, expected_body in [
     ('official-cam-withdrawal','2026-11-19','insideOfficialBody'),
     ('announcement-correction-observed','2026-11-22','insideCorrectionBody'),
-    ('aps-followup-20261122','2026-11-22','insideLiveBody')]:
+    ('aps-followup-20261122','2026-11-22','insideLiveBody'),
+    ('program-update-20261203','2026-12-03','insideDecemberProgramBody'),
+    ('aps-followup-20261204','2026-12-04','insideDecemberAPSBody')]:
     follow_event=next((e for e in events if e['id']==event_id),None)
     if not follow_event or (follow_event.get('date'),follow_event.get('state'),follow_event.get('bodyKey'))!=(expected_date,'observed',expected_body):
         fail('Missing dated primary-source follow-up event: '+event_id)
@@ -1146,9 +1162,9 @@ if {q['id']:q['value'] for q in case['quantities']}!={'paid':1616,'official':161
     fail('Reveal Day discrepancy values altered without reviewed evidence')
 if case['trackedApplication']['id']!='WDO2627T-T45217' or case['trackedApplication']['string']!='.wdo':
     fail('Officially documented administrative-check record changed')
-if not case.get('revisionHistory') or case['revisionHistory'][-1]['date']!=case['revisedOn'] or case['revisionHistory'][-1]['changeKey']!='behindRevisionFollowup20261127':
+if not case.get('revisionHistory') or case['revisionHistory'][-1]['date']!=case['revisedOn'] or case['revisionHistory'][-1]['changeKey']!='behindRevisionFollowup20261204':
     fail('Unversioned field-note revision history')
-if len(case['sources'])!=31 or not any(s['kind']=='secondary' for s in case['sources']):
+if len(case['sources'])!=38 or not any(s['kind']=='secondary' for s in case['sources']):
     fail('Editorial case lacks provenance distinction')
 if not all(s['url'].startswith('https://') and s['labelKey'] for s in case['sources']):
     fail('Incomplete case evidence')

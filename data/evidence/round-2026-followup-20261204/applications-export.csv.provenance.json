@@ -1,0 +1,43 @@
+{
+  "url": "https://newgtldprogram-aps.icann.org/aps/applications/export/csv",
+  "method": "POST",
+  "request_body": {
+    "searchAndFilter": {},
+    "sort": {
+      "field": "primaryString",
+      "direction": "ASC"
+    },
+    "pagination": {
+      "pageNum": 0,
+      "pageSize": 5000
+    }
+  },
+  "acquired_at_utc": "2026-12-04T21:30:12.611556+00:00",
+  "status": 200,
+  "final_url": "https://newgtldprogram-aps.icann.org/aps/applications/export/csv",
+  "headers": {
+    "date": "Fri, 04 Dec 2026 21:30:07 GMT",
+    "content-type": "text/csv;charset=UTF-8",
+    "server": "envoy",
+    "vary": "Origin,Access-Control-Request-Method,Access-Control-Request-Headers",
+    "content-disposition": "attachment; filename=\"applications.csv\"",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "1; mode=block",
+    "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+    "pragma": "no-cache",
+    "expires": "0",
+    "strict-transport-security": "max-age=31536000 ; includeSubDomains",
+    "x-frame-options": "DENY",
+    "permissions-policy": "geolocation=(),camera=(),display-capture=(),microphone=()",
+    "referrer-policy": "origin-when-cross-origin",
+    "x-ratelimit-limit": "2, 2;w=1",
+    "x-ratelimit-remaining": "1",
+    "x-ratelimit-reset": "1",
+    "x-envoy-upstream-service-time": "7183",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+  },
+  "byte_count": 680477,
+  "sha256": "6d4f0ee30724103e1529a93db050472ae8d074c75e7c992bd9544ac27abc5c10",
+  "path": "applications-export.csv"
+}

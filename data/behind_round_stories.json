@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "editorialLayer": "2026-round-field-notes-not-part-of-frozen-RR1",
-  "lastReviewed": "2026-11-27",
+  "lastReviewed": "2026-12-04",
   "policy": "Only sourced public observations, explicitly dated reconstructions and open questions; never infer causes from mismatched aggregate snapshots or include privileged application details.",
   "episodes": [
     {
@@ -9,7 +9,7 @@
       "slug": "reveal-day-counts",
       "number": 1,
       "publishedOn": "2026-10-10",
-      "revisedOn": "2026-11-27",
+      "revisedOn": "2026-12-04",
       "periodStart": "2026-09-22",
       "periodEnd": "2026-10-08",
       "state": "partly-explained",
@@ -242,6 +242,48 @@
           "kind": "primary",
           "labelKey": "field27SourceHall",
           "url": "https://newgtldprogram-aps.icann.org/applications/MC2626T-T87191/change-requests"
+        },
+        {
+          "id": "aps-followup-export-20261204",
+          "kind": "primary",
+          "labelKey": "fieldDec04SourceExport",
+          "url": "https://newgtldprogram-aps.icann.org/aps/applications/export/csv"
+        },
+        {
+          "id": "aps-statistics-api-20261204",
+          "kind": "primary",
+          "labelKey": "fieldDec04SourceStats",
+          "url": "https://newgtldprogram-aps.icann.org/aps/applications/stats"
+        },
+        {
+          "id": "project-round-followup-20261204",
+          "kind": "derived",
+          "labelKey": "fieldDec04Register",
+          "url": "https://github.com/robertbregy/Connecting-the-Dots/blob/main/data/round_2026_followup_20261204.json"
+        },
+        {
+          "id": "aps-lugano-summary-20261204",
+          "kind": "primary",
+          "labelKey": "fieldDec04SourceLugano",
+          "url": "https://newgtldprogram-aps.icann.org/applications/CDL2651T-T31516/summary"
+        },
+        {
+          "id": "aps-lugano-change-requests-20261204",
+          "kind": "primary",
+          "labelKey": "fieldDec04SourceLuganoChanges",
+          "url": "https://newgtldprogram-aps.icann.org/applications/CDL2651T-T31516/change-requests"
+        },
+        {
+          "id": "icann-program-update-20261203",
+          "kind": "primary",
+          "labelKey": "fieldDec04SourceProgram",
+          "url": "https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en"
+        },
+        {
+          "id": "icann-singular-plural-20261201",
+          "kind": "primary",
+          "labelKey": "fieldDec04SourceSingular",
+          "url": "https://icann-community.atlassian.net/wiki/spaces/26R/pages/1360363550/Singular+Plural+Notifications"
         }
       ],
       "updateTriggers": [
@@ -324,6 +366,22 @@
             "project-round-followup-20261127",
             "aps-mai-change-request-20261124",
             "aps-hall-change-request-20261123"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "changeKey": "behindRevisionFollowup20261204",
+          "sourceIds": [
+            "aps-followup-export-20261204",
+            "aps-statistics-api-20261204",
+            "project-round-followup-20261204",
+            "aps-lugano-summary-20261204",
+            "aps-lugano-change-requests-20261204",
+            "icann-program-update-20261203",
+            "icann-singular-plural-20261201",
+            "aps-about-20261018",
+            "icann-scd-contention",
+            "icann-aps-wdo"
           ]
         }
       ],
@@ -501,7 +559,7 @@
             },
             {
               "labelKey": "field27CurrentRaw",
-            "url": "https://robertbregy.github.io/Connecting-the-Dots/data/evidence/round-2026-followup-20261127/recheck/export-raw.csv"
+              "url": "https://robertbregy.github.io/Connecting-the-Dots/data/evidence/round-2026-followup-20261127/recheck/export-raw.csv"
             },
             {
               "labelKey": "field27FullComparison",
@@ -524,6 +582,74 @@
               "url": "https://newgtldprogram-aps.icann.org/about"
             }
           ]
+        },
+        {
+          "id": "current-aps-followup-20261204",
+          "date": "2026-12-04",
+          "reviewLabelKey": "fieldDec04ReviewLabel",
+          "titleKey": "fieldDec04LiveTitle",
+          "paragraphKeys": [
+            "fieldDec04ExportBody",
+            "fieldDec04SummaryBody",
+            "fieldDec04StatisticsBody",
+            "fieldDec04ChangeRequestsBody",
+            "fieldDec04LuganoBody",
+            "fieldDec04OverlapBody",
+            "fieldDec04SingularBody",
+            "fieldDec04OpsBody",
+            "fieldDec04LimitsBody"
+          ],
+          "closingKey": "fieldDec04Closing",
+          "sourceIds": [
+            "aps-followup-export-20261204",
+            "aps-statistics-api-20261204",
+            "project-round-followup-20261204",
+            "aps-lugano-summary-20261204",
+            "aps-lugano-change-requests-20261204",
+            "icann-program-update-20261203",
+            "icann-singular-plural-20261201",
+            "aps-about-20261018",
+            "icann-scd-contention",
+            "icann-aps-wdo"
+          ],
+          "withdrawalTable": {
+            "file": "data/evidence/round-2026-followup-20261204/withdrawals-31-official-summary-corroboration.json",
+            "summaryKey": "fieldDec04WithdrawalsSummary",
+            "captionKey": "fieldDec04WithdrawalsCaption",
+            "headerKeys": [
+              "field27HeaderId",
+              "field27HeaderString",
+              "field27HeaderApplicant",
+              "field27HeaderStatus",
+              "field27HeaderPublished"
+            ]
+          },
+          "evidenceLinks": [
+            {
+              "labelKey": "fieldDec04PreviousRaw",
+              "url": "https://robertbregy.github.io/Connecting-the-Dots/data/evidence/round-2026-followup-20261127/recheck/export-raw.csv"
+            },
+            {
+              "labelKey": "fieldDec04CurrentRaw",
+              "url": "https://robertbregy.github.io/Connecting-the-Dots/data/evidence/round-2026-followup-20261204/applications-export.csv"
+            },
+            {
+              "labelKey": "fieldDec04CurrentCSV",
+              "url": "https://robertbregy.github.io/Connecting-the-Dots/data/applications_2026_aps_followup_20261204.csv"
+            },
+            {
+              "labelKey": "fieldDec04FullComparison",
+              "url": "https://robertbregy.github.io/Connecting-the-Dots/data/round_2026_followup_20261204.json"
+            },
+            {
+              "labelKey": "fieldDec04SummaryEvidence",
+              "url": "https://robertbregy.github.io/Connecting-the-Dots/data/evidence/round-2026-followup-20261204/withdrawals-31-official-summary-corroboration.json"
+            },
+            {
+              "labelKey": "fieldDec04Provenance",
+              "url": "https://robertbregy.github.io/Connecting-the-Dots/data/applications_2026_aps_followup_20261204_provenance.json"
+            }
+          ]
         }
       ],
       "completedUpdateTriggers": [
@@ -535,8 +661,8 @@
         }
       ],
       "latestUpdate": {
-        "id": "current-aps-followup-20261127",
-        "labelKey": "field27LatestLink"
+        "id": "current-aps-followup-20261204",
+        "labelKey": "fieldDec04LatestLink"
       }
     },
     {

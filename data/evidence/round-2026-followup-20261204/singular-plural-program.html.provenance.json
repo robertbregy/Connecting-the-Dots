@@ -1,0 +1,32 @@
+{
+  "url": "https://newgtldprogram.icann.org/en/application-rounds/round2/applicant-journey/community-input/singular-plural-notifications",
+  "method": "GET",
+  "request_body": null,
+  "request_started_utc": "2026-12-04T21:34:16.069198+00:00",
+  "response_status": 200,
+  "response_headers": {
+    "date": "Fri, 04 Dec 2026 21:04:32 GMT",
+    "server": "envoy",
+    "cache-control": "max-age=900, public",
+    "x-drupal-dynamic-cache": "MISS",
+    "content-language": "en",
+    "x-content-type-options": "nosniff",
+    "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+    "vary": "Cookie,Accept-Encoding",
+    "content-security-policy": "upgrade-insecure-requests",
+    "last-modified": "Fri, 04 Dec 2026 21:04:32 GMT",
+    "etag": "\"1796418272\"",
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "origin-when-cross-origin",
+    "content-type": "text/html; charset=UTF-8",
+    "strict-transport-security": "max-age=48211200; preload",
+    "x-envoy-upstream-service-time": "669",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+  },
+  "final_url": "https://newgtldprogram.icann.org/en/application-rounds/round2/applicant-journey/community-input/singular-plural-notifications",
+  "completed_at_utc": "2026-12-04T21:34:20.583940+00:00",
+  "bytes": 42909,
+  "sha256": "6a803f599704d859bff338e239668ece05be00e092276e425736c094263f370e",
+  "local_path": "data/evidence/round-2026-followup-20261204/singular-plural-program.html"
+}

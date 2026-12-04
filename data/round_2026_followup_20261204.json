@@ -1,0 +1,6070 @@
+{
+  "schemaVersion": 3,
+  "classification": "Source-backed current observation separate from frozen research releases",
+  "observedOn": "2026-12-04",
+  "sourceCaptureUTC": "2026-12-04T21:30:12.611556+00:00",
+  "evidenceRegister": "data/evidence/round-2026-followup-20261204/source-observations.json",
+  "currentExport": "data/applications_2026_aps_followup_20261204.csv",
+  "currentExportProvenance": "data/applications_2026_aps_followup_20261204_provenance.json",
+  "researchBoundary": "All earlier observations, RR1/RR2/RR3, DOI-bearing evidence and prior technical archives remain immutable. This is a separate current observation dated 4 December 2026, outside the frozen RR3 evidence.",
+  "previousCSV": {
+    "url": "https://newgtldprogram-aps.icann.org/aps/applications/export/csv",
+    "publicURL": "https://newgtldprogram-aps.icann.org/applications",
+    "publicationOrUpdateAtUTC": null,
+    "retrievedAtUTC": "2026-11-27T14:08:17.570742+00:00",
+    "rawFile": "data/evidence/round-2026-followup-20261127/aps-export-raw.csv",
+    "rawSHA256": "defc901116c1faacdd332530b31f777a1b6865bebc1e08b351e729c08588a50a",
+    "normalizedFile": "data/applications_2026_aps_followup_20261127.csv",
+    "normalizedSHA256": "15acec6ca2cfc3e742c01227bb26c99e112e9dad220bbafcd2f0bfeeef1f3c98",
+    "publicationDateNote": "Acquisition date only; no independent export publication timestamp."
+  },
+  "currentCSV": {
+    "url": "https://newgtldprogram-aps.icann.org/aps/applications/export/csv",
+    "publicURL": "https://newgtldprogram-aps.icann.org/applications",
+    "method": "POST",
+    "requestJSON": {
+      "searchAndFilter": {},
+      "sort": {
+        "field": "primaryString",
+        "direction": "ASC"
+      },
+      "pagination": {
+        "pageNum": 0,
+        "pageSize": 5000
+      }
+    },
+    "publicationOrUpdateAtUTC": null,
+    "retrievedAtUTC": "2026-12-04T21:30:12.611556+00:00",
+    "requestStartedAtUTC": null,
+    "httpStatus": 200,
+    "rawFile": "data/evidence/round-2026-followup-20261204/applications-export.csv",
+    "rawBytes": 680477,
+    "rawSHA256": "6d4f0ee30724103e1529a93db050472ae8d074c75e7c992bd9544ac27abc5c10",
+    "publicationDateNote": "No independently stated publication timestamp was located; acquisition is not publication."
+  },
+  "previousStatistics": {
+    "url": "https://newgtldprogram-aps.icann.org/aps/applications/stats",
+    "publicURL": "https://newgtldprogram-aps.icann.org/statistics",
+    "method": "GET",
+    "requestJSON": null,
+    "publicationOrUpdateAtUTC": "2026-11-27T13:39:14.999Z",
+    "retrievedAtUTC": "2026-11-27T14:08:10.671025+00:00",
+    "requestStartedAtUTC": "2026-11-27T14:08:05.302733+00:00",
+    "httpStatus": 200,
+    "rawFile": "data/evidence/round-2026-followup-20261127/recheck/statistics.json",
+    "rawBytes": 3066,
+    "rawSHA256": "df3411018630ff50be484569affb1733c43d677529ccb148e73d812ed5bd6121",
+    "publicationDateNote": "Timestamp explicitly published in the official JSON; not the acquisition or effective event date."
+  },
+  "currentStatistics": {
+    "source": "https://newgtldprogram-aps.icann.org/statistics",
+    "sourceAPI": "https://newgtldprogram-aps.icann.org/aps/applications/stats",
+    "lastPublishedAt": "2026-12-04T21:26:45.747Z",
+    "retrievedAtUTC": "2026-12-04T21:30:00.424015+00:00",
+    "totalApplications": 1615,
+    "applicants": 481,
+    "activeApplications": 1523,
+    "withdrawnApplications": 92,
+    "publicVisibleActive": 1522,
+    "publicVisibleWithdrawn": 92,
+    "publicApplicationFamilies": 1614
+  },
+  "statisticsComparison": {
+    "before": {
+      "Active": 1543,
+      "Contracted": 0,
+      "Delegated": 0,
+      "On Hold": 0,
+      "Pending Termination": 0,
+      "Terminated": 0,
+      "Withdrawn": 72
+    },
+    "after": {
+      "Active": 1523,
+      "Contracted": 0,
+      "Delegated": 0,
+      "On Hold": 0,
+      "Pending Termination": 0,
+      "Terminated": 0,
+      "Withdrawn": 92
+    },
+    "withdrawnDelta": 20,
+    "activeDelta": -20,
+    "causalExplanation": null
+  },
+  "crossSourceDiscrepancies": {
+    "classification": "Observed cross-source differences; no official causal reconciliation located",
+    "statisticsSource": {
+      "url": "https://newgtldprogram-aps.icann.org/aps/applications/stats",
+      "publicURL": "https://newgtldprogram-aps.icann.org/statistics",
+      "method": "GET",
+      "requestJSON": null,
+      "publicationOrUpdateAtUTC": "2026-12-04T21:26:45.747Z",
+      "retrievedAtUTC": "2026-12-04T21:30:00.424015+00:00",
+      "requestStartedAtUTC": null,
+      "httpStatus": 200,
+      "rawFile": "data/evidence/round-2026-followup-20261204/applications-stats.json",
+      "rawBytes": 3154,
+      "rawSHA256": "8ffc7bda8da9a027b4abeaea4005762a723636b2b0cd958198d2bfb9d095c93c",
+      "publicationDateNote": "Timestamp explicitly published in the official JSON; not the acquisition or effective event date."
+    },
+    "exportSource": {
+      "url": "https://newgtldprogram-aps.icann.org/aps/applications/export/csv",
+      "publicURL": "https://newgtldprogram-aps.icann.org/applications",
+      "method": "POST",
+      "requestJSON": {
+        "searchAndFilter": {},
+        "sort": {
+          "field": "primaryString",
+          "direction": "ASC"
+        },
+        "pagination": {
+          "pageNum": 0,
+          "pageSize": 5000
+        }
+      },
+      "publicationOrUpdateAtUTC": null,
+      "retrievedAtUTC": "2026-12-04T21:30:12.611556+00:00",
+      "requestStartedAtUTC": null,
+      "httpStatus": 200,
+      "rawFile": "data/evidence/round-2026-followup-20261204/applications-export.csv",
+      "rawBytes": 680477,
+      "rawSHA256": "6d4f0ee30724103e1529a93db050472ae8d074c75e7c992bd9544ac27abc5c10",
+      "publicationDateNote": "No independently stated publication timestamp was located; acquisition is not publication."
+    },
+    "officialStatisticsTotalApplications": 1615,
+    "publicApplicationFamilies": 1614,
+    "statisticsMinusPublicFamilies": 1,
+    "officialStatisticsActiveApplications": 1523,
+    "visibleProceedingApplications": 1522,
+    "statisticsMinusPublicActiveApplications": 1,
+    "officialStatisticsWithdrawnApplications": 92,
+    "visibleWithdrawnApplications": 92,
+    "statisticsMinusPublicWithdrawnApplications": 0,
+    "causalExplanation": null,
+    "additionalWithdrawnApplicationIds": [],
+    "knownSeparatelyPublishedApplicationId": "WDO2627T-T45217",
+    "attributionToKnownApplicationDocumented": false,
+    "note": "The withdrawn aggregates now match at 92. The one-application total/active difference remains unassigned; the separate .wdo notice does not establish its current internal status."
+  },
+  "APSUpdatePolicy": {
+    "source": {
+      "url": "https://newgtldprogram-aps.icann.org/about",
+      "publicURL": "https://newgtldprogram-aps.icann.org/about",
+      "method": "GET",
+      "requestJSON": null,
+      "publicationOrUpdateAtUTC": null,
+      "retrievedAtUTC": "2026-12-04T21:30:00.445659+00:00",
+      "requestStartedAtUTC": null,
+      "httpStatus": 200,
+      "rawFile": "data/evidence/round-2026-followup-20261204/aps-about.html",
+      "rawBytes": 11373,
+      "rawSHA256": "474528936e38a1c9255fc07c99d8f7a7e21ab832f43ba74a77dffdeeee7d393c",
+      "publicationDateNote": "No independently stated publication timestamp was located; acquisition is not publication."
+    },
+    "beforeStringConfirmation": "APS stated that public information was not updated between Reveal Day and String Confirmation Day.",
+    "afterStringConfirmation": "After String Confirmation Day, APS updates regularly but not in real time; TAMS remains the applicant source for the latest information.",
+    "reconciliationOfCurrentStatisticsAndCSVProvided": false
+  },
+  "officialContentionRecheck": {
+    "classification": "Verification of unchanged official exports; not a new contention determination",
+    "provenanceFile": "data/evidence/round-2026-followup-20261204/contention-provenance-validated.json",
+    "comparisonFile": "data/evidence/round-2026-followup-20261204/contention-byte-and-id-comparison.json",
+    "sources": [
+      {
+        "url": "https://newgtldprogram.icann.org/en/application-rounds/round2/reveal-day-contention-sets.csv",
+        "publicURL": "https://newgtldprogram.icann.org/en/application-rounds/round2/reveal-day-contention-sets.csv",
+        "method": "GET",
+        "requestJSON": null,
+        "publicationOrUpdateAtUTC": null,
+        "retrievedAtUTC": "2026-12-04T21:31:50.318245+00:00",
+        "requestStartedAtUTC": "2026-12-04T21:31:41.820798+00:00",
+        "httpStatus": 200,
+        "rawFile": "data/evidence/round-2026-followup-20261204/reveal-day-contention-sets.csv",
+        "rawBytes": 46481,
+        "rawSHA256": "86f2ebd3764d1f3ea21d5d844cff004e271a443a3431e8ac440da7f72c67e2bf",
+        "publicationDateNote": "No independently stated publication timestamp was located; acquisition is not publication.",
+        "publicationEventDate": "2026-10-07",
+        "previousSource": {
+          "rawFile": "data/evidence/string-confirmation-2026-11-17/live/reveal-day-contention-sets.csv",
+          "rawSHA256": "86f2ebd3764d1f3ea21d5d844cff004e271a443a3431e8ac440da7f72c67e2bf"
+        },
+        "sameBytesAsPreviousObservation": true,
+        "newSubstantiveExport": false
+      },
+      {
+        "url": "https://newgtldprogram.icann.org/en/application-rounds/round2/string-confirmation-contention-sets.csv",
+        "publicURL": "https://newgtldprogram.icann.org/en/application-rounds/round2/string-confirmation-contention-sets.csv",
+        "method": "GET",
+        "requestJSON": null,
+        "publicationOrUpdateAtUTC": null,
+        "retrievedAtUTC": "2026-12-04T21:30:05.552577+00:00",
+        "requestStartedAtUTC": null,
+        "httpStatus": 200,
+        "rawFile": "data/evidence/round-2026-followup-20261204/string-confirmation-contention-sets.csv",
+        "rawBytes": 36820,
+        "rawSHA256": "0c65e67703c57794e3c038607feeae4b9dc8126f4739766737d0066d55d76b4f",
+        "publicationDateNote": "No independently stated publication timestamp was located; acquisition is not publication.",
+        "publicationEventDate": "2026-11-17",
+        "previousSource": {
+          "rawFile": "data/evidence/string-confirmation-2026-11-17/live/string-confirmation-contention-sets.csv",
+          "rawSHA256": "0c65e67703c57794e3c038607feeae4b9dc8126f4739766737d0066d55d76b4f"
+        },
+        "sameBytesAsPreviousObservation": true,
+        "newSubstantiveExport": false
+      }
+    ],
+    "comparisons": [
+      {
+        "source": "reveal-day-contention-sets.csv",
+        "equal_bytes": true,
+        "sha256": "86f2ebd3764d1f3ea21d5d844cff004e271a443a3431e8ac440da7f72c67e2bf",
+        "baseline_sha256": "86f2ebd3764d1f3ea21d5d844cff004e271a443a3431e8ac440da7f72c67e2bf",
+        "rows": 891,
+        "distinct_application_ids": 891,
+        "set_ids": 263,
+        "added_ids": [],
+        "removed_ids": [],
+        "changed_fields_by_id": {}
+      },
+      {
+        "source": "string-confirmation-contention-sets.csv",
+        "equal_bytes": true,
+        "sha256": "0c65e67703c57794e3c038607feeae4b9dc8126f4739766737d0066d55d76b4f",
+        "baseline_sha256": "0c65e67703c57794e3c038607feeae4b9dc8126f4739766737d0066d55d76b4f",
+        "rows": 705,
+        "distinct_application_ids": 705,
+        "set_ids": 226,
+        "added_ids": [],
+        "removed_ids": [],
+        "changed_fields_by_id": {}
+      }
+    ]
+  },
+  "separatelyPublishedApplicationObservation": {
+    "applicationId": "WDO2627T-T45217",
+    "source": {
+      "url": "https://newgtldprogram-aps.icann.org/applications/WDO2627T-T45217/summary",
+      "publicURL": "https://newgtldprogram-aps.icann.org/applications/WDO2627T-T45217/summary",
+      "method": "GET",
+      "requestJSON": null,
+      "publicationOrUpdateAtUTC": "2026-10-07T18:00:00Z",
+      "retrievedAtUTC": "2026-12-04T21:30:00.617839+00:00",
+      "requestStartedAtUTC": null,
+      "httpStatus": 200,
+      "rawFile": "data/evidence/round-2026-followup-20261204/wdo-summary.html",
+      "rawBytes": 13660,
+      "rawSHA256": "b8837876afb51e50f4cac814887913de79f266863cadd4b2b57a545cd2ffd03c",
+      "publicationDateNote": "A public publication date does not establish the current internal status.",
+      "publicationDateBasis": "Visible Last published on label in archived official HTML"
+    },
+    "lastPublishedStatus": "Undergoing administrative check",
+    "lastPublishedAtUTC": "2026-10-07T18:00:00Z",
+    "currentInternalStatusEstablished": false,
+    "attributionToCurrentCountDiscrepanciesDocumented": false
+  },
+  "comparison": "data/evidence/round-2026-followup-20261204/comparison-by-application-id.json",
+  "addedRecordIds": [],
+  "removedRecordIds": [],
+  "changedRecordCount": 202,
+  "changedApplicationFamilyCount": 129,
+  "changedFieldCounts": {
+    "Application Status": 31,
+    "Label: Change Request": 172,
+    "Label: Comments": 5
+  },
+  "allChangedFieldsSincePreviousObservation": [
+    {
+      "recordId": "50362648T-T39052",
+      "applicationFamilyId": "50362648T-T39052",
+      "string": "jbs",
+      "applicant": "Japan Business Systems, Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "A2652T-T59922-R",
+      "applicationFamilyId": "A2652T-T59922",
+      "string": "operator",
+      "applicant": "Zero Gravity Labs Inc.",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "AP2691T-T42689",
+      "applicationFamilyId": "AP2691T-T42689",
+      "string": "anthropic",
+      "applicant": "Anthropic, PBC",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "AP2691T-T50608",
+      "applicationFamilyId": "AP2691T-T50608",
+      "string": "claude",
+      "applicant": "Anthropic, PBC",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "APEC2611T-T18932",
+      "applicationFamilyId": "APEC2611T-T18932",
+      "string": "human",
+      "applicant": "Aruba PEC S.P.A.",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "APEC2611T-T69337",
+      "applicationFamilyId": "APEC2611T-T69337",
+      "string": "aid",
+      "applicant": "Aruba PEC S.P.A.",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "APEC2611T-T95731",
+      "applicationFamilyId": "APEC2611T-T95731",
+      "string": "lab",
+      "applicant": "Aruba PEC S.P.A.",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "ARSI2666T-T15666",
+      "applicationFamilyId": "ARSI2666T-T15666",
+      "string": "leo",
+      "applicant": "Amazon Registry Services, Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "ARSI2666T-T50233",
+      "applicationFamilyId": "ARSI2666T-T50233",
+      "string": "alexa",
+      "applicant": "Amazon Registry Services, Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "ARSI2666T-T58152",
+      "applicationFamilyId": "ARSI2666T-T58152",
+      "string": "echo",
+      "applicant": "Amazon Registry Services, Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "ARSI2666T-T66071",
+      "applicationFamilyId": "ARSI2666T-T66071",
+      "string": "eero",
+      "applicant": "Amazon Registry Services, Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "ARSI2666T-T73990",
+      "applicationFamilyId": "ARSI2666T-T73990",
+      "string": "ring",
+      "applicant": "Amazon Registry Services, Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "ARSI2666T-T81909",
+      "applicationFamilyId": "ARSI2666T-T81909",
+      "string": "twitch",
+      "applicant": "Amazon Registry Services, Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "ARSI2666T-T89828",
+      "applicationFamilyId": "ARSI2666T-T89828",
+      "string": "kuiper",
+      "applicant": "Amazon Registry Services, Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "ARSI2666T-T97747",
+      "applicationFamilyId": "ARSI2666T-T97747",
+      "string": "kgs",
+      "applicant": "Amazon Registry Services, Inc.",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ],
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "BDGC2627T-T17686",
+      "applicationFamilyId": "BDGC2627T-T17686",
+      "string": "beijing",
+      "applicant": "Beijing Data Group Co., Ltd.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "C2595-T79030",
+      "applicationFamilyId": "C2595-T79030",
+      "string": "aid",
+      "applicant": "CyberPeace",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "CA2682T-T28621",
+      "applicationFamilyId": "CA2682T-T28621",
+      "string": "dpp",
+      "applicant": "CORE Association",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "CAME2598-T58164",
+      "applicationFamilyId": "CAME2598-T58164",
+      "string": "sys",
+      "applicant": "Culture and Media Education Foundation Limited",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ],
+        "Label: Comments": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "CCS2640T-T19940",
+      "applicationFamilyId": "CCS2640T-T19940",
+      "string": "aio",
+      "applicant": "Cam Connecting SARL",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "CCS2640T-T40806",
+      "applicationFamilyId": "CCS2640T-T40806",
+      "string": "only",
+      "applicant": "Cam Connecting SARL",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "CCS2640T-T56644-R",
+      "applicationFamilyId": "CCS2640T-T56644",
+      "string": "welcome",
+      "applicant": "Cam Connecting SARL",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "CCS2640T-T83292",
+      "applicationFamilyId": "CCS2640T-T83292",
+      "string": "uwu",
+      "applicant": "Cam Connecting SARL",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "CCS2640T-T97997",
+      "applicationFamilyId": "CCS2640T-T97997",
+      "string": "cams",
+      "applicant": "Cam Connecting SARL",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "CDL2651T-T31516",
+      "applicationFamilyId": "CDL2651T-T31516",
+      "string": "lugano",
+      "applicant": "Città di Lugano",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "DTL2673T-T54519",
+      "applicationFamilyId": "DTL2673T-T54519",
+      "string": "trump",
+      "applicant": "DTTM TLD, LLC",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ],
+        "Label: Comments": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "HKZI2636T-T13529",
+      "applicationFamilyId": "HKZI2636T-T13529",
+      "string": "sign",
+      "applicant": "Hong Kong Zhongze International Limited",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "HKZI2636T-T79772",
+      "applicationFamilyId": "HKZI2636T-T79772",
+      "string": "bit",
+      "applicant": "Hong Kong Zhongze International Limited",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "IG2663T-T46205",
+      "applicationFamilyId": "IG2663T-T46205",
+      "string": "con",
+      "applicant": "iRegistry GmbH",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ],
+        "Label: Comments": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IG2663T-T46205-R",
+      "applicationFamilyId": "IG2663T-T46205",
+      "string": "hello",
+      "applicant": "iRegistry GmbH",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IG2663T-T85800",
+      "applicationFamilyId": "IG2663T-T85800",
+      "string": "official",
+      "applicant": "iRegistry GmbH",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IG2663T-T85800-R",
+      "applicationFamilyId": "IG2663T-T85800",
+      "string": "original",
+      "applicant": "iRegistry GmbH",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T15412",
+      "applicationFamilyId": "IRI2679T-T15412",
+      "string": "brand",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T15412-R",
+      "applicationFamilyId": "IRI2679T-T15412",
+      "string": "product",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T16795",
+      "applicationFamilyId": "IRI2679T-T16795",
+      "string": "url",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T16795-R",
+      "applicationFamilyId": "IRI2679T-T16795",
+      "string": "goto",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T18569",
+      "applicationFamilyId": "IRI2679T-T18569",
+      "string": "pal",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T18569-R",
+      "applicationFamilyId": "IRI2679T-T18569",
+      "string": "yum",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T20440",
+      "applicationFamilyId": "IRI2679T-T20440",
+      "string": "files",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T20440-R",
+      "applicationFamilyId": "IRI2679T-T20440",
+      "string": "folder",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T24714",
+      "applicationFamilyId": "IRI2679T-T24714",
+      "string": "vibe",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T24714-R",
+      "applicationFamilyId": "IRI2679T-T24714",
+      "string": "lab",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T25468",
+      "applicationFamilyId": "IRI2679T-T25468",
+      "string": "platform",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T25468-R",
+      "applicationFamilyId": "IRI2679T-T25468",
+      "string": "calendar",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T26488",
+      "applicationFamilyId": "IRI2679T-T26488",
+      "string": "product",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T26488-R",
+      "applicationFamilyId": "IRI2679T-T26488",
+      "string": "vend",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T28109",
+      "applicationFamilyId": "IRI2679T-T28109",
+      "string": "find",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T28109-R",
+      "applicationFamilyId": "IRI2679T-T28109",
+      "string": "look",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T28359",
+      "applicationFamilyId": "IRI2679T-T28359",
+      "string": "forms",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T28359-R",
+      "applicationFamilyId": "IRI2679T-T28359",
+      "string": "survey",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T31250",
+      "applicationFamilyId": "IRI2679T-T31250",
+      "string": "corporation",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T31250-R",
+      "applicationFamilyId": "IRI2679T-T31250",
+      "string": "private",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T32633",
+      "applicationFamilyId": "IRI2679T-T32633",
+      "string": "vid",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T32633-R",
+      "applicationFamilyId": "IRI2679T-T32633",
+      "string": "air",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T33387",
+      "applicationFamilyId": "IRI2679T-T33387",
+      "string": "pod",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T33387-R",
+      "applicationFamilyId": "IRI2679T-T33387",
+      "string": "board",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T33645",
+      "applicationFamilyId": "IRI2679T-T33645",
+      "string": "mind",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T33645-R",
+      "applicationFamilyId": "IRI2679T-T33645",
+      "string": "think",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T34407",
+      "applicationFamilyId": "IRI2679T-T34407",
+      "string": "account",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ],
+        "Label: Comments": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T34407-R",
+      "applicationFamilyId": "IRI2679T-T34407",
+      "string": "crew",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T36028",
+      "applicationFamilyId": "IRI2679T-T36028",
+      "string": "stupid",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T36028-R",
+      "applicationFamilyId": "IRI2679T-T36028",
+      "string": "funny",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T36278",
+      "applicationFamilyId": "IRI2679T-T36278",
+      "string": "get",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T36278-R",
+      "applicationFamilyId": "IRI2679T-T36278",
+      "string": "way",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T39169",
+      "applicationFamilyId": "IRI2679T-T39169",
+      "string": "cast",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T39169-R",
+      "applicationFamilyId": "IRI2679T-T39169",
+      "string": "view",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T40552",
+      "applicationFamilyId": "IRI2679T-T40552",
+      "string": "visit",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T40552-R",
+      "applicationFamilyId": "IRI2679T-T40552",
+      "string": "via",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T41306",
+      "applicationFamilyId": "IRI2679T-T41306",
+      "string": "profile",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T41306-R",
+      "applicationFamilyId": "IRI2679T-T41306",
+      "string": "about",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T41564",
+      "applicationFamilyId": "IRI2679T-T41564",
+      "string": "portal",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T41564-R",
+      "applicationFamilyId": "IRI2679T-T41564",
+      "string": "portfolio",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T44197",
+      "applicationFamilyId": "IRI2679T-T44197",
+      "string": "good",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T44197-R",
+      "applicationFamilyId": "IRI2679T-T44197",
+      "string": "special",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T44455",
+      "applicationFamilyId": "IRI2679T-T44455",
+      "string": "cart",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T44455-R",
+      "applicationFamilyId": "IRI2679T-T44455",
+      "string": "easy",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T47088",
+      "applicationFamilyId": "IRI2679T-T47088",
+      "string": "create",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T47088-R",
+      "applicationFamilyId": "IRI2679T-T47088",
+      "string": "develop",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T48471",
+      "applicationFamilyId": "IRI2679T-T48471",
+      "string": "wallet",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T48471-R",
+      "applicationFamilyId": "IRI2679T-T48471",
+      "string": "key",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T49225",
+      "applicationFamilyId": "IRI2679T-T49225",
+      "string": "robot",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T49225-R",
+      "applicationFamilyId": "IRI2679T-T49225",
+      "string": "engine",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T52374",
+      "applicationFamilyId": "IRI2679T-T52374",
+      "string": "comedy",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T52374-R",
+      "applicationFamilyId": "IRI2679T-T52374",
+      "string": "haha",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T53136",
+      "applicationFamilyId": "IRI2679T-T53136",
+      "string": "agent",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T53136-R",
+      "applicationFamilyId": "IRI2679T-T53136",
+      "string": "advice",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T56656",
+      "applicationFamilyId": "IRI2679T-T56656",
+      "string": "say",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T56656-R",
+      "applicationFamilyId": "IRI2679T-T56656",
+      "string": "teach",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T57144",
+      "applicationFamilyId": "IRI2679T-T57144",
+      "string": "legacy",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T57144-R",
+      "applicationFamilyId": "IRI2679T-T57144",
+      "string": "forever",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T57402",
+      "applicationFamilyId": "IRI2679T-T57402",
+      "string": "project",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T57402-R",
+      "applicationFamilyId": "IRI2679T-T57402",
+      "string": "contest",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T60293",
+      "applicationFamilyId": "IRI2679T-T60293",
+      "string": "consult",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T60293-R",
+      "applicationFamilyId": "IRI2679T-T60293",
+      "string": "account",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T61055",
+      "applicationFamilyId": "IRI2679T-T61055",
+      "string": "crypto",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T61055-R",
+      "applicationFamilyId": "IRI2679T-T61055",
+      "string": "connect",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T65063",
+      "applicationFamilyId": "IRI2679T-T65063",
+      "string": "list",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T65063-R",
+      "applicationFamilyId": "IRI2679T-T65063",
+      "string": "note",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T65321",
+      "applicationFamilyId": "IRI2679T-T65321",
+      "string": "real",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T65321-R",
+      "applicationFamilyId": "IRI2679T-T65321",
+      "string": "fav",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T65817",
+      "applicationFamilyId": "IRI2679T-T65817",
+      "string": "all",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T65817-R",
+      "applicationFamilyId": "IRI2679T-T65817",
+      "string": "huge",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T67954",
+      "applicationFamilyId": "IRI2679T-T67954",
+      "string": "hub",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T67954-R",
+      "applicationFamilyId": "IRI2679T-T67954",
+      "string": "lend",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T68212",
+      "applicationFamilyId": "IRI2679T-T68212",
+      "string": "gaming",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T68212-R",
+      "applicationFamilyId": "IRI2679T-T68212",
+      "string": "mvp",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T68974",
+      "applicationFamilyId": "IRI2679T-T68974",
+      "string": "nft",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T68974-R",
+      "applicationFamilyId": "IRI2679T-T68974",
+      "string": "log",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T70845",
+      "applicationFamilyId": "IRI2679T-T70845",
+      "string": "donate",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T70845-R",
+      "applicationFamilyId": "IRI2679T-T70845",
+      "string": "elect",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T72228",
+      "applicationFamilyId": "IRI2679T-T72228",
+      "string": "yes",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T72228-R",
+      "applicationFamilyId": "IRI2679T-T72228",
+      "string": "anime",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T72982",
+      "applicationFamilyId": "IRI2679T-T72982",
+      "string": "max",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T72982-R",
+      "applicationFamilyId": "IRI2679T-T72982",
+      "string": "epic",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T73240",
+      "applicationFamilyId": "IRI2679T-T73240",
+      "string": "wealth",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T73240-R",
+      "applicationFamilyId": "IRI2679T-T73240",
+      "string": "advisors",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T73736",
+      "applicationFamilyId": "IRI2679T-T73736",
+      "string": "ask",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T73736-R",
+      "applicationFamilyId": "IRI2679T-T73736",
+      "string": "pal",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T75119",
+      "applicationFamilyId": "IRI2679T-T75119",
+      "string": "share",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T75119-R",
+      "applicationFamilyId": "IRI2679T-T75119",
+      "string": "story",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T75873",
+      "applicationFamilyId": "IRI2679T-T75873",
+      "string": "impact",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T75873-R",
+      "applicationFamilyId": "IRI2679T-T75873",
+      "string": "purpose",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T76893",
+      "applicationFamilyId": "IRI2679T-T76893",
+      "string": "lend",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T76893-R",
+      "applicationFamilyId": "IRI2679T-T76893",
+      "string": "lesson",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T78764",
+      "applicationFamilyId": "IRI2679T-T78764",
+      "string": "demo",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T78764-R",
+      "applicationFamilyId": "IRI2679T-T78764",
+      "string": "try",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T79264",
+      "applicationFamilyId": "IRI2679T-T79264",
+      "string": "plex",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T80147",
+      "applicationFamilyId": "IRI2679T-T80147",
+      "string": "zen",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T80147-R",
+      "applicationFamilyId": "IRI2679T-T80147",
+      "string": "happy",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T80405",
+      "applicationFamilyId": "IRI2679T-T80405",
+      "string": "commerce",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T80405-R",
+      "applicationFamilyId": "IRI2679T-T80405",
+      "string": "invest",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T80651",
+      "applicationFamilyId": "IRI2679T-T80651",
+      "string": "owl",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T81159",
+      "applicationFamilyId": "IRI2679T-T81159",
+      "string": "well",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T81159-R",
+      "applicationFamilyId": "IRI2679T-T81159",
+      "string": "grow",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T81655",
+      "applicationFamilyId": "IRI2679T-T81655",
+      "string": "backup",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T81655-R",
+      "applicationFamilyId": "IRI2679T-T81655",
+      "string": "pdf",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T83038",
+      "applicationFamilyId": "IRI2679T-T83038",
+      "string": "slides",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T83038-R",
+      "applicationFamilyId": "IRI2679T-T83038",
+      "string": "present",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T83792",
+      "applicationFamilyId": "IRI2679T-T83792",
+      "string": "invite",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T83792-R",
+      "applicationFamilyId": "IRI2679T-T83792",
+      "string": "only",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T86683",
+      "applicationFamilyId": "IRI2679T-T86683",
+      "string": "creator",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T86683-R",
+      "applicationFamilyId": "IRI2679T-T86683",
+      "string": "artist",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T88066",
+      "applicationFamilyId": "IRI2679T-T88066",
+      "string": "sell",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T88066-R",
+      "applicationFamilyId": "IRI2679T-T88066",
+      "string": "drink",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T88324",
+      "applicationFamilyId": "IRI2679T-T88324",
+      "string": "hello",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T88324-R",
+      "applicationFamilyId": "IRI2679T-T88324",
+      "string": "fact",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T88332",
+      "applicationFamilyId": "IRI2679T-T88332",
+      "string": "globe",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T88332-R",
+      "applicationFamilyId": "IRI2679T-T88332",
+      "string": "english",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T88820",
+      "applicationFamilyId": "IRI2679T-T88820",
+      "string": "merch",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T88820-R",
+      "applicationFamilyId": "IRI2679T-T88820",
+      "string": "mart",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T89574",
+      "applicationFamilyId": "IRI2679T-T89574",
+      "string": "big",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T89574-R",
+      "applicationFamilyId": "IRI2679T-T89574",
+      "string": "mega",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T90957",
+      "applicationFamilyId": "IRI2679T-T90957",
+      "string": "stats",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T90957-R",
+      "applicationFamilyId": "IRI2679T-T90957",
+      "string": "index",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T91711",
+      "applicationFamilyId": "IRI2679T-T91711",
+      "string": "learn",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T91711-R",
+      "applicationFamilyId": "IRI2679T-T91711",
+      "string": "learning",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T91969",
+      "applicationFamilyId": "IRI2679T-T91969",
+      "string": "great",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T91969-R",
+      "applicationFamilyId": "IRI2679T-T91969",
+      "string": "super",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T92731",
+      "applicationFamilyId": "IRI2679T-T92731",
+      "string": "look",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T92731-R",
+      "applicationFamilyId": "IRI2679T-T92731",
+      "string": "catalog",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T94602",
+      "applicationFamilyId": "IRI2679T-T94602",
+      "string": "fam",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T94602-R",
+      "applicationFamilyId": "IRI2679T-T94602",
+      "string": "gym",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T96739",
+      "applicationFamilyId": "IRI2679T-T96739",
+      "string": "omg",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T96739-R",
+      "applicationFamilyId": "IRI2679T-T96739",
+      "string": "xoxo",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T96997",
+      "applicationFamilyId": "IRI2679T-T96997",
+      "string": "wiz",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T96997-R",
+      "applicationFamilyId": "IRI2679T-T96997",
+      "string": "hero",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T97493",
+      "applicationFamilyId": "IRI2679T-T97493",
+      "string": "brain",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T97493-R",
+      "applicationFamilyId": "IRI2679T-T97493",
+      "string": "source",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T98876",
+      "applicationFamilyId": "IRI2679T-T98876",
+      "string": "trip",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T98876-R",
+      "applicationFamilyId": "IRI2679T-T98876",
+      "string": "cosmetics",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T99888",
+      "applicationFamilyId": "IRI2679T-T99888",
+      "string": "hire",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T99888-R",
+      "applicationFamilyId": "IRI2679T-T99888",
+      "string": "fix",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "KCL2693T-T23960",
+      "applicationFamilyId": "KCL2693T-T23960",
+      "string": "xn--kbt444f",
+      "applicant": "KNET Co., Ltd.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "KCL2693T-T23960-R",
+      "applicationFamilyId": "KCL2693T-T23960",
+      "string": "brand",
+      "applicant": "KNET Co., Ltd.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "KCL2693T-T31879",
+      "applicationFamilyId": "KCL2693T-T31879",
+      "string": "xn--jvr800e",
+      "applicant": "KNET Co., Ltd.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "KCL2693T-T31879-R",
+      "applicationFamilyId": "KCL2693T-T31879",
+      "string": "ipr",
+      "applicant": "KNET Co., Ltd.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "LFGL2683T-T20815",
+      "applicationFamilyId": "LFGL2683T-T20815",
+      "string": "cap",
+      "applicant": "Link Freedom Group Ltd",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "LFGL2683T-T46709",
+      "applicationFamilyId": "LFGL2683T-T46709",
+      "string": "gen",
+      "applicant": "Link Freedom Group Ltd",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "LFGL2683T-T58148",
+      "applicationFamilyId": "LFGL2683T-T58148",
+      "string": "zzz",
+      "applicant": "Link Freedom Group Ltd",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "LFGL2683T-T66067",
+      "applicationFamilyId": "LFGL2683T-T66067",
+      "string": "gpt",
+      "applicant": "Link Freedom Group Ltd",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "LFGL2683T-T89824",
+      "applicationFamilyId": "LFGL2683T-T89824",
+      "string": "hello",
+      "applicant": "Link Freedom Group Ltd",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "LFGL2683T-T94852",
+      "applicationFamilyId": "LFGL2683T-T94852",
+      "string": "jet",
+      "applicant": "Link Freedom Group Ltd",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "LFGL2683T-T94977-R",
+      "applicationFamilyId": "LFGL2683T-T94977",
+      "string": "industry",
+      "applicant": "Link Freedom Group Ltd",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "LL2624T-T62551",
+      "applicationFamilyId": "LL2624T-T62551",
+      "string": "good",
+      "applicant": "LeapSense Limited",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "LL2624T-T70470",
+      "applicationFamilyId": "LL2624T-T70470",
+      "string": "key",
+      "applicant": "LeapSense Limited",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "MADI2580-T89840",
+      "applicationFamilyId": "MADI2580-T89840",
+      "string": "lab",
+      "applicant": "Make A Difference Institute Limited",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "NA2626T-T72240",
+      "applicationFamilyId": "NA2626T-T72240",
+      "string": "way",
+      "applicant": "ShortDot (Ireland) Limited",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "NA2646T-T24210",
+      "applicationFamilyId": "NA2646T-T24210",
+      "string": "xn--qubec-csa",
+      "applicant": "PointQuébec Inc",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ],
+        "Label: Comments": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "NIF2590-T63192",
+      "applicationFamilyId": "NIF2590-T63192",
+      "string": "dns",
+      "applicant": "Nepal Internet Foundation",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "NPL2622T-T22956",
+      "applicationFamilyId": "NPL2622T-T22956",
+      "string": "firm",
+      "applicant": "NETDREAM PTE. LTD.",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "NPL2622T-T38794",
+      "applicationFamilyId": "NPL2622T-T38794",
+      "string": "pop",
+      "applicant": "NETDREAM PTE. LTD.",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "NSL2674T-T89586",
+      "applicationFamilyId": "NSL2674T-T89586",
+      "string": "brain",
+      "applicant": "NAME SPACE LLC",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "RAI2657T-T39048",
+      "applicationFamilyId": "RAI2657T-T39048",
+      "string": "epic",
+      "applicant": "Registered Agents Inc",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "RAI2657T-T70724",
+      "applicationFamilyId": "RAI2657T-T70724",
+      "string": "identity",
+      "applicant": "Registered Agents Inc",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "RC2658T-T44326",
+      "applicationFamilyId": "RC2658T-T44326",
+      "string": "railway",
+      "applicant": "Railway Corporation",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "SDI2694T-T24464",
+      "applicationFamilyId": "SDI2694T-T24464",
+      "string": "swi",
+      "applicant": "SWI DOMAINS INC.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "SL2624T-T22323",
+      "applicationFamilyId": "SL2624T-T22323",
+      "string": "stripe",
+      "applicant": "Stripe, LLC",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "SL2630T-T63434",
+      "applicationFamilyId": "SL2630T-T63434",
+      "string": "quantum",
+      "applicant": "Steelhead LLC",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "XI2694T-T39173",
+      "applicationFamilyId": "XI2694T-T39173",
+      "string": "xn--6oqv20b1zgzxr",
+      "applicant": "XRegistry Incorporated",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "XL2625T-T69224",
+      "applicationFamilyId": "XL2625T-T69224",
+      "string": "soft",
+      "applicant": "XYZ.COM LLC",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "XL2625T-T80284",
+      "applicationFamilyId": "XL2625T-T80284",
+      "string": "bnb",
+      "applicant": "XYZ.COM LLC",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ]
+      }
+    },
+    {
+      "recordId": "YFTZ2669T-T39431",
+      "applicationFamilyId": "YFTZ2669T-T39431",
+      "string": "yueyang",
+      "applicant": "Yueyang Free Trade Zone Investment Co., LTD",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    }
+  ],
+  "statusChangesSincePreviousObservation": [
+    {
+      "applicationId": "A2652T-T59922-R",
+      "string": "operator",
+      "applicant": "Zero Gravity Labs Inc.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "APEC2611T-T18932",
+      "string": "human",
+      "applicant": "Aruba PEC S.P.A.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "APEC2611T-T69337",
+      "string": "aid",
+      "applicant": "Aruba PEC S.P.A.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "APEC2611T-T95731",
+      "string": "lab",
+      "applicant": "Aruba PEC S.P.A.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "ARSI2666T-T97747",
+      "string": "kgs",
+      "applicant": "Amazon Registry Services, Inc.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "C2595-T79030",
+      "string": "aid",
+      "applicant": "CyberPeace",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "CA2682T-T28621",
+      "string": "dpp",
+      "applicant": "CORE Association",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "CAME2598-T58164",
+      "string": "sys",
+      "applicant": "Culture and Media Education Foundation Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "HKZI2636T-T13529",
+      "string": "sign",
+      "applicant": "Hong Kong Zhongze International Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "HKZI2636T-T79772",
+      "string": "bit",
+      "applicant": "Hong Kong Zhongze International Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LFGL2683T-T20815",
+      "string": "cap",
+      "applicant": "Link Freedom Group Ltd",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LFGL2683T-T46709",
+      "string": "gen",
+      "applicant": "Link Freedom Group Ltd",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LFGL2683T-T58148",
+      "string": "zzz",
+      "applicant": "Link Freedom Group Ltd",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LFGL2683T-T66067",
+      "string": "gpt",
+      "applicant": "Link Freedom Group Ltd",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LFGL2683T-T89824",
+      "string": "hello",
+      "applicant": "Link Freedom Group Ltd",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LFGL2683T-T94852",
+      "string": "jet",
+      "applicant": "Link Freedom Group Ltd",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LFGL2683T-T94977-R",
+      "string": "industry",
+      "applicant": "Link Freedom Group Ltd",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LL2624T-T62551",
+      "string": "good",
+      "applicant": "LeapSense Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LL2624T-T70470",
+      "string": "key",
+      "applicant": "LeapSense Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "MADI2580-T89840",
+      "string": "lab",
+      "applicant": "Make A Difference Institute Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NA2626T-T72240",
+      "string": "way",
+      "applicant": "ShortDot (Ireland) Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NIF2590-T63192",
+      "string": "dns",
+      "applicant": "Nepal Internet Foundation",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NPL2622T-T22956",
+      "string": "firm",
+      "applicant": "NETDREAM PTE. LTD.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NPL2622T-T38794",
+      "string": "pop",
+      "applicant": "NETDREAM PTE. LTD.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NSL2674T-T89586",
+      "string": "brain",
+      "applicant": "NAME SPACE LLC",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "RAI2657T-T39048",
+      "string": "epic",
+      "applicant": "Registered Agents Inc",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "RAI2657T-T70724",
+      "string": "identity",
+      "applicant": "Registered Agents Inc",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "SL2630T-T63434",
+      "string": "quantum",
+      "applicant": "Steelhead LLC",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "XI2694T-T39173",
+      "string": "xn--6oqv20b1zgzxr",
+      "applicant": "XRegistry Incorporated",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "XL2625T-T69224",
+      "string": "soft",
+      "applicant": "XYZ.COM LLC",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "XL2625T-T80284",
+      "string": "bnb",
+      "applicant": "XYZ.COM LLC",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    }
+  ],
+  "statusChangesSinceFrozen17": [
+    {
+      "applicationId": "A2652T-T59922-R",
+      "string": "operator",
+      "applicant": "Zero Gravity Labs Inc.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "A2652T-T75760",
+      "string": "robot",
+      "applicant": "Zero Gravity Labs Inc.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "AEI2688T-T84808",
+      "string": "asi",
+      "applicant": "Adhara Exploration, Inc.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "AI2686T-T93348",
+      "string": "airliquide",
+      "applicant": "L'Air Liquide, société anonyme pour l'Étude et l'Exploitation des procédés Georges Claude",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "APEC2611T-T11013",
+      "string": "easy",
+      "applicant": "Aruba PEC S.P.A.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "APEC2611T-T18932",
+      "string": "human",
+      "applicant": "Aruba PEC S.P.A.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "APEC2611T-T69337",
+      "string": "aid",
+      "applicant": "Aruba PEC S.P.A.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "APEC2611T-T95731",
+      "string": "lab",
+      "applicant": "Aruba PEC S.P.A.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "ARSI2666T-T97747",
+      "string": "kgs",
+      "applicant": "Amazon Registry Services, Inc.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "BEI2691T-T99138",
+      "string": "craft",
+      "applicant": "Bellatrix Exploration, Inc.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "BGNT2696T-T98747",
+      "string": "pop",
+      "applicant": "Beijing Guoxu Network Technology Co., Ltd.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "C2595-T79030",
+      "string": "aid",
+      "applicant": "CyberPeace",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "CA2682T-T28621",
+      "string": "dpp",
+      "applicant": "CORE Association",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "CAME2598-T58164",
+      "string": "sys",
+      "applicant": "Culture and Media Education Foundation Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "CCS2640T-T43697",
+      "string": "gaming",
+      "applicant": "Cam Connecting SARL",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "CCS2640T-T48725",
+      "string": "order",
+      "applicant": "Cam Connecting SARL",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "CCS2640T-T59535",
+      "string": "gym",
+      "applicant": "Cam Connecting SARL",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "CCS2640T-T64563",
+      "string": "official",
+      "applicant": "Cam Connecting SARL",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "CCS2640T-T75373",
+      "string": "max",
+      "applicant": "Cam Connecting SARL",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "CCS2640T-T99130",
+      "string": "zen",
+      "applicant": "Cam Connecting SARL",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "CS2676T-T34770",
+      "string": "auth",
+      "applicant": "Codyssey SL",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "EDCL2689T-T11150",
+      "string": "crypto",
+      "applicant": "ECHO Domain Co L.L.C.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "EDCL2689T-T68091",
+      "string": "api",
+      "applicant": "ECHO Domain Co L.L.C.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "EDCL2689T-T94739",
+      "string": "agent",
+      "applicant": "ECHO Domain Co L.L.C.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "FEI2676T-T60926",
+      "string": "intelligence",
+      "applicant": "Fomalhaut Exploration, Inc.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "GEI2639T-T18440",
+      "string": "kit",
+      "applicant": "Gacrux Exploration, Inc",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "HKZI2636T-T13529",
+      "string": "sign",
+      "applicant": "Hong Kong Zhongze International Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "HKZI2636T-T79772",
+      "string": "bit",
+      "applicant": "Hong Kong Zhongze International Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "HU2684T-T32145",
+      "string": "hub",
+      "applicant": "Hostinger UAB",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "HU2684T-T42201",
+      "string": "gen",
+      "applicant": "Hostinger UAB",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "HU2684T-T81042",
+      "string": "lab",
+      "applicant": "Hostinger UAB",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "INC2624T-T96235",
+      "string": "bit",
+      "applicant": "Internet Naming Company",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "ITL2677T-T15916",
+      "string": "robot",
+      "applicant": "Ipollo Tech Ltd",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "ITL2677T-T74240",
+      "string": "agent",
+      "applicant": "Ipollo Tech Ltd",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LFGL2683T-T20815",
+      "string": "cap",
+      "applicant": "Link Freedom Group Ltd",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LFGL2683T-T46709",
+      "string": "gen",
+      "applicant": "Link Freedom Group Ltd",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LFGL2683T-T58148",
+      "string": "zzz",
+      "applicant": "Link Freedom Group Ltd",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LFGL2683T-T66067",
+      "string": "gpt",
+      "applicant": "Link Freedom Group Ltd",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LFGL2683T-T89824",
+      "string": "hello",
+      "applicant": "Link Freedom Group Ltd",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LFGL2683T-T94852",
+      "string": "jet",
+      "applicant": "Link Freedom Group Ltd",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LFGL2683T-T94977-R",
+      "string": "industry",
+      "applicant": "Link Freedom Group Ltd",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LL2624T-T62551",
+      "string": "good",
+      "applicant": "LeapSense Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "LL2624T-T70470",
+      "string": "key",
+      "applicant": "LeapSense Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "MADI2580-T89840",
+      "string": "lab",
+      "applicant": "Make A Difference Institute Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "MEI2627T-T58035",
+      "string": "maker",
+      "applicant": "Menkalinan Exploration, Inc.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "MEI2627T-T73873",
+      "string": "mart",
+      "applicant": "Menkalinan Exploration, Inc.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NA2626T-T14670",
+      "string": "agi",
+      "applicant": "ShortDot (Ireland) Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NA2626T-T30508",
+      "string": "ace",
+      "applicant": "ShortDot (Ireland) Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NA2626T-T32387",
+      "string": "good",
+      "applicant": "ShortDot (Ireland) Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NA2626T-T38427",
+      "string": "omg",
+      "applicant": "ShortDot (Ireland) Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NA2626T-T46346",
+      "string": "api",
+      "applicant": "ShortDot (Ireland) Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NA2626T-T48225",
+      "string": "fix",
+      "applicant": "ShortDot (Ireland) Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NA2626T-T54761",
+      "string": "lab",
+      "applicant": "ShortDot (Ireland) Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NA2626T-T63059",
+      "string": "ask",
+      "applicant": "ShortDot (Ireland) Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NA2626T-T64063",
+      "string": "tap",
+      "applicant": "ShortDot (Ireland) Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NA2626T-T65696",
+      "string": "hub",
+      "applicant": "ShortDot (Ireland) Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NA2626T-T70103",
+      "string": "fab",
+      "applicant": "ShortDot (Ireland) Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NA2626T-T72240",
+      "string": "way",
+      "applicant": "ShortDot (Ireland) Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NA2626T-T80159",
+      "string": "mcp",
+      "applicant": "ShortDot (Ireland) Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NA2626T-T90969",
+      "string": "pop",
+      "applicant": "ShortDot (Ireland) Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NA2626T-T98888",
+      "string": "zen",
+      "applicant": "ShortDot (Ireland) Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NIF2590-T63192",
+      "string": "dns",
+      "applicant": "Nepal Internet Foundation",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NPL2622T-T22956",
+      "string": "firm",
+      "applicant": "NETDREAM PTE. LTD.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NPL2622T-T38794",
+      "string": "pop",
+      "applicant": "NETDREAM PTE. LTD.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NSL2674T-T89586",
+      "string": "brain",
+      "applicant": "NAME SPACE LLC",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NTG2671T-T12150",
+      "string": "share",
+      "applicant": "NextGEN TLDs GmbH",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "NTG2671T-T13787",
+      "string": "ultra",
+      "applicant": "NextGEN TLDs GmbH",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "OI2692T-T96497",
+      "string": "loop",
+      "applicant": "Oinkadot Inc",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "PEI2617T-T23468",
+      "string": "path",
+      "applicant": "Pollux Exploration, Inc.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "RAI2657T-T39048",
+      "string": "epic",
+      "applicant": "Registered Agents Inc",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "RAI2657T-T70724",
+      "string": "identity",
+      "applicant": "Registered Agents Inc",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "REI2641T-T20577",
+      "string": "view",
+      "applicant": "Regulus Exploration, Inc.",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "SL2630T-T63434",
+      "string": "quantum",
+      "applicant": "Steelhead LLC",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "TL2645T-T30242",
+      "string": "zen",
+      "applicant": "TechEdge Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "TL2645T-T79897",
+      "string": "leo",
+      "applicant": "TechEdge Limited",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "VNTL2649T-T52249",
+      "string": "portal",
+      "applicant": "VANT NEXUS TECHNOLOGIES LLC",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "XCI2688T-T41810",
+      "string": "ion",
+      "applicant": "XServer Cloud Incorporated",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "XCI2688T-T62426",
+      "string": "gaming",
+      "applicant": "XServer Cloud Incorporated",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "XCI2688T-T81155",
+      "string": "brand",
+      "applicant": "XServer Cloud Incorporated",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "XI2694T-T18057",
+      "string": "key",
+      "applicant": "XRegistry Incorporated",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "XI2694T-T39173",
+      "string": "xn--6oqv20b1zgzxr",
+      "applicant": "XRegistry Incorporated",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "XL2625T-T69224",
+      "string": "soft",
+      "applicant": "XYZ.COM LLC",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    },
+    {
+      "applicationId": "XL2625T-T80284",
+      "string": "bnb",
+      "applicant": "XYZ.COM LLC",
+      "previousStatus": "Active",
+      "currentStatus": "Withdrawn"
+    }
+  ],
+  "withdrawalSummaryEvidence": "data/evidence/round-2026-followup-20261204/withdrawals-31-official-summary-corroboration.json",
+  "withdrawalSummaryPublicationDateCounts": {
+    "2026-11-27": 30,
+    "2026-12-02": 1
+  },
+  "withdrawalEffectiveDates": null,
+  "currentExactStringOverlap": {
+    "classification": "Project analysis of official ICANN APS data; calculated counts are not totals declared by ICANN.",
+    "basis": "Project-derived exact-primary-string overlaps among current visible Active new gTLD applications. These are not a newly published ICANN contention determination. The official 17 November contention CSV remains separately frozen at 226 sets / 705 rows.",
+    "newPrimaryApplications": 1516,
+    "newPrimaryStrings": 1114,
+    "groups": 213,
+    "applicationsInGroups": 615,
+    "isNewOfficialContentionDetermination": false,
+    "official17NovemberReference": {
+      "sets": 226,
+      "applicationRows": 705,
+      "source": "data/evidence/string-confirmation-2026-11-17/live/string-confirmation-contention-sets.csv",
+      "sha256": "0c65e67703c57794e3c038607feeae4b9dc8126f4739766737d0066d55d76b4f"
+    },
+    "groupsNowWithOneActiveVisibleApplication": [
+      {
+        "string": "bnb",
+        "previousApplicationIds": [
+          "LFGL2683T-T71220",
+          "XL2625T-T80284"
+        ],
+        "currentActiveApplicationIds": [
+          "LFGL2683T-T71220"
+        ],
+        "officialResolutionInferred": false
+      },
+      {
+        "string": "cap",
+        "previousApplicationIds": [
+          "LFGL2683T-T20815",
+          "XL2625T-T39552"
+        ],
+        "currentActiveApplicationIds": [
+          "XL2625T-T39552"
+        ],
+        "officialResolutionInferred": false
+      },
+      {
+        "string": "dns",
+        "previousApplicationIds": [
+          "NIF2590-T63192",
+          "SI2639T-T82042"
+        ],
+        "currentActiveApplicationIds": [
+          "SI2639T-T82042"
+        ],
+        "officialResolutionInferred": false
+      },
+      {
+        "string": "epic",
+        "previousApplicationIds": [
+          "ESC2616T-T27738",
+          "RAI2657T-T39048"
+        ],
+        "currentActiveApplicationIds": [
+          "ESC2616T-T27738"
+        ],
+        "officialResolutionInferred": false
+      },
+      {
+        "string": "identity",
+        "previousApplicationIds": [
+          "RAI2657T-T70724",
+          "TT2652T-T52120"
+        ],
+        "currentActiveApplicationIds": [
+          "TT2652T-T52120"
+        ],
+        "officialResolutionInferred": false
+      },
+      {
+        "string": "jet",
+        "previousApplicationIds": [
+          "LFGL2683T-T94852",
+          "XL2625T-T17178"
+        ],
+        "currentActiveApplicationIds": [
+          "XL2625T-T17178"
+        ],
+        "officialResolutionInferred": false
+      },
+      {
+        "string": "lab",
+        "previousApplicationIds": [
+          "APEC2611T-T95731",
+          "MADI2580-T89840",
+          "WEI2642T-T36415"
+        ],
+        "currentActiveApplicationIds": [
+          "WEI2642T-T36415"
+        ],
+        "officialResolutionInferred": false
+      },
+      {
+        "string": "soft",
+        "previousApplicationIds": [
+          "LFGL2683T-T98497",
+          "XL2625T-T69224"
+        ],
+        "currentActiveApplicationIds": [
+          "LFGL2683T-T98497"
+        ],
+        "officialResolutionInferred": false
+      },
+      {
+        "string": "zzz",
+        "previousApplicationIds": [
+          "LFGL2683T-T58148",
+          "XL2625T-T39427"
+        ],
+        "currentActiveApplicationIds": [
+          "XL2625T-T39427"
+        ],
+        "officialResolutionInferred": false
+      }
+    ]
+  },
+  "selectedReplacements": {
+    "previous": 152,
+    "current": 152,
+    "addedApplicationIds": [],
+    "removedApplicationIds": []
+  },
+  "changeRequestLabelFollowup": {
+    "changedRecordCount": 172,
+    "applicationFamilyCount": 99,
+    "records": [
+      {
+        "recordId": "50362648T-T39052",
+        "applicationFamilyId": "50362648T-T39052",
+        "string": "jbs",
+        "applicant": "Japan Business Systems, Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "AP2691T-T42689",
+        "applicationFamilyId": "AP2691T-T42689",
+        "string": "anthropic",
+        "applicant": "Anthropic, PBC",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "AP2691T-T50608",
+        "applicationFamilyId": "AP2691T-T50608",
+        "string": "claude",
+        "applicant": "Anthropic, PBC",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "ARSI2666T-T15666",
+        "applicationFamilyId": "ARSI2666T-T15666",
+        "string": "leo",
+        "applicant": "Amazon Registry Services, Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "ARSI2666T-T50233",
+        "applicationFamilyId": "ARSI2666T-T50233",
+        "string": "alexa",
+        "applicant": "Amazon Registry Services, Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "ARSI2666T-T58152",
+        "applicationFamilyId": "ARSI2666T-T58152",
+        "string": "echo",
+        "applicant": "Amazon Registry Services, Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "ARSI2666T-T66071",
+        "applicationFamilyId": "ARSI2666T-T66071",
+        "string": "eero",
+        "applicant": "Amazon Registry Services, Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "ARSI2666T-T73990",
+        "applicationFamilyId": "ARSI2666T-T73990",
+        "string": "ring",
+        "applicant": "Amazon Registry Services, Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "ARSI2666T-T81909",
+        "applicationFamilyId": "ARSI2666T-T81909",
+        "string": "twitch",
+        "applicant": "Amazon Registry Services, Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "ARSI2666T-T89828",
+        "applicationFamilyId": "ARSI2666T-T89828",
+        "string": "kuiper",
+        "applicant": "Amazon Registry Services, Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "ARSI2666T-T97747",
+        "applicationFamilyId": "ARSI2666T-T97747",
+        "string": "kgs",
+        "applicant": "Amazon Registry Services, Inc.",
+        "changes": {
+          "Application Status": [
+            "Active",
+            "Withdrawn"
+          ],
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "BDGC2627T-T17686",
+        "applicationFamilyId": "BDGC2627T-T17686",
+        "string": "beijing",
+        "applicant": "Beijing Data Group Co., Ltd.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "CCS2640T-T19940",
+        "applicationFamilyId": "CCS2640T-T19940",
+        "string": "aio",
+        "applicant": "Cam Connecting SARL",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "CCS2640T-T40806",
+        "applicationFamilyId": "CCS2640T-T40806",
+        "string": "only",
+        "applicant": "Cam Connecting SARL",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "CCS2640T-T56644-R",
+        "applicationFamilyId": "CCS2640T-T56644",
+        "string": "welcome",
+        "applicant": "Cam Connecting SARL",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "CCS2640T-T83292",
+        "applicationFamilyId": "CCS2640T-T83292",
+        "string": "uwu",
+        "applicant": "Cam Connecting SARL",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "CCS2640T-T97997",
+        "applicationFamilyId": "CCS2640T-T97997",
+        "string": "cams",
+        "applicant": "Cam Connecting SARL",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "CDL2651T-T31516",
+        "applicationFamilyId": "CDL2651T-T31516",
+        "string": "lugano",
+        "applicant": "Città di Lugano",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "DTL2673T-T54519",
+        "applicationFamilyId": "DTL2673T-T54519",
+        "string": "trump",
+        "applicant": "DTTM TLD, LLC",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ],
+          "Label: Comments": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IG2663T-T46205",
+        "applicationFamilyId": "IG2663T-T46205",
+        "string": "con",
+        "applicant": "iRegistry GmbH",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ],
+          "Label: Comments": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IG2663T-T46205-R",
+        "applicationFamilyId": "IG2663T-T46205",
+        "string": "hello",
+        "applicant": "iRegistry GmbH",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IG2663T-T85800",
+        "applicationFamilyId": "IG2663T-T85800",
+        "string": "official",
+        "applicant": "iRegistry GmbH",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IG2663T-T85800-R",
+        "applicationFamilyId": "IG2663T-T85800",
+        "string": "original",
+        "applicant": "iRegistry GmbH",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T15412",
+        "applicationFamilyId": "IRI2679T-T15412",
+        "string": "brand",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T15412-R",
+        "applicationFamilyId": "IRI2679T-T15412",
+        "string": "product",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T16795",
+        "applicationFamilyId": "IRI2679T-T16795",
+        "string": "url",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T16795-R",
+        "applicationFamilyId": "IRI2679T-T16795",
+        "string": "goto",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T18569",
+        "applicationFamilyId": "IRI2679T-T18569",
+        "string": "pal",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T18569-R",
+        "applicationFamilyId": "IRI2679T-T18569",
+        "string": "yum",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T20440",
+        "applicationFamilyId": "IRI2679T-T20440",
+        "string": "files",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T20440-R",
+        "applicationFamilyId": "IRI2679T-T20440",
+        "string": "folder",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T24714",
+        "applicationFamilyId": "IRI2679T-T24714",
+        "string": "vibe",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T24714-R",
+        "applicationFamilyId": "IRI2679T-T24714",
+        "string": "lab",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T25468",
+        "applicationFamilyId": "IRI2679T-T25468",
+        "string": "platform",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T25468-R",
+        "applicationFamilyId": "IRI2679T-T25468",
+        "string": "calendar",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T26488",
+        "applicationFamilyId": "IRI2679T-T26488",
+        "string": "product",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T26488-R",
+        "applicationFamilyId": "IRI2679T-T26488",
+        "string": "vend",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T28109",
+        "applicationFamilyId": "IRI2679T-T28109",
+        "string": "find",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T28109-R",
+        "applicationFamilyId": "IRI2679T-T28109",
+        "string": "look",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T28359",
+        "applicationFamilyId": "IRI2679T-T28359",
+        "string": "forms",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T28359-R",
+        "applicationFamilyId": "IRI2679T-T28359",
+        "string": "survey",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T31250",
+        "applicationFamilyId": "IRI2679T-T31250",
+        "string": "corporation",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T31250-R",
+        "applicationFamilyId": "IRI2679T-T31250",
+        "string": "private",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T32633",
+        "applicationFamilyId": "IRI2679T-T32633",
+        "string": "vid",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T32633-R",
+        "applicationFamilyId": "IRI2679T-T32633",
+        "string": "air",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T33387",
+        "applicationFamilyId": "IRI2679T-T33387",
+        "string": "pod",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T33387-R",
+        "applicationFamilyId": "IRI2679T-T33387",
+        "string": "board",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T33645",
+        "applicationFamilyId": "IRI2679T-T33645",
+        "string": "mind",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T33645-R",
+        "applicationFamilyId": "IRI2679T-T33645",
+        "string": "think",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T34407",
+        "applicationFamilyId": "IRI2679T-T34407",
+        "string": "account",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ],
+          "Label: Comments": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T34407-R",
+        "applicationFamilyId": "IRI2679T-T34407",
+        "string": "crew",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T36028",
+        "applicationFamilyId": "IRI2679T-T36028",
+        "string": "stupid",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T36028-R",
+        "applicationFamilyId": "IRI2679T-T36028",
+        "string": "funny",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T36278",
+        "applicationFamilyId": "IRI2679T-T36278",
+        "string": "get",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T36278-R",
+        "applicationFamilyId": "IRI2679T-T36278",
+        "string": "way",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T39169",
+        "applicationFamilyId": "IRI2679T-T39169",
+        "string": "cast",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T39169-R",
+        "applicationFamilyId": "IRI2679T-T39169",
+        "string": "view",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T40552",
+        "applicationFamilyId": "IRI2679T-T40552",
+        "string": "visit",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T40552-R",
+        "applicationFamilyId": "IRI2679T-T40552",
+        "string": "via",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T41306",
+        "applicationFamilyId": "IRI2679T-T41306",
+        "string": "profile",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T41306-R",
+        "applicationFamilyId": "IRI2679T-T41306",
+        "string": "about",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T41564",
+        "applicationFamilyId": "IRI2679T-T41564",
+        "string": "portal",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T41564-R",
+        "applicationFamilyId": "IRI2679T-T41564",
+        "string": "portfolio",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T44197",
+        "applicationFamilyId": "IRI2679T-T44197",
+        "string": "good",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T44197-R",
+        "applicationFamilyId": "IRI2679T-T44197",
+        "string": "special",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T44455",
+        "applicationFamilyId": "IRI2679T-T44455",
+        "string": "cart",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T44455-R",
+        "applicationFamilyId": "IRI2679T-T44455",
+        "string": "easy",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T47088",
+        "applicationFamilyId": "IRI2679T-T47088",
+        "string": "create",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T47088-R",
+        "applicationFamilyId": "IRI2679T-T47088",
+        "string": "develop",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T48471",
+        "applicationFamilyId": "IRI2679T-T48471",
+        "string": "wallet",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T48471-R",
+        "applicationFamilyId": "IRI2679T-T48471",
+        "string": "key",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T49225",
+        "applicationFamilyId": "IRI2679T-T49225",
+        "string": "robot",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T49225-R",
+        "applicationFamilyId": "IRI2679T-T49225",
+        "string": "engine",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T52374",
+        "applicationFamilyId": "IRI2679T-T52374",
+        "string": "comedy",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T52374-R",
+        "applicationFamilyId": "IRI2679T-T52374",
+        "string": "haha",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T53136",
+        "applicationFamilyId": "IRI2679T-T53136",
+        "string": "agent",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T53136-R",
+        "applicationFamilyId": "IRI2679T-T53136",
+        "string": "advice",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T56656",
+        "applicationFamilyId": "IRI2679T-T56656",
+        "string": "say",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T56656-R",
+        "applicationFamilyId": "IRI2679T-T56656",
+        "string": "teach",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T57144",
+        "applicationFamilyId": "IRI2679T-T57144",
+        "string": "legacy",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T57144-R",
+        "applicationFamilyId": "IRI2679T-T57144",
+        "string": "forever",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T57402",
+        "applicationFamilyId": "IRI2679T-T57402",
+        "string": "project",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T57402-R",
+        "applicationFamilyId": "IRI2679T-T57402",
+        "string": "contest",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T60293",
+        "applicationFamilyId": "IRI2679T-T60293",
+        "string": "consult",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T60293-R",
+        "applicationFamilyId": "IRI2679T-T60293",
+        "string": "account",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T61055",
+        "applicationFamilyId": "IRI2679T-T61055",
+        "string": "crypto",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T61055-R",
+        "applicationFamilyId": "IRI2679T-T61055",
+        "string": "connect",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T65063",
+        "applicationFamilyId": "IRI2679T-T65063",
+        "string": "list",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T65063-R",
+        "applicationFamilyId": "IRI2679T-T65063",
+        "string": "note",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T65321",
+        "applicationFamilyId": "IRI2679T-T65321",
+        "string": "real",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T65321-R",
+        "applicationFamilyId": "IRI2679T-T65321",
+        "string": "fav",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T65817",
+        "applicationFamilyId": "IRI2679T-T65817",
+        "string": "all",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T65817-R",
+        "applicationFamilyId": "IRI2679T-T65817",
+        "string": "huge",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T67954",
+        "applicationFamilyId": "IRI2679T-T67954",
+        "string": "hub",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T67954-R",
+        "applicationFamilyId": "IRI2679T-T67954",
+        "string": "lend",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T68212",
+        "applicationFamilyId": "IRI2679T-T68212",
+        "string": "gaming",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T68212-R",
+        "applicationFamilyId": "IRI2679T-T68212",
+        "string": "mvp",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T68974",
+        "applicationFamilyId": "IRI2679T-T68974",
+        "string": "nft",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T68974-R",
+        "applicationFamilyId": "IRI2679T-T68974",
+        "string": "log",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T70845",
+        "applicationFamilyId": "IRI2679T-T70845",
+        "string": "donate",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T70845-R",
+        "applicationFamilyId": "IRI2679T-T70845",
+        "string": "elect",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T72228",
+        "applicationFamilyId": "IRI2679T-T72228",
+        "string": "yes",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T72228-R",
+        "applicationFamilyId": "IRI2679T-T72228",
+        "string": "anime",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T72982",
+        "applicationFamilyId": "IRI2679T-T72982",
+        "string": "max",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T72982-R",
+        "applicationFamilyId": "IRI2679T-T72982",
+        "string": "epic",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T73240",
+        "applicationFamilyId": "IRI2679T-T73240",
+        "string": "wealth",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T73240-R",
+        "applicationFamilyId": "IRI2679T-T73240",
+        "string": "advisors",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T73736",
+        "applicationFamilyId": "IRI2679T-T73736",
+        "string": "ask",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T73736-R",
+        "applicationFamilyId": "IRI2679T-T73736",
+        "string": "pal",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T75119",
+        "applicationFamilyId": "IRI2679T-T75119",
+        "string": "share",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T75119-R",
+        "applicationFamilyId": "IRI2679T-T75119",
+        "string": "story",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T75873",
+        "applicationFamilyId": "IRI2679T-T75873",
+        "string": "impact",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T75873-R",
+        "applicationFamilyId": "IRI2679T-T75873",
+        "string": "purpose",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T76893",
+        "applicationFamilyId": "IRI2679T-T76893",
+        "string": "lend",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T76893-R",
+        "applicationFamilyId": "IRI2679T-T76893",
+        "string": "lesson",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T78764",
+        "applicationFamilyId": "IRI2679T-T78764",
+        "string": "demo",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T78764-R",
+        "applicationFamilyId": "IRI2679T-T78764",
+        "string": "try",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T79264",
+        "applicationFamilyId": "IRI2679T-T79264",
+        "string": "plex",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T80147",
+        "applicationFamilyId": "IRI2679T-T80147",
+        "string": "zen",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T80147-R",
+        "applicationFamilyId": "IRI2679T-T80147",
+        "string": "happy",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T80405",
+        "applicationFamilyId": "IRI2679T-T80405",
+        "string": "commerce",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T80405-R",
+        "applicationFamilyId": "IRI2679T-T80405",
+        "string": "invest",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T80651",
+        "applicationFamilyId": "IRI2679T-T80651",
+        "string": "owl",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T81159",
+        "applicationFamilyId": "IRI2679T-T81159",
+        "string": "well",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T81159-R",
+        "applicationFamilyId": "IRI2679T-T81159",
+        "string": "grow",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T81655",
+        "applicationFamilyId": "IRI2679T-T81655",
+        "string": "backup",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T81655-R",
+        "applicationFamilyId": "IRI2679T-T81655",
+        "string": "pdf",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T83038",
+        "applicationFamilyId": "IRI2679T-T83038",
+        "string": "slides",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T83038-R",
+        "applicationFamilyId": "IRI2679T-T83038",
+        "string": "present",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T83792",
+        "applicationFamilyId": "IRI2679T-T83792",
+        "string": "invite",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T83792-R",
+        "applicationFamilyId": "IRI2679T-T83792",
+        "string": "only",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T86683",
+        "applicationFamilyId": "IRI2679T-T86683",
+        "string": "creator",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T86683-R",
+        "applicationFamilyId": "IRI2679T-T86683",
+        "string": "artist",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T88066",
+        "applicationFamilyId": "IRI2679T-T88066",
+        "string": "sell",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T88066-R",
+        "applicationFamilyId": "IRI2679T-T88066",
+        "string": "drink",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T88324",
+        "applicationFamilyId": "IRI2679T-T88324",
+        "string": "hello",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T88324-R",
+        "applicationFamilyId": "IRI2679T-T88324",
+        "string": "fact",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T88332",
+        "applicationFamilyId": "IRI2679T-T88332",
+        "string": "globe",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T88332-R",
+        "applicationFamilyId": "IRI2679T-T88332",
+        "string": "english",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T88820",
+        "applicationFamilyId": "IRI2679T-T88820",
+        "string": "merch",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T88820-R",
+        "applicationFamilyId": "IRI2679T-T88820",
+        "string": "mart",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T89574",
+        "applicationFamilyId": "IRI2679T-T89574",
+        "string": "big",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T89574-R",
+        "applicationFamilyId": "IRI2679T-T89574",
+        "string": "mega",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T90957",
+        "applicationFamilyId": "IRI2679T-T90957",
+        "string": "stats",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T90957-R",
+        "applicationFamilyId": "IRI2679T-T90957",
+        "string": "index",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T91711",
+        "applicationFamilyId": "IRI2679T-T91711",
+        "string": "learn",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T91711-R",
+        "applicationFamilyId": "IRI2679T-T91711",
+        "string": "learning",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T91969",
+        "applicationFamilyId": "IRI2679T-T91969",
+        "string": "great",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T91969-R",
+        "applicationFamilyId": "IRI2679T-T91969",
+        "string": "super",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T92731",
+        "applicationFamilyId": "IRI2679T-T92731",
+        "string": "look",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T92731-R",
+        "applicationFamilyId": "IRI2679T-T92731",
+        "string": "catalog",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T94602",
+        "applicationFamilyId": "IRI2679T-T94602",
+        "string": "fam",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T94602-R",
+        "applicationFamilyId": "IRI2679T-T94602",
+        "string": "gym",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T96739",
+        "applicationFamilyId": "IRI2679T-T96739",
+        "string": "omg",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T96739-R",
+        "applicationFamilyId": "IRI2679T-T96739",
+        "string": "xoxo",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T96997",
+        "applicationFamilyId": "IRI2679T-T96997",
+        "string": "wiz",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T96997-R",
+        "applicationFamilyId": "IRI2679T-T96997",
+        "string": "hero",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T97493",
+        "applicationFamilyId": "IRI2679T-T97493",
+        "string": "brain",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T97493-R",
+        "applicationFamilyId": "IRI2679T-T97493",
+        "string": "source",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T98876",
+        "applicationFamilyId": "IRI2679T-T98876",
+        "string": "trip",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T98876-R",
+        "applicationFamilyId": "IRI2679T-T98876",
+        "string": "cosmetics",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T99888",
+        "applicationFamilyId": "IRI2679T-T99888",
+        "string": "hire",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "IRI2679T-T99888-R",
+        "applicationFamilyId": "IRI2679T-T99888",
+        "string": "fix",
+        "applicant": "Intercap Registry Inc.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "KCL2693T-T23960",
+        "applicationFamilyId": "KCL2693T-T23960",
+        "string": "xn--kbt444f",
+        "applicant": "KNET Co., Ltd.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "KCL2693T-T23960-R",
+        "applicationFamilyId": "KCL2693T-T23960",
+        "string": "brand",
+        "applicant": "KNET Co., Ltd.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "KCL2693T-T31879",
+        "applicationFamilyId": "KCL2693T-T31879",
+        "string": "xn--jvr800e",
+        "applicant": "KNET Co., Ltd.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "KCL2693T-T31879-R",
+        "applicationFamilyId": "KCL2693T-T31879",
+        "string": "ipr",
+        "applicant": "KNET Co., Ltd.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "NA2646T-T24210",
+        "applicationFamilyId": "NA2646T-T24210",
+        "string": "xn--qubec-csa",
+        "applicant": "PointQuébec Inc",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ],
+          "Label: Comments": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "RC2658T-T44326",
+        "applicationFamilyId": "RC2658T-T44326",
+        "string": "railway",
+        "applicant": "Railway Corporation",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "SDI2694T-T24464",
+        "applicationFamilyId": "SDI2694T-T24464",
+        "string": "swi",
+        "applicant": "SWI DOMAINS INC.",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "SL2624T-T22323",
+        "applicationFamilyId": "SL2624T-T22323",
+        "string": "stripe",
+        "applicant": "Stripe, LLC",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      },
+      {
+        "recordId": "YFTZ2669T-T39431",
+        "applicationFamilyId": "YFTZ2669T-T39431",
+        "string": "yueyang",
+        "applicant": "Yueyang Free Trade Zone Investment Co., LTD",
+        "changes": {
+          "Label: Change Request": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      }
+    ],
+    "publishedRequestFamilyCount": 93,
+    "publishedRequestCount": 15,
+    "publishedApprovedRequestFamilyCount": 93,
+    "publishedApprovedRequestCount": 15,
+    "publishedApprovedRequestIds": [
+      "CR-50362648T-001",
+      "CR-AP2691T-T42689-001",
+      "CR-AP2691T-T50608-001",
+      "CR-ARSI2666T-FCP-001",
+      "CR-BDGC2627T-T17686-001",
+      "CR-CCS2640T-T19940-001",
+      "CR-CCS2640T-T40806-001",
+      "CR-CCS2640T-T83292-001",
+      "CR-CCS2640T-T97997-001",
+      "CR-IG2663T-FCP-001",
+      "CR-IRI2679T-FCP-001",
+      "CR-NA2646T-Org ID-001",
+      "CR-SDI2694T-FCP-001",
+      "CR-SL2624T-T22323-001",
+      "CR-YFTZ2669T-T39431-001"
+    ],
+    "flaggedFamiliesWithEmptyPublicRequestList": [
+      "CCS2640T-T56644",
+      "CDL2651T-T31516",
+      "DTL2673T-T54519",
+      "KCL2693T-T23960",
+      "KCL2693T-T31879",
+      "RC2658T-T44326"
+    ],
+    "evidenceFile": "data/evidence/round-2026-followup-20261204/change-requests-analysis.json"
+  },
+  "commentLabelChanges": [
+    {
+      "recordId": "CAME2598-T58164",
+      "applicationFamilyId": "CAME2598-T58164",
+      "string": "sys",
+      "applicant": "Culture and Media Education Foundation Limited",
+      "changes": {
+        "Application Status": [
+          "Active",
+          "Withdrawn"
+        ],
+        "Label: Comments": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "DTL2673T-T54519",
+      "applicationFamilyId": "DTL2673T-T54519",
+      "string": "trump",
+      "applicant": "DTTM TLD, LLC",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ],
+        "Label: Comments": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IG2663T-T46205",
+      "applicationFamilyId": "IG2663T-T46205",
+      "string": "con",
+      "applicant": "iRegistry GmbH",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ],
+        "Label: Comments": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "IRI2679T-T34407",
+      "applicationFamilyId": "IRI2679T-T34407",
+      "string": "account",
+      "applicant": "Intercap Registry Inc.",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ],
+        "Label: Comments": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    },
+    {
+      "recordId": "NA2646T-T24210",
+      "applicationFamilyId": "NA2646T-T24210",
+      "string": "xn--qubec-csa",
+      "applicant": "PointQuébec Inc",
+      "changes": {
+        "Label: Change Request": [
+          "FALSE",
+          "TRUE"
+        ],
+        "Label: Comments": [
+          "FALSE",
+          "TRUE"
+        ]
+      }
+    }
+  ],
+  "luganoObservation": {
+    "applicationId": "CDL2651T-T31516",
+    "string": "lugano",
+    "applicant": "Città di Lugano",
+    "status": "Active",
+    "processingStage": "String Evaluation Processing",
+    "previousChangeRequestFlag": false,
+    "currentChangeRequestFlag": true,
+    "observedChangedFields": {
+      "Label: Change Request": [
+        "FALSE",
+        "TRUE"
+      ]
+    },
+    "publishedRequestCount": 0,
+    "lastPublishedAtUTC": "2026-11-30T23:30:08.918Z",
+    "publicDetailsAvailable": false,
+    "requestContentEstablished": false,
+    "requestApprovalEstablished": false,
+    "requestReasonEstablished": false,
+    "sameStringContentionObserved": false,
+    "sources": [
+      {
+        "url": "https://newgtldprogram-aps.icann.org/applications/CDL2651T-T31516/summary",
+        "publicURL": "https://newgtldprogram-aps.icann.org/applications/CDL2651T-T31516/summary",
+        "method": "GET",
+        "requestJSON": null,
+        "publicationOrUpdateAtUTC": null,
+        "retrievedAtUTC": "2026-12-04T21:30:00.597681+00:00",
+        "requestStartedAtUTC": null,
+        "httpStatus": 200,
+        "rawFile": "data/evidence/round-2026-followup-20261204/lugano-summary.html",
+        "rawBytes": 19457,
+        "rawSHA256": "5a3b3759656225ae30aacfbffe4951a931760b59fc1bf7f458b92960ba76fe1d",
+        "publicationDateNote": "No independently stated publication timestamp was located; acquisition is not publication."
+      },
+      {
+        "url": "https://newgtldprogram-aps.icann.org/applications/CDL2651T-T31516/change-requests",
+        "publicURL": "https://newgtldprogram-aps.icann.org/applications/CDL2651T-T31516/change-requests",
+        "method": "GET",
+        "requestJSON": null,
+        "publicationOrUpdateAtUTC": null,
+        "retrievedAtUTC": "2026-12-04T21:30:00.542145+00:00",
+        "requestStartedAtUTC": null,
+        "httpStatus": 200,
+        "rawFile": "data/evidence/round-2026-followup-20261204/lugano-change-requests.html",
+        "rawBytes": 17690,
+        "rawSHA256": "328436f556103b8a7234863890b0fbb7938a8771199fcfb83ae958ee07632960",
+        "publicationDateNote": "No independently stated publication timestamp was located; acquisition is not publication."
+      }
+    ],
+    "note": "The export flag changed; the request list contains no published entries. The flag does not establish request content, approval, an objection, a rejection or a problem with the application."
+  },
+  "programOperationsUpdate": {
+    "source": {
+      "url": "https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en",
+      "publicURL": "https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en",
+      "method": "GET",
+      "requestJSON": null,
+      "publicationOrUpdateAtUTC": null,
+      "retrievedAtUTC": "2026-12-04T21:29:59.829672+00:00",
+      "requestStartedAtUTC": null,
+      "httpStatus": 200,
+      "rawFile": "data/evidence/round-2026-followup-20261204/icann-announcement-20261203.html",
+      "rawBytes": 140101,
+      "rawSHA256": "f088b1849b0c3f7cd8ce13ff8aeeadc8cfe9d87b225ea2f131937415632cc28f",
+      "publicationDateNote": "No independently stated publication timestamp was located; acquisition is not publication.",
+      "publicationEventDate": "2026-12-03",
+      "publicationDateBasis": "Dated official ICANN announcement"
+    },
+    "fullFeeUSD": 227000,
+    "estimatedVolumeRefundUSD": 24000,
+    "refundAmountIsApproximate": true,
+    "refundProcessDetailTiming": "in the coming weeks after the 3 December announcement",
+    "applicantSupportRefund": "Proportionally lower amount for applicants qualifying for the Applicant Support Program",
+    "pauseStartsAtUTC": "2026-12-19T01:00:00Z",
+    "pauseEndsAtUTC": "2027-01-04T16:00:00Z",
+    "applicationCommentForumAvailableDuringPause": false,
+    "pauseAlreadyAccountedForInCommentEndDate": true,
+    "commentPeriodEndOn": "2027-03-16",
+    "early2027AnnouncementScope": "Further details about the prioritization draw and publication schedule for evaluation results; not a promised draw or results date."
+  },
+  "singularPluralNotifications": {
+    "classification": "Structured transcription of table rows parsed from the official ICANN Community Wiki HTML; notifications are not determinations.",
+    "source_url": "https://icann-community.atlassian.net/wiki/spaces/26R/pages/1360363550/Singular+Plural+Notifications",
+    "source_sha256": "467581f868fe70a7b7bae628dc1bd9def538e7315ecd58bd5ecdc2add5c92d7f",
+    "source_raw_file": "data/evidence/round-2026-followup-20261204/singular-plural-notifications.html",
+    "page_shows_updated_date": "2026-12-01",
+    "acquired_at_utc": "2026-12-04T21:34:06.750214+00:00",
+    "notifications": [
+      {
+        "submission_id": "SP20261121",
+        "received_date": "2026-11-21",
+        "strings": [
+          "product",
+          "products"
+        ],
+        "application_ids": [
+          "IRI2679T-T26488",
+          "XL2625T-T40181",
+          "NS2662T-T60793"
+        ],
+        "determination_published": false,
+        "determination_date": null,
+        "identifiers_present_in_raw_source": true,
+        "received_date_source_text": "Nov 21, 2026",
+        "determination_source_text": "-",
+        "determination_date_source_text": "-",
+        "parsed_source_row_verified": true
+      },
+      {
+        "submission_id": "SP20261121-1",
+        "received_date": "2026-11-21",
+        "strings": [
+          "industry",
+          "industries"
+        ],
+        "application_ids": [
+          "LFGL2683T-T94977-R"
+        ],
+        "determination_published": false,
+        "determination_date": null,
+        "identifiers_present_in_raw_source": true,
+        "received_date_source_text": "Nov 21, 2026",
+        "determination_source_text": "-",
+        "determination_date_source_text": "-",
+        "parsed_source_row_verified": true
+      },
+      {
+        "submission_id": "SP20261123",
+        "received_date": "2026-11-23",
+        "strings": [
+          "advisor",
+          "advisors"
+        ],
+        "application_ids": [
+          "ASBL2626T-T32129",
+          "GEL2647T-T58027"
+        ],
+        "determination_published": false,
+        "determination_date": null,
+        "identifiers_present_in_raw_source": true,
+        "received_date_source_text": "Nov 23, 2026",
+        "determination_source_text": "-",
+        "determination_date_source_text": "-",
+        "parsed_source_row_verified": true
+      },
+      {
+        "submission_id": "SP20261123-1",
+        "received_date": "2026-11-23",
+        "strings": [
+          "lab",
+          "labs"
+        ],
+        "application_ids": [
+          "APEC2611T-T95731",
+          "NA2626T-T54761",
+          "WEI2642T-T36415",
+          "MADI2580-T89840",
+          "HU2684T-T81042",
+          "LFGL2683T-T36528",
+          "DDNP2635T-T57777",
+          "RTIS2674T-T67708",
+          "XL2625T-T80530",
+          "SS2654T-T60797"
+        ],
+        "determination_published": false,
+        "determination_date": null,
+        "identifiers_present_in_raw_source": true,
+        "received_date_source_text": "Nov 23, 2026",
+        "determination_source_text": "-",
+        "determination_date_source_text": "-",
+        "parsed_source_row_verified": true
+      },
+      {
+        "submission_id": "SP20261201",
+        "received_date": "2026-12-01",
+        "strings": [
+          "glass",
+          "glasses"
+        ],
+        "application_ids": [
+          "VSL2635T-T54257"
+        ],
+        "determination_published": false,
+        "determination_date": null,
+        "identifiers_present_in_raw_source": true,
+        "received_date_source_text": "Dec 1, 2026",
+        "determination_source_text": "-",
+        "determination_date_source_text": "-",
+        "parsed_source_row_verified": true
+      }
+    ],
+    "limits": [
+      "The live wiki is updated on a rolling basis and is separate from the APS CSV label.",
+      "The absence of an APS Singular/Plural label must not be interpreted as the absence of a published notification.",
+      "No determination or determination date was published in the five displayed rows at acquisition.",
+      "Application IDs are reproduced from the official wiki and may include applications now withdrawn."
+    ],
+    "parsed_rows_file": "data/evidence/round-2026-followup-20261204/singular-plural-wiki-parsed-rows.json",
+    "program_source_url": "https://newgtldprogram.icann.org/en/application-rounds/round2/applicant-journey/community-input/singular-plural-notifications",
+    "program_source_raw_file": "data/evidence/round-2026-followup-20261204/singular-plural-program.html",
+    "program_source_sha256": "6a803f599704d859bff338e239668ece05be00e092276e425736c094263f370e"
+  },
+  "limitations": [
+    "Publication timestamps do not establish effective withdrawal/request dates.",
+    "Change Request flags are not request details, approvals or adverse outcomes.",
+    "Matching withdrawn totals do not reconcile every source difference.",
+    "Derived exact-string groups are not official contention resolutions.",
+    "All earlier observations, RR1/RR2/RR3, DOI-bearing evidence and prior technical archives remain immutable. This is a separate current observation dated 4 December 2026, outside the frozen RR3 evidence."
+  ]
+}

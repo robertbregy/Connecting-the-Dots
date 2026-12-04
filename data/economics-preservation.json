@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "siteVersion": "0.8.3",
+  "siteVersion": "0.8.4",
   "baseCommit": "4c7ddb62c7601f6971815aef17b7dce0f5f01e73",
   "locales": {
     "en": {
@@ -59,6 +59,8 @@
         "economics-part-4": "round-2026",
         "economics-round2026": "round-2026",
         "economy-sectors": "round-2026",
+        "round-december-update": "round-2026",
+        "round-december-update-title": "round-2026",
         "sector-chart-caption": "round-2026",
         "economics-cemetery-link": "hub",
         "economics-part-9": "hub",
@@ -3303,7 +3305,7 @@
           "destinationSelector": "#economics-chapter-round2026",
           "sourceExcludeSelectors": [],
           "before": {
-            "textSha256": "2e4a18367d458f91b92a2e4d17c89ef4c1c2dc4f63574f9709b24612706f29cb",
+            "textSha256": "125fb24515dbe56ee4955df31eb3bf848ad4a2af3da0c6b44093e5a6a32e1557",
             "ids": [
               "aps-current-economics",
               "economics-brand-strategy",
@@ -3315,6 +3317,8 @@
               "economics-part-4",
               "economics-round2026",
               "economy-sectors",
+              "round-december-update",
+              "round-december-update-title",
               "sector-chart-caption"
             ],
             "links": [
@@ -3429,6 +3433,10 @@
               {
                 "text": "nTLDData · 2026 application index ↗",
                 "url": "https://www.ntlddata.com/applications"
+              },
+              {
+                "text": "ICANN announcement · 3 December 2026",
+                "url": "https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en"
               }
             ],
             "actions": [],
@@ -4043,7 +4051,7 @@
             ]
           },
           "after": {
-            "textSha256": "2e4a18367d458f91b92a2e4d17c89ef4c1c2dc4f63574f9709b24612706f29cb",
+            "textSha256": "125fb24515dbe56ee4955df31eb3bf848ad4a2af3da0c6b44093e5a6a32e1557",
             "ids": [
               "aps-current-economics",
               "economics-brand-strategy",
@@ -4055,6 +4063,8 @@
               "economics-part-4",
               "economics-round2026",
               "economy-sectors",
+              "round-december-update",
+              "round-december-update-title",
               "sector-chart-caption"
             ],
             "links": [
@@ -4169,6 +4179,10 @@
               {
                 "text": "nTLDData · 2026 application index ↗",
                 "url": "https://www.ntlddata.com/applications"
+              },
+              {
+                "text": "ICANN announcement · 3 December 2026",
+                "url": "https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en"
               }
             ],
             "actions": [],
@@ -4885,9 +4899,9 @@
         }
       ],
       "summary": {
-        "originalIds": 57,
-        "originalLinks": 98,
-        "protectedLinks": 92,
+        "originalIds": 59,
+        "originalLinks": 99,
+        "protectedLinks": 93,
         "explorerActions": 6,
         "replacedNavigationLinks": 6,
         "tables": 7,
@@ -4952,6 +4966,8 @@
         "economics-part-4": "round-2026",
         "economics-round2026": "round-2026",
         "economy-sectors": "round-2026",
+        "round-december-update": "round-2026",
+        "round-december-update-title": "round-2026",
         "sector-chart-caption": "round-2026",
         "economics-cemetery-link": "hub",
         "economics-part-9": "hub",
@@ -8196,7 +8212,7 @@
           "destinationSelector": "#economics-chapter-round2026",
           "sourceExcludeSelectors": [],
           "before": {
-            "textSha256": "ecac0b0017efd1d3a82c9715831961328474c485fd28487b4d0708f2f38cc6e4",
+            "textSha256": "c8ee3a1535a9dea0ce7b0f45ca8411191dc98436d35145cdd251169e4d05e166",
             "ids": [
               "aps-current-economics",
               "economics-brand-strategy",
@@ -8208,6 +8224,8 @@
               "economics-part-4",
               "economics-round2026",
               "economy-sectors",
+              "round-december-update",
+              "round-december-update-title",
               "sector-chart-caption"
             ],
             "links": [
@@ -8322,6 +8340,10 @@
               {
                 "text": "nTLDData · 2026 application index ↗",
                 "url": "https://www.ntlddata.com/applications"
+              },
+              {
+                "text": "Comunicato ICANN · 3 dicembre 2026",
+                "url": "https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en"
               }
             ],
             "actions": [],
@@ -8936,7 +8958,7 @@
             ]
           },
           "after": {
-            "textSha256": "ecac0b0017efd1d3a82c9715831961328474c485fd28487b4d0708f2f38cc6e4",
+            "textSha256": "c8ee3a1535a9dea0ce7b0f45ca8411191dc98436d35145cdd251169e4d05e166",
             "ids": [
               "aps-current-economics",
               "economics-brand-strategy",
@@ -8948,6 +8970,8 @@
               "economics-part-4",
               "economics-round2026",
               "economy-sectors",
+              "round-december-update",
+              "round-december-update-title",
               "sector-chart-caption"
             ],
             "links": [
@@ -9062,6 +9086,10 @@
               {
                 "text": "nTLDData · 2026 application index ↗",
                 "url": "https://www.ntlddata.com/applications"
+              },
+              {
+                "text": "Comunicato ICANN · 3 dicembre 2026",
+                "url": "https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en"
               }
             ],
             "actions": [],
@@ -9778,9 +9806,9 @@
         }
       ],
       "summary": {
-        "originalIds": 57,
-        "originalLinks": 98,
-        "protectedLinks": 92,
+        "originalIds": 59,
+        "originalLinks": 99,
+        "protectedLinks": 93,
         "explorerActions": 6,
         "replacedNavigationLinks": 6,
         "tables": 7,
@@ -9845,6 +9873,8 @@
         "economics-part-4": "round-2026",
         "economics-round2026": "round-2026",
         "economy-sectors": "round-2026",
+        "round-december-update": "round-2026",
+        "round-december-update-title": "round-2026",
         "sector-chart-caption": "round-2026",
         "economics-cemetery-link": "hub",
         "economics-part-9": "hub",
@@ -13089,7 +13119,7 @@
           "destinationSelector": "#economics-chapter-round2026",
           "sourceExcludeSelectors": [],
           "before": {
-            "textSha256": "59ed4206b2a0c00f0373cad235004ba50282a665cae9e5f716bdc3ed73dc7008",
+            "textSha256": "fe74f8b877ef72c619f50b1af3a8aef1674d895607b6eeb02370ac5723d514a9",
             "ids": [
               "aps-current-economics",
               "economics-brand-strategy",
@@ -13101,6 +13131,8 @@
               "economics-part-4",
               "economics-round2026",
               "economy-sectors",
+              "round-december-update",
+              "round-december-update-title",
               "sector-chart-caption"
             ],
             "links": [
@@ -13215,6 +13247,10 @@
               {
                 "text": "nTLDData · 2026 application index ↗",
                 "url": "https://www.ntlddata.com/applications"
+              },
+              {
+                "text": "ICANN-Mitteilung · 3. Dezember 2026",
+                "url": "https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en"
               }
             ],
             "actions": [],
@@ -13829,7 +13865,7 @@
             ]
           },
           "after": {
-            "textSha256": "59ed4206b2a0c00f0373cad235004ba50282a665cae9e5f716bdc3ed73dc7008",
+            "textSha256": "fe74f8b877ef72c619f50b1af3a8aef1674d895607b6eeb02370ac5723d514a9",
             "ids": [
               "aps-current-economics",
               "economics-brand-strategy",
@@ -13841,6 +13877,8 @@
               "economics-part-4",
               "economics-round2026",
               "economy-sectors",
+              "round-december-update",
+              "round-december-update-title",
               "sector-chart-caption"
             ],
             "links": [
@@ -13955,6 +13993,10 @@
               {
                 "text": "nTLDData · 2026 application index ↗",
                 "url": "https://www.ntlddata.com/applications"
+              },
+              {
+                "text": "ICANN-Mitteilung · 3. Dezember 2026",
+                "url": "https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en"
               }
             ],
             "actions": [],
@@ -14671,9 +14713,9 @@
         }
       ],
       "summary": {
-        "originalIds": 57,
-        "originalLinks": 98,
-        "protectedLinks": 92,
+        "originalIds": 59,
+        "originalLinks": 99,
+        "protectedLinks": 93,
         "explorerActions": 6,
         "replacedNavigationLinks": 6,
         "tables": 7,
@@ -14738,6 +14780,8 @@
         "economics-part-4": "round-2026",
         "economics-round2026": "round-2026",
         "economy-sectors": "round-2026",
+        "round-december-update": "round-2026",
+        "round-december-update-title": "round-2026",
         "sector-chart-caption": "round-2026",
         "economics-cemetery-link": "hub",
         "economics-part-9": "hub",
@@ -17982,7 +18026,7 @@
           "destinationSelector": "#economics-chapter-round2026",
           "sourceExcludeSelectors": [],
           "before": {
-            "textSha256": "09cdad6e704ce2e1f09078fae7a8d20de8d93463766c2fba0dc91e77d776e6bf",
+            "textSha256": "b1ca81e1cf3019df54c1d1d1523bfca9edb728a7ab8621eedc3e2606bcba95f4",
             "ids": [
               "aps-current-economics",
               "economics-brand-strategy",
@@ -17994,6 +18038,8 @@
               "economics-part-4",
               "economics-round2026",
               "economy-sectors",
+              "round-december-update",
+              "round-december-update-title",
               "sector-chart-caption"
             ],
             "links": [
@@ -18108,6 +18154,10 @@
               {
                 "text": "nTLDData · 2026 application index ↗",
                 "url": "https://www.ntlddata.com/applications"
+              },
+              {
+                "text": "Communiqué ICANN · 3 décembre 2026",
+                "url": "https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en"
               }
             ],
             "actions": [],
@@ -18722,7 +18772,7 @@
             ]
           },
           "after": {
-            "textSha256": "09cdad6e704ce2e1f09078fae7a8d20de8d93463766c2fba0dc91e77d776e6bf",
+            "textSha256": "b1ca81e1cf3019df54c1d1d1523bfca9edb728a7ab8621eedc3e2606bcba95f4",
             "ids": [
               "aps-current-economics",
               "economics-brand-strategy",
@@ -18734,6 +18784,8 @@
               "economics-part-4",
               "economics-round2026",
               "economy-sectors",
+              "round-december-update",
+              "round-december-update-title",
               "sector-chart-caption"
             ],
             "links": [
@@ -18848,6 +18900,10 @@
               {
                 "text": "nTLDData · 2026 application index ↗",
                 "url": "https://www.ntlddata.com/applications"
+              },
+              {
+                "text": "Communiqué ICANN · 3 décembre 2026",
+                "url": "https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en"
               }
             ],
             "actions": [],
@@ -19564,9 +19620,9 @@
         }
       ],
       "summary": {
-        "originalIds": 57,
-        "originalLinks": 98,
-        "protectedLinks": 92,
+        "originalIds": 59,
+        "originalLinks": 99,
+        "protectedLinks": 93,
         "explorerActions": 6,
         "replacedNavigationLinks": 6,
         "tables": 7,

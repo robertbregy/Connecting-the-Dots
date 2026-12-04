@@ -1,0 +1,32 @@
+{
+  "file": "string-confirmation-contention-sets.csv",
+  "url": "https://newgtldprogram.icann.org/en/application-rounds/round2/string-confirmation-contention-sets.csv",
+  "method": "GET",
+  "requestPayload": null,
+  "requestedAt": "2026-12-04T21:29:52.610713+00:00",
+  "acquiredAt": "2026-12-04T21:30:05.552577+00:00",
+  "finalUrl": "https://newgtldprogram.icann.org/sites/default/files/documents/string-confirmation-contention-sets.csv",
+  "httpStatus": 200,
+  "contentType": "text/csv",
+  "responseHeaders": {
+    "date": "Fri, 04 Dec 2026 21:30:05 GMT",
+    "server": "envoy",
+    "content-security-policy": "upgrade-insecure-requests",
+    "x-content-type-options": "nosniff",
+    "vary": "Accept-Encoding",
+    "last-modified": "Tue, 17 Nov 2026 17:26:47 GMT",
+    "etag": "\"8fd4-6607c32f45eaa\"",
+    "accept-ranges": "bytes",
+    "content-length": "36820",
+    "cache-control": "max-age=31536000",
+    "expires": "Sat, 04 Dec 2027 21:30:05 GMT",
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "origin-when-cross-origin",
+    "content-type": "text/csv",
+    "strict-transport-security": "max-age=48211200; preload",
+    "x-envoy-upstream-service-time": "686",
+    "connection": "close"
+  },
+  "bytes": 36820,
+  "sha256": "0c65e67703c57794e3c038607feeae4b9dc8126f4739766737d0066d55d76b4f"
+}

@@ -69,7 +69,7 @@ for(const lang of langs){
  for(const alternate of [...langs,'x-default'])assert.ok(reader.querySelector('link[rel="alternate"][hreflang="'+alternate+'"]'),'Reader alternate '+alternate);
  assert.ok(sitemap.includes(base+'research/reader-study/'+lang+'/'),'Reader sitemap');
  assert.ok([...native.querySelectorAll('a[href]')].some(a=>a.getAttribute('href').includes('research/reader-study/'+lang+'/')),'Reader research entry');
- for(const [family,snapshot] of [['applications/'+lang,'2026-11-27'],['economics/'+lang+'/round-2026','2026-10-11']]){
+ for(const [family,snapshot] of [['applications/'+lang,'2026-12-04'],['economics/'+lang+'/round-2026','2026-10-11']]){
   const p=doc(family+'/index.html');assert.equal(p.querySelector('.roundStatus')?.getAttribute('data-aps-snapshot'),snapshot,'Source-specific dated snapshot '+family);
  }
  for(const family of ['tlds/'+lang+'/lugano','inside-the-round/'+lang,'behind-the-round/'+lang]){

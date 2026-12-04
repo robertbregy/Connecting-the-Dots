@@ -107,6 +107,11 @@ function item(a){
  const identifier='<b class="apsId">'+escape(a.id)+'</b>';
  const typeTags=(a.types||[]).map(x=>pill(x)).join('');
  const explorer='<a href="'+escape(linkToExplorer(a.primary))+'">'+escape(t('apsAtlasExplorer'))+'</a>';
+ const hasChangeRequest=(a.flags||[]).includes('Change Request');
+ const requestNote=a.changeRequestEvidence?.hasFlagButNoPublishedDetails
+  ?'<p class="apsMiniNote" data-aps-request-pending>'+escape(t('apsAtlasChangeRequestPending'))+'</p>':'';
+ const requestLink=hasChangeRequest
+  ?'<a href="'+escape(officialHref(a.id,'change-requests'))+'" target="_blank" rel="noopener">'+escape(t('apsAtlasChangeRequest'))+'</a>':'';
  return '<article class="apsCard" id="aps-card-'+escape(a.id)+'" data-aps-id="'+escape(a.id)+'">'+
   '<div class="apsCardHead"><div><'+cardHeading+' class="apsCardString"><bdi>.'+escape(a.primary)+'</bdi>'+
   (a.primaryUnicode?'<small lang="und">'+escape(a.primaryUnicode)+'</small>':'')+'</'+cardHeading+'>'+
@@ -121,13 +126,13 @@ function item(a){
   '<dt>'+escape(t('apsAtlasBaseStatus'))+'</dt><dd data-aps-status="'+escape(a.status)+'">'+escape(statusLabel(a.status))+'</dd>'+
   '<dt>'+escape(t('apsAtlasProcessingStage'))+'</dt><dd>'+escape(a.stage)+'</dd>'+
   '<dt>'+escape(t('apsAtlasTypes'))+'</dt><dd>'+escape(a.type)+'; '+escape(a.types.join(', ')||t('apsAtlasNone'))+'</dd></dl>'+
-  replacements+variants+
+  replacements+variants+requestNote+
   '<p class="apsMiniNote">'+escape(t('apsAtlasObservedStatusNote'))+'</p>'+
   '<div class="apsCardLinks">'+
   '<a href="'+escape(direct)+'" target="_blank" rel="noopener">'+escape(t('apsAtlasPublicDetail'))+' ↗</a>'+
   '<a href="'+escape(officialHref(a.id,'application-responses'))+'" target="_blank" rel="noopener">'+escape(t('apsAtlasResponses'))+' ↗</a>'+
   '<a href="'+escape(officialHref(a.id,'documents'))+'" target="_blank" rel="noopener">'+escape(t('apsAtlasDocuments'))+' ↗</a>'+
-   explorer+
+   requestLink+explorer+
   '<a href="'+link+'">'+escape(t('apsAtlasPermalink'))+'</a></div></details></article>';
 }
 function render(preserveOpen=true){

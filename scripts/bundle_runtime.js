@@ -139,7 +139,19 @@ const payload2026={
   note:'Frozen string-level reproduction of the Reveal Day secondary index. It does not constitute the complete application-level APS corpus; six secondary-index live applications are variant-only applications for existing TLDs and therefore are not represented as new primary strings.',
   data:{total:rows2026.length,rows:rows2026}
 };
-fs.writeFileSync(path.join(root,'data/applications_2026_strings_reveal.js'),`/* generated from applications_2026_strings_reveal.csv + application_2026_snapshot.json */\nwindow.CTD2026_STRING_SNAPSHOT=${JSON.stringify(payload2026)};\n`);
+// Deliver each column name once, then synchronously restore the original row
+// objects. This changes transport bytes only; the frozen CSV and public API stay
+// unchanged. Reject a mixed schema instead of silently dropping a field.
+const snapshotColumns2026=Object.keys(rows2026[0]||{});
+if(!snapshotColumns2026.length||rows2026.some(row=>JSON.stringify(Object.keys(row))!==JSON.stringify(snapshotColumns2026)))throw new Error('Frozen 2026 string snapshot row schema mismatch');
+const compactSnapshot2026={...payload2026,data:{...payload2026.data,rows:rows2026.map(row=>snapshotColumns2026.map(column=>row[column]))}};
+const snapshotRuntime2026=`/* generated from applications_2026_strings_reveal.csv + application_2026_snapshot.json; lossless column-packed rows */\n(()=>{const columns=${JSON.stringify(snapshotColumns2026)};const snapshot=${JSON.stringify(compactSnapshot2026)};snapshot.data.rows=snapshot.data.rows.map(values=>Object.fromEntries(columns.map((key,index)=>[key,values[index]])));window.CTD2026_STRING_SNAPSHOT=snapshot;})();\n`;
+// Execute the exact delivered script at build time. The comparison covers every
+// value, type, row and property order, together with all snapshot metadata.
+const snapshotRuntimeCheck2026={window:{}};
+require('node:vm').runInNewContext(snapshotRuntime2026,snapshotRuntimeCheck2026,{timeout:1000});
+if(JSON.stringify(snapshotRuntimeCheck2026.window.CTD2026_STRING_SNAPSHOT)!==JSON.stringify(payload2026))throw new Error('Frozen 2026 string snapshot delivery changed canonical data');
+fs.writeFileSync(path.join(root,'data/applications_2026_strings_reveal.js'),snapshotRuntime2026);
 
 const translations=JSON.parse(fs.readFileSync(path.join(root,'data/translations.json'),'utf8'));
 write('data/i18n_bundle.js','DOT_I18N',translations);

@@ -150,7 +150,7 @@ for(const r of [...new Set(pages)]){
   let notice='';
   if(/^applications\//.test(r)){
    const t=translations[l];
-   notice='<aside class="roundStatus" data-aps-snapshot="'+esc(applicationSnapshotDate)+'" aria-label="'+esc(t.apsAtlasSnapshotTitle)+'"><strong>'+esc(t.apsAtlasSnapshotTitle)+'</strong><p>'+esc(t.apsAtlasSnapshotBody)+' <a href="'+BASE+'behind-the-round/'+l+'/#current-aps-followup-20261127">'+esc(t.apsAtlasSnapshotLink)+' ↗</a></p></aside>';
+   notice='<aside class="roundStatus" data-aps-snapshot="'+esc(applicationSnapshotDate)+'" aria-label="'+esc(t.apsAtlasSnapshotTitle)+'"><strong>'+esc(t.apsAtlasSnapshotTitle)+'</strong><p>'+esc(t.apsAtlasSnapshotBody)+' <a href="'+BASE+'behind-the-round/'+l+'/#current-aps-followup-20261204">'+esc(t.apsAtlasSnapshotLink)+' ↗</a></p></aside>';
   }else if(/^economics\/(en|it|de|fr)\/(round-2026|portfolios)\//.test(r)){
    const text=snapshot[l];
    notice='<aside class="roundStatus" data-aps-snapshot="2026-10-11" aria-label="'+esc(text[0])+'"><strong>'+esc(text[0])+'</strong><p>'+esc(text[1])+' <a href="'+milestoneUrl+'">'+esc(text[2])+' ↗</a></p></aside>';

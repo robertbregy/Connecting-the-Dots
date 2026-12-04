@@ -1,0 +1,28 @@
+{
+  "file": "lugano-change-requests.html",
+  "url": "https://newgtldprogram-aps.icann.org/applications/CDL2651T-T31516/change-requests",
+  "method": "GET",
+  "requestPayload": null,
+  "requestedAt": "2026-12-04T21:29:52.607515+00:00",
+  "acquiredAt": "2026-12-04T21:30:00.542145+00:00",
+  "finalUrl": "https://newgtldprogram-aps.icann.org/applications/CDL2651T-T31516/change-requests",
+  "httpStatus": 200,
+  "contentType": "text/html;charset=UTF-8",
+  "responseHeaders": {
+    "date": "Fri, 04 Dec 2026 21:30:00 GMT",
+    "content-type": "text/html;charset=UTF-8",
+    "server": "envoy",
+    "cache-control": "no-cache, must-revalidate",
+    "expires": "0",
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "origin-when-cross-origin",
+    "x-ratelimit-limit": "20, 20;w=1",
+    "x-ratelimit-remaining": "18",
+    "x-ratelimit-reset": "1",
+    "x-envoy-upstream-service-time": "260",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+  },
+  "bytes": 17690,
+  "sha256": "328436f556103b8a7234863890b0fbb7938a8771199fcfb83ae958ee07632960"
+}

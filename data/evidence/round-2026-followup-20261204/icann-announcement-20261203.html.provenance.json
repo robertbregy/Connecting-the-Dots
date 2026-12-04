@@ -1,0 +1,31 @@
+{
+  "url": "https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en",
+  "method": "GET",
+  "request_body": null,
+  "acquired_at_utc": "2026-12-04T21:29:59.829672+00:00",
+  "status": 200,
+  "final_url": "https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en",
+  "headers": {
+    "date": "Fri, 04 Dec 2026 21:29:59 GMT",
+    "content-type": "text/html;charset=UTF-8",
+    "server": "envoy",
+    "x-ratelimit-remaining": "19",
+    "x-ratelimit-requested-tokens": "1",
+    "x-ratelimit-burst-capacity": "20",
+    "x-ratelimit-replenish-rate": "2",
+    "vary": "Accept-Encoding",
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "origin-when-cross-origin",
+    "content-security-policy": "frame-ancestors *.icann.org",
+    "strict-transport-security": "max-age=48211200; preload",
+    "cf-cache-status": "DYNAMIC",
+    "cf-ray": "a64de8e0eabeddf9-WAW",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "x-envoy-upstream-service-time": "621",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+  },
+  "byte_count": 140101,
+  "sha256": "f088b1849b0c3f7cd8ce13ff8aeeadc8cfe9d87b225ea2f131937415632cc28f",
+  "path": "icann-announcement-20261203.html"
+}
