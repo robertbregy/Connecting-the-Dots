@@ -13,7 +13,7 @@ window.DOT_PUBLICATION={
   paperPath:'research/connecting-the-dots-working-paper-v1.html',
   paperRevisedOn:'2026-10-19',
   paperTechnicalSyncOn:'2026-12-04',
-  sourceReviewCommit:'77d1a823136ed768b0d86760dda5bac5d0da3ad9',
+  sourceReviewCommit:'ea7fdf51d43a420751d58bd6cb08e007c2ef5d2e',
   buildProvenanceRole:'source review commit used for deterministic regeneration; not the published merge commit',
   dataPackageVersion:'0.7.58',
   currentDataPackVersion:'0.8.4',
@@ -22,5 +22,5 @@ window.DOT_PUBLICATION={
   doiUrl:'https://doi.org/10.5281/zenodo.24325521',
   conceptDoi:'10.5281/zenodo.23262622',
   archive:'Zenodo',
-  commit:'77d1a823136ed768b0d86760dda5bac5d0da3ad9'
+  commit:'ea7fdf51d43a420751d58bd6cb08e007c2ef5d2e'
 };

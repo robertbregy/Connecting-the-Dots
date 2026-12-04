@@ -1,4 +1,4 @@
-<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/guides/it/lugano/ | Site edition: 0.8.3 | Language: it -->
+<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/guides/it/lugano/ | Site edition: 0.8.4 | Language: it -->
 
 Guida
 
@@ -31,6 +31,12 @@ La Città di Lugano ha presentato la candidatura per .lugano nel round ICANN 202
 [Leggi la pagina ufficiale della Città di Lugano](https://www.lugano.ch/la-mia-citta/la-citta-si-racconta/progetti/dominio-primo-livello-lugano.html) [ICANN APS ↗](https://newgtldprogram-aps.icann.org/applications) [Cronologia](https://robertbregy.github.io/Connecting-the-Dots/it/#inside-round)
 
 Dichiarazione del candidato · 2 ott 2026 Record ufficiale ICANN del Reveal Day · 7 ottobre 2026 · Candidatura CDL2651T-T31516 · Città di Lugano · candidatura geografica self-designated.
+
+### 4 dicembre · Etichetta Change Request, stato invariato
+
+Nel nuovo export APS cambia soltanto l’etichetta Change Request di .lugano, da FALSE a TRUE. La candidatura CDL2651T-T31516 rimane Active, con stringa lugano e fase String Evaluation Processing. La scheda è stata pubblicata l’ultima volta il 30 novembre alle 23:30 UTC. L’elenco pubblico delle richieste acquisito il 4 dicembre è vuoto: questa osservazione non ne documenta pubblicamente l’oggetto o l’esito. L’etichetta non indica di per sé un’obiezione, un rigetto o un cambio di stringa.
+
+[Consulta la pagina ufficiale delle richieste di modifica di .lugano](https://newgtldprogram-aps.icann.org/applications/CDL2651T-T31516/change-requests) [4 dicembre · Nuovo confronto APS, .lugano e gli aggiornamenti del programma](https://robertbregy.github.io/Connecting-the-Dots/behind-the-round/it/#current-aps-followup-20261204)
 
 FATTO LETTURA
 
@@ -279,6 +285,6 @@ L'affermazione che la Città paghi la fee va confrontata con la FAQ comunale: la
 
 Verifica editoriale: 17 ottobre 2026
 
-**Di Robert Bregy** · Edizione del sito 0.8.3 · 27 novembre 2026
+**Di Robert Bregy** · Edizione del sito 0.8.4 · 4 dicembre 2026
 
 Le date di osservazione sono indicate accanto alle evidenze. Questa edizione del sito non implica una nuova verifica di tutte le fonti nella stessa data.

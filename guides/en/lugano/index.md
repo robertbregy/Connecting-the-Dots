@@ -1,4 +1,4 @@
-<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/guides/en/lugano/ | Site edition: 0.8.3 | Language: en -->
+<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/guides/en/lugano/ | Site edition: 0.8.4 | Language: en -->
 
 Guide
 
@@ -31,6 +31,12 @@ The City of Lugano has submitted an application for .lugano in the ICANN 2026 ro
 [Read the official City of Lugano page](https://www.lugano.ch/la-mia-citta/la-citta-si-racconta/progetti/dominio-primo-livello-lugano.html) [ICANN APS ↗](https://newgtldprogram-aps.icann.org/applications) [Timeline](https://robertbregy.github.io/Connecting-the-Dots/en/#inside-round)
 
 Applicant disclosure · 2 Oct 2026 Official ICANN Reveal Day record · 7 Oct 2026 · Application CDL2651T-T31516 · Città di Lugano · self-designated geographic application.
+
+### 4 December · Change Request flag; application status unchanged
+
+The new APS export changes only .lugano's Change Request flag from FALSE to TRUE. Application CDL2651T-T31516 remains Active, with string lugano and stage String Evaluation Processing. Its summary was last published on 30 November at 23:30 UTC. The public request list acquired on 4 December is empty: the subject and outcome of the request are not publicly established by this observation. The flag does not itself indicate an objection, rejection or change of string.
+
+[Read the official .lugano Change Requests page](https://newgtldprogram-aps.icann.org/applications/CDL2651T-T31516/change-requests) [4 December · Updated APS comparison, .lugano and the December programme notice](https://robertbregy.github.io/Connecting-the-Dots/behind-the-round/en/#current-aps-followup-20261204)
 
 FACT READING
 
@@ -279,6 +285,6 @@ The claim that the City pays the application fee conflicts with the municipal FA
 
 Editorial review: 17 October 2026
 
-**By Robert Bregy** · Site edition 0.8.3 · November 27, 2026
+**By Robert Bregy** · Site edition 0.8.4 · December 4, 2026
 
 Observation dates are stated beside the evidence. This site edition does not imply that every source was checked again on this date.

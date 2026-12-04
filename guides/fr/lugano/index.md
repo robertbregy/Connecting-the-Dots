@@ -1,4 +1,4 @@
-<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/guides/fr/lugano/ | Site edition: 0.8.3 | Language: fr -->
+<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/guides/fr/lugano/ | Site edition: 0.8.4 | Language: fr -->
 
 Guide
 
@@ -31,6 +31,12 @@ La Ville de Lugano a déposé une candidature pour .lugano dans le round ICANN 2
 [Consulter la page officielle de la Ville de Lugano](https://www.lugano.ch/la-mia-citta/la-citta-si-racconta/progetti/dominio-primo-livello-lugano.html) [ICANN APS ↗](https://newgtldprogram-aps.icann.org/applications) [Chronologie](https://robertbregy.github.io/Connecting-the-Dots/fr/#inside-round)
 
 Déclaration du candidat · 2 oct. 2026 Dossier officiel ICANN du Reveal Day · 7 octobre 2026 · Candidature CDL2651T-T31516 · Città di Lugano · candidature géographique auto-déclarée.
+
+### 4 décembre · Étiquette Change Request, statut inchangé
+
+Dans le nouvel export APS, seule l’étiquette Change Request de .lugano passe de FALSE à TRUE. La candidature CDL2651T-T31516 reste Active, avec la chaîne lugano et l’étape String Evaluation Processing. La fiche a été publiée pour la dernière fois le 30 novembre à 23:30 UTC. La liste publique des demandes acquise le 4 décembre est vide : cette observation ne documente publiquement ni l’objet ni l’issue de la demande. L’étiquette seule n’indique ni objection, ni rejet, ni changement de chaîne.
+
+[Consulter la page officielle des demandes de modification de .lugano](https://newgtldprogram-aps.icann.org/applications/CDL2651T-T31516/change-requests) [4 décembre · Nouveau rapprochement APS, .lugano et les nouvelles du programme](https://robertbregy.github.io/Connecting-the-Dots/behind-the-round/fr/#current-aps-followup-20261204)
 
 FAIT LECTURE
 
@@ -279,6 +285,6 @@ L'affirmation que la Ville paie les frais doit être confrontée à la FAQ munic
 
 Vérification éditoriale : 17 octobre 2026
 
-**Par Robert Bregy** · Édition du site 0.8.3 · 27 novembre 2026
+**Par Robert Bregy** · Édition du site 0.8.4 · 4 décembre 2026
 
 Les dates d’observation figurent à côté des preuves. Cette édition du site ne signifie pas que toutes les sources ont été vérifiées à nouveau à cette date.
