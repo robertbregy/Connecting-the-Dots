@@ -63,7 +63,7 @@ def is_public_path(relative: str) -> bool:
     if parts[0] == 'assets':
         return suffix in ASSET_SUFFIXES
     if parts[0] == 'data':
-        return len(parts) > 1 and parts[1] != 'qa' and suffix in DATA_SUFFIXES
+        return len(parts) > 1 and parts[1] != 'qa' and (suffix in DATA_SUFFIXES or relative == 'data/evidence/round-2026-followup-20261224/iana-root.txt')
     if parts[0] == 'downloads':
         return suffix in {'.zip', '.sha256'}
     return (relative in RESEARCH_FILES or

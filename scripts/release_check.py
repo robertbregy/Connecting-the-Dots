@@ -980,7 +980,7 @@ if node:
 # v0.7.60: the live editorial chronicle must remain independent from frozen RR1.
 chronicle=json_file('inside_the_round_events.json')
 events=chronicle.get('events', [])
-if len(events)!=17 or len({event['id'] for event in events})!=17:
+if len(events)!=18 or len({event['id'] for event in events})!=18:
     fail('Inside the Round event count or unique ids')
 if not (publication_meta['asOf'] <= chronicle.get('lastReviewed','') <= publication_meta['releasedOn']):
     fail('Inside the Round editorial review outside snapshot/publication date range')
@@ -998,7 +998,7 @@ for event in events:
         if any(not translations.get(lang,{}).get(event[k]) for k in ('dateKey','titleKey','bodyKey')):
             fail('Inside the Round missing event translation: '+lang+'/'+event['id'])
         for extra in event.get('extraSources',[]):
-            if not extra.get('source','').startswith(('https://www.icann.org/','https://newgtldprogram.icann.org/','https://newgtldprogram-aps.icann.org/','https://www.lugano.ch/')) or not translations[lang].get(extra.get('labelKey')):
+            if not extra.get('source','').startswith(('https://www.icann.org/','https://newgtldprogram.icann.org/','https://newgtldprogram-aps.icann.org/','https://www.lugano.ch/','https://icann-community.atlassian.net/wiki/spaces/26R/','https://data.iana.org/TLD/tlds-alpha-by-domain.txt','https://newgtlds.icann.org/en/program-status/sunrise-claims-periods')) or not translations[lang].get(extra.get('labelKey')):
                 fail('Inside the Round supplementary source invalid: '+event['id'])
         if event.get('sourceLabelKey') and not translations[lang].get(event['sourceLabelKey']):
             fail('Inside the Round source attribution untranslated: '+event['id'])
@@ -1013,7 +1013,7 @@ if (not replacement or replacement.get('state')!='observed' or replacement.get('
     replacement.get('revisionHistory',[])[-1].get('date')!='2026-10-30'):
     fail('Replacement period must be closed without implying confirmed applicant choices')
 if chronicle.get('lastReviewed')!='2026-12-24':
-    fail('Current technical release lacks dated 4 December timeline review')
+    fail('Current technical release lacks dated 24 December timeline review')
 for event_id, expected_date, expected_body in [
     ('official-cam-withdrawal','2026-11-19','insideOfficialBody'),
     ('announcement-correction-observed','2026-11-22','insideCorrectionBody'),
