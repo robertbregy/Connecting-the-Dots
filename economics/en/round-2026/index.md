@@ -1,4 +1,4 @@
-<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/economics/en/round-2026/ | Site edition: 0.8.4 | Language: en -->
+<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/economics/en/round-2026/ | Site edition: 0.8.5 | Language: en -->
 
 Economic analysis
 
@@ -365,6 +365,6 @@ ICANN expects to provide details on the timing of the Prioritization Draw and St
 
 [ICANN announcement · 3 December 2026](https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en)
 
-**By Robert Bregy** · Site edition 0.8.4 · December 4, 2026
+**By Robert Bregy** · Site edition 0.8.5 · December 25, 2026
 
 Observation dates are stated beside the evidence. This site edition does not imply that every source was checked again on this date.

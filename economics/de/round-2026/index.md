@@ -1,4 +1,4 @@
-<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/economics/de/round-2026/ | Site edition: 0.8.4 | Language: de -->
+<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/economics/de/round-2026/ | Site edition: 0.8.5 | Language: de -->
 
 Wirtschaftsanalyse
 
@@ -365,6 +365,6 @@ ICANN erwartet, Anfang 2027 Einzelheiten zum Zeitplan des Prioritization Draw un
 
 [ICANN-Mitteilung · 3. Dezember 2026](https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en)
 
-**Von Robert Bregy** · Ausgabe der Website 0.8.4 · 4. Dezember 2026
+**Von Robert Bregy** · Ausgabe der Website 0.8.5 · 25. Dezember 2026
 
 Beobachtungsdaten stehen bei den jeweiligen Belegen. Diese Website-Ausgabe bedeutet nicht, dass alle Quellen an diesem Tag erneut überprüft wurden.

@@ -1,4 +1,4 @@
-<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/guides/de/lugano/ | Site edition: 0.8.4 | Language: de -->
+<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/guides/de/lugano/ | Site edition: 0.8.5 | Language: de -->
 
 Leitfaden
 
@@ -285,6 +285,6 @@ Der Behauptung einer städtisch bezahlten Gebühr steht die kommunale FAQ mit pr
 
 Redaktionelle Prüfung: 17. Oktober 2026
 
-**Von Robert Bregy** · Ausgabe der Website 0.8.4 · 4. Dezember 2026
+**Von Robert Bregy** · Ausgabe der Website 0.8.5 · 25. Dezember 2026
 
 Beobachtungsdaten stehen bei den jeweiligen Belegen. Diese Website-Ausgabe bedeutet nicht, dass alle Quellen an diesem Tag erneut überprüft wurden.
