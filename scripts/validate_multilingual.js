@@ -257,7 +257,7 @@ for(const [language,alias] of [...languages.map(l=>[l,false]),['en',true]]){
       assert.ok(update.textContent.includes(translations[key]),page+' translated 4 December evidence missing: '+key);
     assert.equal(update.querySelectorAll('[data-withdrawn-application]').length,31,page+' incomplete 4 December identified-withdrawal table');
     assert.deepEqual([...update.querySelectorAll('[data-withdrawn-application]')].map(row=>row.getAttribute('data-withdrawn-application')).sort(),currentWithdrawalEvidence.records.map(record=>record.application_id).sort(),page+' 4 December withdrawal identities differ from the acquired official summaries');
-    assert.ok(scope.querySelector('[data-latest-field-update][href="#current-aps-followup-20261204"]'),page+' latest dated note must be directly reachable');
+    assert.ok(scope.querySelector('[data-latest-field-update][href="#current-aps-followup-20261224"]'),page+' latest dated note must be directly reachable');
   }
   assert.ok(standalone.includes(translations.behindTitle)&&standalone.includes('WDO2627T-T45217'),page+' translated field note missing');
   const articleSchema=JSON.parse(standaloneDocument.querySelector('script[type="application/ld+json"]').textContent);
@@ -265,7 +265,7 @@ for(const [language,alias] of [...languages.map(l=>[l,false]),['en',true]]){
   // APS follow-up advances the collection without redating historical evidence.
   const debateReview=JSON.parse(fs.readFileSync(path.join(root,'data/round_debate_20261106.json'),'utf8'));
   assert.equal(debateReview.reviewedOn,'2026-11-06',page+' stakeholder commentary review date missing');
-  assert.equal(articleSchema.dateModified,'2026-12-04',page+' updated field-note collection review missing');
+  assert.equal(articleSchema.dateModified,'2026-12-24',page+' updated field-note collection review missing');
   assert.equal(standaloneDocument.querySelectorAll('#round-debate-20261106 [data-round-perspective]').length,2,page+' two new stakeholder cards absent');
   assert.equal(articleSchema.image,base+'assets/og-preview.png',page+' field-note Article image');
   assert.ok(translations.behindMetaDescription.length<=160,page+' overlong field-note description');

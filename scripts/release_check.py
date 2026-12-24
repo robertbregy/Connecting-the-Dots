@@ -1012,14 +1012,15 @@ if (not replacement or replacement.get('state')!='observed' or replacement.get('
     replacement.get('bodyKey')!='insideReplaceCompletedBody' or
     replacement.get('revisionHistory',[])[-1].get('date')!='2026-10-30'):
     fail('Replacement period must be closed without implying confirmed applicant choices')
-if chronicle.get('lastReviewed')!='2026-12-04':
+if chronicle.get('lastReviewed')!='2026-12-24':
     fail('Current technical release lacks dated 4 December timeline review')
 for event_id, expected_date, expected_body in [
     ('official-cam-withdrawal','2026-11-19','insideOfficialBody'),
     ('announcement-correction-observed','2026-11-22','insideCorrectionBody'),
     ('aps-followup-20261122','2026-11-22','insideLiveBody'),
     ('program-update-20261203','2026-12-03','insideDecemberProgramBody'),
-    ('aps-followup-20261204','2026-12-04','insideDecemberAPSBody')]:
+    ('aps-followup-20261204','2026-12-04','insideDecemberAPSBody'),
+    ('year-end-20261224','2026-12-24','fieldDec24Stats')]:
     follow_event=next((e for e in events if e['id']==event_id),None)
     if not follow_event or (follow_event.get('date'),follow_event.get('state'),follow_event.get('bodyKey'))!=(expected_date,'observed',expected_body):
         fail('Missing dated primary-source follow-up event: '+event_id)
@@ -1162,9 +1163,9 @@ if {q['id']:q['value'] for q in case['quantities']}!={'paid':1616,'official':161
     fail('Reveal Day discrepancy values altered without reviewed evidence')
 if case['trackedApplication']['id']!='WDO2627T-T45217' or case['trackedApplication']['string']!='.wdo':
     fail('Officially documented administrative-check record changed')
-if not case.get('revisionHistory') or case['revisionHistory'][-1]['date']!=case['revisedOn'] or case['revisionHistory'][-1]['changeKey']!='behindRevisionFollowup20261204':
+if not case.get('revisionHistory') or case['revisionHistory'][-1]['date']!=case['revisedOn'] or case['revisionHistory'][-1]['changeKey']!='release0805':
     fail('Unversioned field-note revision history')
-if len(case['sources'])!=38 or not any(s['kind']=='secondary' for s in case['sources']):
+if len(case['sources'])!=48 or not any(s['kind']=='secondary' for s in case['sources']):
     fail('Editorial case lacks provenance distinction')
 if not all(s['url'].startswith('https://') and s['labelKey'] for s in case['sources']):
     fail('Incomplete case evidence')

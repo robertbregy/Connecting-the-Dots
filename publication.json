@@ -1,7 +1,7 @@
 {
   "project": "Connecting the Dots",
-  "version": "0.8.4",
-  "releasedOn": "2026-12-04",
+  "version": "0.8.5",
+  "releasedOn": "2026-12-25",
   "state": "string-confirmation",
   "freeze": true,
   "asOf": "2026-10-10",
@@ -18,13 +18,13 @@
   "conceptDoi": "10.5281/zenodo.23262622",
   "archive": "Zenodo",
   "dataPackageVersion": "0.7.58",
-  "currentDataPackVersion": "0.8.4",
-  "currentDataPackPath": "downloads/connecting-the-dots-data-pack-v0.8.4.zip",
+  "currentDataPackVersion": "0.8.5",
+  "currentDataPackPath": "downloads/connecting-the-dots-data-pack-v0.8.5.zip",
   "paperRevisedOn": "2026-10-19",
-  "editorialReviewPath": "docs/editorial-review-2026-12-04-v0.8.4.json",
+  "editorialReviewPath": "docs/editorial-review-2026-12-25-v0.8.5.json",
   "buildProvenanceCommit": "ea7fdf51d43a420751d58bd6cb08e007c2ef5d2e",
-  "paperTechnicalSyncOn": "2026-12-04",
+  "paperTechnicalSyncOn": "2026-12-25",
   "sourceReviewCommit": "ea7fdf51d43a420751d58bd6cb08e007c2ef5d2e",
   "buildProvenanceRole": "source review commit used for deterministic regeneration; not the published merge commit",
-  "technicalAsOf": "2026-12-04"
+  "technicalAsOf": "2026-12-24"
 }

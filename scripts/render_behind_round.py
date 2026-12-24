@@ -18,6 +18,8 @@ from scripts.render_inside_round import BASE, LANGS, CSS
 
 ROOT = Path(__file__).resolve().parents[1]
 PRIMARY = (
+    "https://data.iana.org/TLD/tlds-alpha-by-domain.txt",
+    "https://newgtlds.icann.org/en/program-status/sunrise-claims-periods",
     "https://icann-community.atlassian.net/wiki/spaces/26R/",
     "https://www.icann.org/",
     "https://newgtldprogram-aps.icann.org/",
@@ -198,7 +200,7 @@ def validate_editorial_updates(case, translations, root=ROOT):
     if not updates:
         return
     expected={
-        "reveal-day-counts":["aps-count-reconciliation","aps-publication-calendar","string-confirmation-reconciliation","official-correction-20261122","current-aps-followup-20261122","current-aps-followup-20261127","current-aps-followup-20261204"],
+        "reveal-day-counts":["aps-count-reconciliation","aps-publication-calendar","string-confirmation-reconciliation","official-correction-20261122","current-aps-followup-20261122","current-aps-followup-20261127","current-aps-followup-20261204","current-aps-followup-20261224"],
         "replacement-strings":["aps-string-reconciliation","string-confirmation-replacement-outcome","replacement-eligibility-correction-20261122"],
     }
     if [item.get("id") for item in updates]!=expected.get(case["id"]):
@@ -409,7 +411,7 @@ def load():
         if any(row["officialApplications"]!=row["visibleApplications"] or row["officialApplicants"]!=row["visibleApplicants"] for row in regions if row["code"]!="AP"):
             raise ValueError("Regional discrepancy incorrectly extends beyond Asia-Pacific")
         revisions=case.get("revisionHistory",[])
-        if (len(revisions)!=7 or revisions[0]["changeKey"]!="behindRevisionInitial" or
+        if (len(revisions)!=8 or revisions[0]["changeKey"]!="behindRevisionInitial" or
                 revisions[1]["changeKey"]!="behindRevisionReconciled" or
                 any(r["date"]!="2026-10-10" for r in revisions[:2]) or
                 revisions[2]["changeKey"]!="field18Revision" or
@@ -418,8 +420,8 @@ def load():
                 revisions[4]["date"]!="2026-11-22" or
                 revisions[5]["changeKey"]!="behindRevisionFollowup20261127" or
                 revisions[5]["date"]!="2026-11-27" or
-                revisions[-1]["changeKey"]!="behindRevisionFollowup20261204" or
-                revisions[-1]["date"]!="2026-12-04"):
+                revisions[6]["changeKey"]!="behindRevisionFollowup20261204" or
+                revisions[6]["date"]!="2026-12-04" or revisions[7]["changeKey"]!="release0805" or revisions[7]["date"]!="2026-12-24"):
             raise ValueError("The researched 2026 revision must be date and source tracked")
         validate_editorial_updates(case,translations)
         facts = {f["id"]:f for f in case["quantities"]}
