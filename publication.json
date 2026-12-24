@@ -22,9 +22,9 @@
   "currentDataPackPath": "downloads/connecting-the-dots-data-pack-v0.8.5.zip",
   "paperRevisedOn": "2026-10-19",
   "editorialReviewPath": "docs/editorial-review-2026-12-25-v0.8.5.json",
-  "buildProvenanceCommit": "ea7fdf51d43a420751d58bd6cb08e007c2ef5d2e",
+  "buildProvenanceCommit": "bd020e09975469bf3c45752d2912556d111fd45f",
   "paperTechnicalSyncOn": "2026-12-25",
-  "sourceReviewCommit": "ea7fdf51d43a420751d58bd6cb08e007c2ef5d2e",
+  "sourceReviewCommit": "bd020e09975469bf3c45752d2912556d111fd45f",
   "buildProvenanceRole": "source review commit used for deterministic regeneration; not the published merge commit",
   "technicalAsOf": "2026-12-24"
 }
