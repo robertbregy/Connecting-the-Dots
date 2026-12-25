@@ -9064,7 +9064,7 @@
     },
     "scripts/usability_remediation_qa.cjs": {
       "baselineSHA256": "1dc4cb37c4ba30215b0d07fb4914cdab8c6c3ff6a4faf99294bd876f260d6d25",
-      "sha256": "98b924a805362c765842041949984982b97c1be2ad0c7f58687b24a4b9243a11",
+      "sha256": "e2046f1c86a300d9307423d9cd77caaee55e6f06b07ca19bd20cedb7859ab10c",
       "rationaleIds": [
         "E13",
         "T94",
@@ -9082,7 +9082,8 @@
         "QA80",
         "RR3DOI",
         "AUD081",
-        "QA082"
+        "QA082",
+        "QA085"
       ]
     },
     "scripts/validate_access_chronology_v0796.cjs": {
@@ -16912,7 +16913,8 @@
       "unchanged Atlas and original application history",
       "historical data and archive bytes",
       "research manuscript and DOI",
-      "exact file fingerprints"
+      "exact file fingerprints",
+      "exact rendered Zenodo link scope, text and attributes, retaining existing APS scope assertions (post-build QA-only correction)"
     ],
     "qualityGates": "All seven required PR checks and exact Pages deployment remain required; this review does not certify those future executions."
   },

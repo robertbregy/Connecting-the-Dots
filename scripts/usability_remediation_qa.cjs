@@ -71,13 +71,26 @@ function staticChecks(){
   assertHomeStructure(after,lang);
   assertRetainedHomeSources(before,after,file);
   for(const replacement of operationalLinks){
-   assert.equal(after.querySelectorAll('a[href="'+replacement.from+'"]').length,0,'Unavailable APS export remains in rendered navigation: '+file);
-   for(const selector of ['#aps-native .apsResources','#behind-round [data-source-id="aps-export-20261018"]']){
-    assert.equal(before.querySelectorAll(selector+' a[href="'+replacement.from+'"]').length,1,'Reviewed original APS source scope changed: '+file+'/'+selector);
+   assert.equal(after.querySelectorAll('a[href="'+replacement.from+'"]').length,0,'Unavailable operational source remains in rendered navigation: '+file);
+   // Each explicitly reviewed replacement must stay in its own original rendered scope.
+   const scopes=replacement.from==='https://newgtldprogram-aps.icann.org/aps/applications/export/csv'
+    ? ['#aps-native .apsResources','#behind-round [data-source-id="aps-export-20261018"]']
+    : replacement.from==='https://help.zenodo.org/docs/github/'&&replacement.to==='https://help.zenodo.org/docs/vcs/'
+      ? ['#research .srcs'] : null;
+   assert.ok(scopes,'Unexpected approved operational source: '+replacement.from);
+   for(const selector of scopes){
+    assert.equal(before.querySelectorAll(selector+' a[href="'+replacement.from+'"]').length,1,'Reviewed original source scope changed: '+file+'/'+selector);
     const links=after.querySelectorAll(selector+' a[href="'+replacement.to+'"]');
-    assert.equal(links.length,1,'Reviewed APS source listing must occur once in its original context: '+file+'/'+selector);
+    assert.equal(links.length,1,'Reviewed source must occur once in its original context: '+file+'/'+selector);
     assert.equal(links[0].getAttribute('target'),'_blank','Reviewed source target changed: '+file);
     assert.ok((links[0].getAttribute('rel')||'').split(/\s+/).includes('noopener'),'Reviewed source link lost noopener: '+file);
+    if(replacement.from==='https://help.zenodo.org/docs/github/'){
+     const original=before.querySelector(selector+' a[href="'+replacement.from+'"]');
+     const attrs=n=>[...n.attributes].filter(a=>a.name!=='href').map(a=>[a.name,a.value]).sort((a,b)=>a[0].localeCompare(b[0]));
+     assert.deepEqual(attrs(links[0]),attrs(original),'Zenodo source attributes changed: '+file);
+     assert.equal(links[0].innerHTML,original.innerHTML,'Zenodo source label changed: '+file);
+     assert.equal(after.querySelectorAll('a[href="'+replacement.to+'"]').length,1,'Zenodo destination must be unique: '+file);
+    }
    }
   }
   const beforeKeys=new Set(evidence(before,moved).map(x=>x[0])),afterKeys=new Set(evidence(after).map(x=>x[0]));
