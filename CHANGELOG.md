@@ -1,3 +1,9 @@
+# v0.8.5 — 25 December 2026
+
+- Archived the 24 December raw APS sources, normalized CSV and full ID-based comparison (97 changed records, no status changes), direct .lugano recheck, and IANA listing.
+- Added four-language field note and timeline: singular/plural notifications; GAC warnings; Interisle; .xihuan; .web startup.
+- Fixed retired Zenodo help link; preserved analytical Atlas date, RR3, prior snapshots and archives.
+
 # v0.8.4 — 4 December 2026
 
 - Added a separate official APS export acquired on 4 December at 21:30 UTC and a complete Application ID comparison with 27 November: 31 further Active → Withdrawn changes, 172 Change Request flag changes across 99 application families, and five Comments flag changes. The overlapping changes affect 202 records and 129 families; no IDs were added or removed.

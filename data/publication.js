@@ -1,7 +1,7 @@
 /* generated from publication.json; do not edit by hand */
 window.DOT_PUBLICATION={
-  version:'0.8.4',
-  releasedOn:'2026-12-04',
+  version:'0.8.5',
+  releasedOn:'2026-12-25',
   state:'string-confirmation',
   freeze:true,
   asOf:'2026-10-10',
@@ -12,15 +12,15 @@ window.DOT_PUBLICATION={
   paperVersion:'1.4-draft',
   paperPath:'research/connecting-the-dots-working-paper-v1.html',
   paperRevisedOn:'2026-10-19',
-  paperTechnicalSyncOn:'2026-12-04',
-  sourceReviewCommit:'ea7fdf51d43a420751d58bd6cb08e007c2ef5d2e',
+  paperTechnicalSyncOn:'2026-12-25',
+  sourceReviewCommit:'c611bc08287d9722cac869f4f59e91d364589ea7',
   buildProvenanceRole:'source review commit used for deterministic regeneration; not the published merge commit',
   dataPackageVersion:'0.7.58',
-  currentDataPackVersion:'0.8.4',
-  currentDataPackPath:'downloads/connecting-the-dots-data-pack-v0.8.4.zip',
+  currentDataPackVersion:'0.8.5',
+  currentDataPackPath:'downloads/connecting-the-dots-data-pack-v0.8.5.zip',
   doi:'10.5281/zenodo.24325521',
   doiUrl:'https://doi.org/10.5281/zenodo.24325521',
   conceptDoi:'10.5281/zenodo.23262622',
   archive:'Zenodo',
-  commit:'ea7fdf51d43a420751d58bd6cb08e007c2ef5d2e'
+  commit:'c611bc08287d9722cac869f4f59e91d364589ea7'
 };

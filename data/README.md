@@ -1,5 +1,9 @@
 # Connecting the Dots — data directory
 
+## Latest dated observation · 24 December 2026
+
+The new CSV and JSON compare every stable APS record with the 4 December analytical snapshot. The Atlas still uses that explicitly dated 4 December snapshot. New source evidence and IANA root list are packaged separately; historical sources and RR3 are unchanged.
+
 ## Current APS follow-up · acquired 4 December 2026
 
 `applications_2026_aps_followup_20261204.csv` is the current normalized official APS public export. Provenance is in `applications_2026_aps_followup_20261204_provenance.json`, the complete comparison in `round_2026_followup_20261204.json`, and original response bytes and corroborating sources under `evidence/round-2026-followup-20261204/`. The CSV was acquired at 21:30:12.611556 UTC; its acquisition is not a publication or application-event timestamp.

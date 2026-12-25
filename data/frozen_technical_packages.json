@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedOn": "2026-11-27",
+  "recordedOn": "2026-12-24",
   "policy": "Existing published packages are immutable; a changed release requires a new unique version. Current work must not overwrite these paths.",
   "files": {
     "downloads/connecting-the-dots-data-pack-v0.7.77.zip": "8ff5dad0f9c18fedd7f1c30327a43efaca8ef6c16626d7475b2178be599e107a",
@@ -43,6 +43,7 @@
     "downloads/connecting-the-dots-data-pack-v0.8.0.zip": "d365c3f0fcf1f524615617d5e95570dd1c4a4903ec121eba25c1726e2ee0a95b",
     "downloads/connecting-the-dots-data-pack-v0.8.1.zip": "422acf0d7577dd309475ce81f6278531e7a0963ba82d30115005482fe2cca417",
     "downloads/connecting-the-dots-data-pack-v0.8.2.zip": "93da4df87ecabcc15157c47acf933a1e7a3c15fad20ad28b3a2c206bda0b5f0f",
-    "downloads/connecting-the-dots-data-pack-v0.8.3.zip": "c64c64a1f2b0179da426f2784f67d8eeea9256feb5e59323d38722c018589471"
+    "downloads/connecting-the-dots-data-pack-v0.8.3.zip": "c64c64a1f2b0179da426f2784f67d8eeea9256feb5e59323d38722c018589471",
+    "downloads/connecting-the-dots-data-pack-v0.8.4.zip": "cd73563d8182f3557301781ba9e3a8e15b4699da908a66c7480dc1e5c68c585e"
   }
 }

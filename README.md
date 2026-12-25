@@ -1,4 +1,4 @@
-# Connecting the Dots — v0.8.4
+# Connecting the Dots — v0.8.5
 
 **v0.8.4 · 4 December 2026.** A new APS observation, 31 further withdrawals, a carefully qualified .lugano Change Request flag, and ICANN's December programme notice.
 
@@ -9,6 +9,8 @@ Public site: https://robertbregy.github.io/Connecting-the-Dots/
 Current scientific release: [RR3 · String Confirmation 2026](https://doi.org/10.5281/zenodo.24325521).
 
 ## Current release
+
+**v0.8.5 – 25 December 2026.** New dated [24 December evidence](data/round_2026_followup_20261224.json) and [full APS CSV](data/applications_2026_aps_followup_20261224.csv). 97 records changed across 69 families; unchanged statuses and .lugano confirmed. Updated GAC, singular/plural, collision and root observations; analytical Atlas remains dated 4 December, RR3 unchanged.
 
 **v0.8.4 - 4 December 2026**
 

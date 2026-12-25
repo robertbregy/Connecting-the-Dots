@@ -1,0 +1,1528 @@
+{
+  "schemaVersion": 1,
+  "observedOn": "2026-12-24",
+  "scope": "Dated public source observations, additional to the 4 December analytical Atlas and outside frozen RR3.",
+  "sources": {
+    "applications-export.csv": {
+      "path": "data/evidence/round-2026-followup-20261224/applications-export.csv",
+      "sha256": "f347cabfde2f8ff95b9543889f9bb5f2ced4f2ec987e47ffa834e1269e51ae7b",
+      "retrievedAtUTC": "2026-12-24T23:21:11.228232+00:00",
+      "url": "https://newgtldprogram-aps.icann.org/aps/applications/export/csv",
+      "method": "POST",
+      "requestJSON": {
+        "searchAndFilter": {},
+        "sort": {
+          "field": "primaryString",
+          "direction": "ASC"
+        },
+        "pagination": {
+          "pageNum": 0,
+          "pageSize": 5000
+        }
+      },
+      "sourcePublicationAt": null
+    },
+    "applications-stats.json": {
+      "path": "data/evidence/round-2026-followup-20261224/applications-stats.json",
+      "sha256": "645abc48a57b781324d7029b366160ba95434dc70630b48ad1b31ac7b3fe5225",
+      "retrievedAtUTC": "2026-12-24T23:20:58.713029+00:00",
+      "url": "https://newgtldprogram-aps.icann.org/aps/applications/stats"
+    },
+    "iana-root.txt": {
+      "path": "data/evidence/round-2026-followup-20261224/iana-root.txt",
+      "sha256": "4c66550cf88ec9d037624f247c03c4fb77be81c1e996ebeaad44b056cfc15da8",
+      "retrievedAtUTC": "2026-12-24T23:20:53.869602+00:00",
+      "url": "https://data.iana.org/TLD/tlds-alpha-by-domain.txt"
+    },
+    "lugano-summary.json": {
+      "path": "data/evidence/round-2026-followup-20261224/lugano-summary.json",
+      "sha256": "7e3410cee2eaa890588b031fc19358758a3218725130ec2b0d32a1150568cc9c",
+      "retrievedAtUTC": "2026-12-24T23:21:53.797465+00:00",
+      "url": "https://newgtldprogram-aps.icann.org/aps/applications/CDL2651T-T31516/summary"
+    },
+    "lugano-change-requests.json": {
+      "path": "data/evidence/round-2026-followup-20261224/lugano-change-requests.json",
+      "sha256": "7377d3d5ea09ccb85a5bb4e3e9143791b413d736c48e9d282dde4810f851b627",
+      "retrievedAtUTC": "2026-12-24T23:21:55.249399+00:00",
+      "url": "https://newgtldprogram-aps.icann.org/aps/applications/CDL2651T-T31516/change-requests"
+    }
+  },
+  "normalizedExport": {
+    "path": "data/applications_2026_aps_followup_20261224.csv",
+    "sha256": "6050a43ac5ae06028f21c9ec3b9cd74f6b814984d497a2fc2c6beeffa694b732",
+    "rows": 2783,
+    "baseApplicationIds": 1614,
+    "replacementRecords": 1169,
+    "statusCounts": {
+      "Active": 1522,
+      "Deactivated": 1169,
+      "Withdrawn": 92
+    },
+    "previousPath": "data/applications_2026_aps_followup_20261204.csv",
+    "previousSHA256": "70bbb7ca7fb9c4316ef2b99c92f0e93c32f90a409a2e5ab8fec8180786d97282",
+    "changedRecords": 97,
+    "changedFamilies": 69,
+    "changedFieldCounts": {
+      "Label: Change Request": 94,
+      "Applicant Name": 1,
+      "Label: Comments": 9,
+      "Label: GAC Early Warning": 2,
+      "TLD Type: Brand": 1,
+      "Label: CoC Exemption": 1
+    },
+    "addedIds": [],
+    "removedIds": [],
+    "changes": [
+      {
+        "applicationId": "23312634T-T23214",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "51102687T-T58914",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "80312685T-T76889",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "85662668T-T46971",
+        "fieldChanges": {
+          "Applicant Name": {
+            "before": "RICOH LEASING COMPANY, LTD. ",
+            "after": "RITRES Co., Ltd."
+          }
+        }
+      },
+      {
+        "applicationId": "87662674T-T45592",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          },
+          "Label: Comments": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "AB2677T-T24460",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "BGNT2696T-T95227",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "BGNT2696T-T95227-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "BGNT2696T-T98747",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "BGNT2696T-T98747-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "BNTX2645T-T98622",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "BPL2635T-T64055",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "BZNT2680T-T49729",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "BZNT2680T-T57648",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "BZNT2680T-T65567",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "BZYT2655T-T11263",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "BZYT2655T-T11263-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "DPL2578-T69962",
+        "fieldChanges": {
+          "Label: GAC Early Warning": {
+            "before": "FALSE",
+            "after": "TRUE"
+          },
+          "Label: Comments": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "DVCL2661T-T73486",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "DVCL2661T-T81405",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "DVCL2661T-T89324",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "EI2634T-T12033",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "EI2634T-T12033-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "EXFY2652T-T97368",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "FCL2696T-T15158",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "FIPL2677T-T92973",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "GEN2685T-T72482",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "HKZI2636T-T13529",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "HKZI2636T-T13529-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "HKZI2636T-T79772",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "HKZI2636T-T79772-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "HKZI2636T-T87691",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "HKZI2636T-T87691-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "HKZI2636T-T95610",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "HKZI2636T-T95610-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "HTCL2692T-T25968",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "ITL2677T-T15916",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "ITL2677T-T15916-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "ITL2677T-T74240",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "ITL2677T-T74240-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "ITL2677T-T82159",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "ITL2677T-T82159-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "ITLL2680T-T15795",
+        "fieldChanges": {
+          "TLD Type: Brand": {
+            "before": "FALSE",
+            "after": "TRUE"
+          },
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          },
+          "Label: CoC Exemption": {
+            "before": "TRUE",
+            "after": "FALSE"
+          }
+        }
+      },
+      {
+        "applicationId": "JBTC2662T-T13904",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "JBTC2662T-T13904-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "JBTC2662T-T36907",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "JBTC2662T-T36907-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "JBTC2662T-T37661",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "JBTC2662T-T37661-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "JBTC2662T-T53499",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "JBTC2662T-T53499-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "JCI2683T-T38052",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "KL2611T-T91723",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "LCGC2612T-T26847",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "LCGC2612T-T26847-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "LCGC2612T-T93090",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          },
+          "Label: Comments": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "LCGC2612T-T93090-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "LL2624T-T54632",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          },
+          "Label: Comments": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "LL2624T-T54632-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "LL2624T-T62551",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "LL2624T-T62551-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "LL2624T-T70470",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "LL2624T-T70470-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "LL2624T-T78389",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "LL2624T-T78389-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "MBL2690T-T97755",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "MDPL2680T-T93352",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "MHSD2663T-T57410",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "NDI2613T-T23597",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "NPL2622T-T22956",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "NPL2622T-T22956-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "NPL2622T-T30875",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          },
+          "Label: Comments": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "NPL2622T-T30875-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "NPL2622T-T38794",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "NPL2622T-T38794-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "NPL2622T-T46713",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "NPL2622T-T46713-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "QHTS2645T-T77756",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          },
+          "Label: Comments": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "QHTS2645T-T85675",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "QHZM2659T-T20311",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "QHZM2659T-T20311-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "QHZM2659T-T28230",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "QHZM2659T-T28230-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "SCL2625T-T93481",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "SGCL2653T-T92727",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          },
+          "Label: Comments": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "SHH2688T-T89320",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "SHH2688T-T89320-R",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "SI2639T-T52624",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "SSPL2683T-T85425",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "TFIN2639T-T14170",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "TLHL2661T-T92211",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "TPL2643T-T85437",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          },
+          "Label: Comments": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "TPL2697T-T31121",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "XI2635T-T61918",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "XITS2684T-T40298",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "XITS2684T-T48217",
+        "fieldChanges": {
+          "Label: Change Request": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      },
+      {
+        "applicationId": "XL2625T-T91340",
+        "fieldChanges": {
+          "Label: GAC Early Warning": {
+            "before": "FALSE",
+            "after": "TRUE"
+          },
+          "Label: Comments": {
+            "before": "FALSE",
+            "after": "TRUE"
+          }
+        }
+      }
+    ]
+  },
+  "statistics": {
+    "generatedAt": "2026-12-24T22:56:43.862Z",
+    "lastPublishedAt": "2026-12-24T22:56:45.557Z",
+    "applicants": {
+      "totalNumOfApplicants": 481,
+      "byRegions": [
+        {
+          "region": "Africa",
+          "count": 7
+        },
+        {
+          "region": "Asia/Australia/Pacific",
+          "count": 156
+        },
+        {
+          "region": "Europe",
+          "count": 111
+        },
+        {
+          "region": "Latin America/Caribbean",
+          "count": 9
+        },
+        {
+          "region": "North America",
+          "count": 198
+        }
+      ]
+    },
+    "applications": {
+      "totalNumOfApplications": 1615,
+      "numOfApplicationsInContention": 0,
+      "totalNumOfUniquePrimaryStrings": 1127,
+      "totalNumOfVariants": 9,
+      "variantsByAcrossApplications": [
+        {
+          "acrossApplications": "New gTLD with Variants",
+          "count": 3
+        },
+        {
+          "acrossApplications": "Existing TLD with Variants",
+          "count": 6
+        }
+      ],
+      "byStatus": [
+        {
+          "status": "Active",
+          "count": 1523
+        },
+        {
+          "status": "Contracted",
+          "count": 0
+        },
+        {
+          "status": "Delegated",
+          "count": 0
+        },
+        {
+          "status": "On Hold",
+          "count": 0
+        },
+        {
+          "status": "Pending Termination",
+          "count": 0
+        },
+        {
+          "status": "Terminated",
+          "count": 0
+        },
+        {
+          "status": "Withdrawn",
+          "count": 92
+        }
+      ],
+      "byApplicationType": [
+        {
+          "applicationType": "Existing gTLD with Variants",
+          "count": 6
+        },
+        {
+          "applicationType": "New gTLD",
+          "count": 1606
+        },
+        {
+          "applicationType": "New gTLD with Variants",
+          "count": 3
+        }
+      ],
+      "byStage": [
+        {
+          "stage": "Application/Applicant Evaluations",
+          "count": 0
+        },
+        {
+          "stage": "Contention Resolution",
+          "count": 0
+        },
+        {
+          "stage": "Contention Resolution - Auction",
+          "count": 0
+        },
+        {
+          "stage": "Contention Resolution - CPE",
+          "count": 0
+        },
+        {
+          "stage": "Contracting",
+          "count": 0
+        },
+        {
+          "stage": "Extended Evaluation (EE)",
+          "count": 0
+        },
+        {
+          "stage": "Post Contracting",
+          "count": 0
+        },
+        {
+          "stage": "Pre-Evaluation Processing",
+          "count": 0
+        },
+        {
+          "stage": "String Evaluation Processing",
+          "count": 1523
+        },
+        {
+          "stage": "Submitted",
+          "count": 0
+        }
+      ],
+      "byTldType": [
+        {
+          "tldType": "Brand",
+          "count": 334
+        },
+        {
+          "tldType": "Community",
+          "count": 16
+        },
+        {
+          "tldType": "Geo (Self-Designated)",
+          "count": 15
+        },
+        {
+          "tldType": "Geo (String Review Confirmed)",
+          "count": 0
+        },
+        {
+          "tldType": "IDN",
+          "count": 22
+        }
+      ]
+    },
+    "contentionSets": {
+      "totalNumOfContentionSets": 0,
+      "byStatus": [
+        {
+          "status": "Active",
+          "count": 0
+        },
+        {
+          "status": "On Hold",
+          "count": 0
+        },
+        {
+          "status": "Resolved",
+          "count": 0
+        }
+      ]
+    },
+    "objections": {
+      "totalNumOfObjections": 0,
+      "objectionsByStatus": [
+        {
+          "status": "Active",
+          "count": 0
+        },
+        {
+          "status": "On Hold",
+          "count": 0
+        },
+        {
+          "status": "Resolved",
+          "count": 0
+        }
+      ],
+      "objectionsByGround": [
+        {
+          "ground": "Community",
+          "count": 0
+        },
+        {
+          "ground": "Legal Rights",
+          "count": 0
+        },
+        {
+          "ground": "Limited Public Interest",
+          "count": 0
+        },
+        {
+          "ground": "String Confusion",
+          "count": 0
+        }
+      ],
+      "objectionsByPanelDetermination": [
+        {
+          "panelDetermination": "Applicant Prevailed",
+          "count": 0
+        },
+        {
+          "panelDetermination": "Application Can Only Proceed with Modifications",
+          "count": 0
+        },
+        {
+          "panelDetermination": "Objection Dismissed on Procedural Grounds",
+          "count": 0
+        },
+        {
+          "panelDetermination": "Objection Withdrawn",
+          "count": 0
+        },
+        {
+          "panelDetermination": "Objector Prevailed (Panel Determination)",
+          "count": 0
+        },
+        {
+          "panelDetermination": "Objector Prevailed (Procedural Determination)",
+          "count": 0
+        }
+      ],
+      "totalNumOfAppeals": 0,
+      "appealsByStatus": [
+        {
+          "status": "Active",
+          "count": 0
+        },
+        {
+          "status": "On Hold",
+          "count": 0
+        },
+        {
+          "status": "Resolved",
+          "count": 0
+        }
+      ],
+      "appealsByPanelDetermination": [
+        {
+          "panelDetermination": "Appeal Dismissed on Procedural Grounds",
+          "count": 0
+        },
+        {
+          "panelDetermination": "Appeal Filed",
+          "count": 0
+        },
+        {
+          "panelDetermination": "Appeal Withdrawn",
+          "count": 0
+        },
+        {
+          "panelDetermination": "Appellant Prevailed",
+          "count": 0
+        },
+        {
+          "panelDetermination": "Respondent Prevailed",
+          "count": 0
+        }
+      ]
+    }
+  },
+  "lugano": {
+    "summary": {
+      "applicationHumanReadableId": "CDL2651T-T31516",
+      "applicationDetails": {
+        "applicationHumanReadableId": "CDL2651T-T31516",
+        "applicationType": "New gTLD",
+        "primaryString": {
+          "aLabel": "lugano",
+          "uLabel": ""
+        },
+        "tldVariants": [],
+        "originalTldVariants": [],
+        "tldTypes": [
+          "Geo (Self-Designated)"
+        ],
+        "priorityNumber": -1,
+        "applicationStatus": "Active",
+        "processingStage": "String Evaluation Processing",
+        "commentPeriod": {
+          "startDate": "2026-11-17T00:00:00.000Z",
+          "endDate": "2027-03-16T23:59:59.000Z"
+        },
+        "hasClarifyingQuestions": false,
+        "hasChangeRequests": true,
+        "hasObjections": false,
+        "lastPublishedAt": "2026-11-30T23:30:08.918Z"
+      },
+      "applicantDetails": {
+        "applicationHumanReadableId": "CDL2651T-T31516",
+        "organizationName": "Città di Lugano",
+        "organizationCountryCode": "CH",
+        "icannRegion": "EUR",
+        "organizationWebsite": "https://lugano.ch"
+      },
+      "labels": {
+        "applicationHumanReadableId": "CDL2651T-T31516",
+        "labels": [
+          "Change Request",
+          "Open Comment Period"
+        ]
+      }
+    },
+    "changeRequests": {
+      "applicationHumanReadableId": "CDL2651T-T31516",
+      "applicationDetails": {
+        "applicationHumanReadableId": "CDL2651T-T31516",
+        "applicationType": "New gTLD",
+        "primaryString": {
+          "aLabel": "lugano",
+          "uLabel": ""
+        },
+        "tldVariants": [],
+        "originalTldVariants": [],
+        "tldTypes": [
+          "Geo (Self-Designated)"
+        ],
+        "priorityNumber": -1,
+        "applicationStatus": "Active",
+        "processingStage": "String Evaluation Processing",
+        "commentPeriod": {
+          "startDate": "2026-11-17T00:00:00.000Z",
+          "endDate": "2027-03-16T23:59:59.000Z"
+        },
+        "hasClarifyingQuestions": false,
+        "hasChangeRequests": true,
+        "hasObjections": false,
+        "lastPublishedAt": "2026-11-30T23:30:08.918Z"
+      },
+      "changeRequests": {
+        "applicationHumanReadableId": "CDL2651T-T31516",
+        "crs": []
+      }
+    },
+    "exportRow": {
+      "Priority": "",
+      "Primary String": "lugano",
+      "Primary String Unicode Label": "",
+      "TLD Variants": "",
+      "TLD Type: Brand": "FALSE",
+      "TLD Type: Community": "FALSE",
+      "TLD Type: Geo (Self-Designated)": "TRUE",
+      "TLD Type: Geo (String Review Confirmed)": "FALSE",
+      "TLD Type: IDN": "FALSE",
+      "Application ID": "CDL2651T-T31516",
+      "Applicant Name": "Città di Lugano",
+      "Application Type": "New gTLD",
+      "Application Status": "Active",
+      "Application Processing Stage": "String Evaluation Processing",
+      "Label: GAC Early Warning": "FALSE",
+      "Label: GAC Advice": "FALSE",
+      "Label: High Risk String": "FALSE",
+      "Label: Objection": "FALSE",
+      "Label: Safeguard": "FALSE",
+      "Label: In Contention": "FALSE",
+      "Label: Clarifying Questions": "FALSE",
+      "Label: Change Request": "TRUE",
+      "Label: Open Comment Period": "TRUE",
+      "Label: Comments": "FALSE",
+      "Label: RVC": "FALSE",
+      "Label: Applicant Support": "FALSE",
+      "Label: Variant Only (Existing TLD)": "FALSE",
+      "Label: Variant Included": "FALSE",
+      "Label: CoC Exemption": "FALSE",
+      "Label: Reserved Name": "FALSE",
+      "Label: CPE": "FALSE",
+      "Label: Singular/Plural": "FALSE",
+      "Location": "CH",
+      "Region": "EUR"
+    }
+  },
+  "root": {
+    "header": "# Version 2026122400, Last Updated Thu Dec 24 07:07:01 2026 UTC",
+    "count": 1435,
+    "previousObservation": "2026-11-17",
+    "removed": [
+      "xihuan"
+    ],
+    "added": []
+  },
+  "singularPlural": {
+    "source": "https://icann-community.atlassian.net/wiki/spaces/26R/pages/1360363550/Singular%2BPlural%2BNotifications",
+    "sourceUpdatedOn": "2026-12-17",
+    "observedOn": "2026-12-24",
+    "pairs": [
+      {
+        "strings": [
+          "product",
+          "products"
+        ],
+        "notificationIds": [
+          "SP20261121"
+        ],
+        "status": "pending-evaluation"
+      },
+      {
+        "strings": [
+          "industry",
+          "industries"
+        ],
+        "notificationIds": [
+          "SP20261121-1"
+        ],
+        "status": "withdrawn"
+      },
+      {
+        "strings": [
+          "advisor",
+          "advisors"
+        ],
+        "notificationIds": [
+          "SP20261123"
+        ],
+        "status": "pending-evaluation"
+      },
+      {
+        "strings": [
+          "lab",
+          "labs"
+        ],
+        "notificationIds": [
+          "SP20261123-1"
+        ],
+        "status": "pending-evaluation"
+      },
+      {
+        "strings": [
+          "glass",
+          "glasses"
+        ],
+        "notificationIds": [
+          "SP20261201",
+          "SP20261216-3"
+        ],
+        "status": "pending-evaluation"
+      },
+      {
+        "strings": [
+          "link",
+          "links"
+        ],
+        "notificationIds": [
+          "SP20261216",
+          "SP20261217-3"
+        ],
+        "status": "pending-evaluation"
+      },
+      {
+        "strings": [
+          "cam",
+          "cams"
+        ],
+        "notificationIds": [
+          "SP20261216-1"
+        ],
+        "status": "pending-evaluation"
+      },
+      {
+        "strings": [
+          "map",
+          "maps"
+        ],
+        "notificationIds": [
+          "SP20261216-4",
+          "SP20261217-2"
+        ],
+        "status": "pending-evaluation"
+      },
+      {
+        "strings": [
+          "good",
+          "goods"
+        ],
+        "notificationIds": [
+          "SP20261216-2",
+          "SP20261217"
+        ],
+        "status": "pending-evaluation"
+      },
+      {
+        "strings": [
+          "file",
+          "files"
+        ],
+        "notificationIds": [
+          "SP20261217-1"
+        ],
+        "status": "pending-evaluation"
+      }
+    ]
+  },
+  "earlyWarnings": {
+    "source": "https://icann-community.atlassian.net/wiki/spaces/26R/pages/1248460811/GAC%2BMember%2BEarly%2BWarnings",
+    "observedOn": "2026-12-24",
+    "records": [
+      {
+        "string": "oss",
+        "applicationId": "DPL2578-T69962",
+        "date": "2026-12-15",
+        "member": "Netherlands"
+      },
+      {
+        "string": "inn",
+        "applicationId": "XL2625T-T91340",
+        "date": "2026-12-18",
+        "member": "India"
+      }
+    ]
+  },
+  "nameCollision": {
+    "date": "2026-12-21",
+    "provider": "Interisle Consulting Group",
+    "source": "https://www.icann.org/en/announcements/details/icann-announces-2026-round-name-collision-initial-assessment-provider-21-12-2026-en"
+  },
+  "registryTermination": {
+    "string": "xihuan",
+    "revoked": "2026-11-11",
+    "agreementTerminated": "2026-12-09",
+    "source": "https://www.icann.org/en/contracted-parties/registry-operators/services/registry-agreement-termination-service"
+  },
+  "webStartup": {
+    "sunriseStart": "2026-12-10",
+    "sunriseEnd": "2027-01-11",
+    "claimsStart": "2027-04-06",
+    "source": "https://newgtlds.icann.org/en/program-status/sunrise-claims-periods"
+  }
+}

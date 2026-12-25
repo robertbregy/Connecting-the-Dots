@@ -15,7 +15,10 @@ import json
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://robertbregy.github.io/Connecting-the-Dots/"
 LANGS = ("en", "it", "de", "fr")
-PRIMARY_PREFIXES = ("https://www.icann.org/", "https://newgtldprogram.icann.org/", "https://newgtldprogram-aps.icann.org/", "https://www.lugano.ch/")
+PRIMARY_PREFIXES = (
+    "https://icann-community.atlassian.net/wiki/spaces/26R/",
+    "https://data.iana.org/TLD/tlds-alpha-by-domain.txt",
+    "https://newgtlds.icann.org/en/program-status/sunrise-claims-periods","https://www.icann.org/", "https://newgtldprogram.icann.org/", "https://newgtldprogram-aps.icann.org/", "https://www.lugano.ch/")
 STATUS = {
     "observed": "insideStateObserved",
     "current": "insideStateCurrent",

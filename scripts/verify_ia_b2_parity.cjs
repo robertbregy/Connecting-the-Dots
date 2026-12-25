@@ -163,7 +163,10 @@ function checkedOperationalLinks(review,source){
  if(!declared.length)return [];
  const approved={from:'https://newgtldprogram-aps.icann.org/aps/applications/export/csv',
   to:'https://newgtldprogram-aps.icann.org/applications',rationaleIds:['UX99']};
- assert.deepEqual(declared,[approved],'Only the reviewed unavailable APS export URL may be replaced');
+ const zenodo={from:'https://help.zenodo.org/docs/github/',to:'https://help.zenodo.org/docs/vcs/',rationaleIds:['LINK085']};
+ const expected=review.publicationVersion==='0.8.5'?[approved,zenodo]:[approved];
+ assert.deepEqual(declared,expected,'Only the reviewed unavailable operational URLs may be replaced');
+ if(review.publicationVersion==='0.8.5'){assert.ok(review.rationales.LINK085);assert.equal(source.split('href="'+zenodo.to+'"').length,2,'Exactly one updated Zenodo help link');assert.ok(!source.includes('href="'+zenodo.from+'"'),'Retired help link remains');}
  assert.ok(review.rationales?.UX99?.trim(),'Operational APS link needs an explicit review rationale');
   // A/B and Pages run this guard directly from a checkout, without npm packages.
   // Pin the exact reviewed native panel, including the source-link container,
@@ -195,7 +198,7 @@ function checkedOperationalLinks(review,source){
   if(review.publicationVersion==='0.8.3'){
    for(const [current] of [metricTransitions[2],metricTransitions[4]])assert.equal(panel.split(current).length,2,'27 November Atlas metric missing or duplicated: '+current);
   }
-  if(review.publicationVersion==='0.8.4'){
+  if(['0.8.4','0.8.5'].includes(review.publicationVersion)){
    for(const [current] of [metricTransitions[5],metricTransitions[6]])assert.equal(panel.split(current).length,2,'4 December Atlas metric missing or duplicated: '+current);
   }
   let protectedPanel=panel;

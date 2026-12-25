@@ -1,7 +1,7 @@
 {
   "project": "Connecting the Dots",
-  "version": "0.8.4",
-  "release_date": "2026-12-04",
+  "version": "0.8.5",
+  "release_date": "2026-12-25",
   "publication_state": "string-confirmation",
   "rendering": "static-prerendered",
   "language_routes": {
@@ -11,7 +11,7 @@
     "fr": "fr/"
   },
   "as_of": "2026-10-10",
-  "technical_as_of": "2026-12-04",
+  "technical_as_of": "2026-12-24",
   "temporal_coverage": "1984/2026",
   "reveal_day": "2026-10-07T18:00:00Z",
   "string_confirmation_day": "2026-11-17",
@@ -345,9 +345,15 @@
     "fullIndividualApplicationDossiersLocallyArchived": false
   },
   "iana_evidence_archive": "evidence/iana-snapshot-2026-10-04.json.gz",
+  "latest_dated_observation": {
+    "path": "round_2026_followup_20261224.json",
+    "observedOn": "2026-12-24",
+    "sha256": "47f4d9eab074c0b19dd0b7b6aa429314aefc12be6981068344852e38cf7026c0",
+    "analyticalAtlasObservedOn": "2026-12-04"
+  },
   "release_history": {
     "path": "release_history.json",
-    "sha256": "cc336327621528022f888c3f89f63c7a5fc6b99304a0775dd28a458504af44e2"
+    "sha256": "957945b4c634830542e784fe15edf4449202419c26c1c539d00b7cb0a55dade1"
   },
   "freeze": {
     "status": "reveal-day-snapshot",
@@ -362,28 +368,28 @@
     "assets": [
       {
         "repository_path": "data/site_bundle.js",
-        "bytes": 2478046,
-        "sha256": "be1f83809e0a8a246271b9fb172eb6297d56cf294f3d2777e51930c142b88876"
+        "bytes": 2478366,
+        "sha256": "9bac183e3d6b7dfd62e0ebd46fde6ed4bb46f1d731a8671cb5e1db59be2f3444"
       },
       {
         "repository_path": "data/i18n_en.js",
-        "bytes": 301327,
-        "sha256": "e4abe6deaa533d54aa8e573bdfcdf1e2477a5bb9b0a644ad4a8fb4e523640b2f"
+        "bytes": 304878,
+        "sha256": "b637494bac7bf0751a5c9480b1a4865f29004a89ee5fdb705aa615635b77cff7"
       },
       {
         "repository_path": "data/i18n_it.js",
-        "bytes": 317393,
-        "sha256": "dce32d19b1c5d739f45e59aa8e535973a33a0729562967cced8f553dc3d7db60"
+        "bytes": 321029,
+        "sha256": "b65d998263bc411b57e7dbb48adea1131c94617a8fe2f35b8de7294d52621b8f"
       },
       {
         "repository_path": "data/i18n_de.js",
-        "bytes": 321106,
-        "sha256": "1188b190be644d8875d0b825dc3006d375e4c1267108ac2027cf7befbf7d8b9f"
+        "bytes": 324930,
+        "sha256": "9501c242381eba18e21692529053ad07ee727c041e2c8c1c5345d121d606a0c9"
       },
       {
         "repository_path": "data/i18n_fr.js",
-        "bytes": 333207,
-        "sha256": "eb07edf1fb3e13b7483f3da3f1336df0b501af96730ef2d75d956d4e5a96ecbd"
+        "bytes": 337142,
+        "sha256": "a1aa080c375993dfafb711b3e95d7e8853ed8491da876a79f3d8f04b3de223b0"
       },
       {
         "repository_path": "data/applications_2026_strings_reveal.js",
@@ -443,42 +449,42 @@
       {
         "repository_path": "data/explorer_profiles_0.js",
         "bytes": 1089783,
-        "sha256": "9079c2684c866667a6eb6dfedb46a1382fdebf42a2fc5d0020e1a38d92ff97aa"
+        "sha256": "a40f3440fdf67582c5461aee09cc20a2c7d17ad8a675229ea93a78b9100a6c94"
       },
       {
         "repository_path": "data/explorer_profiles_1.js",
         "bytes": 904380,
-        "sha256": "5a22a9409a8dd59a44fea22a4ea72121a27adef314b4386200d11fc41bd259e0"
+        "sha256": "75505a42c997daf5e43b965f69d687ac9ae342ee012ffb1147311bb0b1617774"
       },
       {
         "repository_path": "data/explorer_profiles_2.js",
         "bytes": 1009405,
-        "sha256": "c643412e1a5fbf201c0489869c04363bdc0fa36efbfe990966ac2951beec08d6"
+        "sha256": "2ca655d96a82ab305092c1163ceb51d3d9964e47a2f69b917d9a45b58cd7ec9b"
       },
       {
         "repository_path": "data/explorer_profiles_3.js",
         "bytes": 934599,
-        "sha256": "9162cae1ea929005b6978886bdb895b0705011dba63d0bebe4aca49c0d2cea37"
+        "sha256": "dc5a60732897a9ce051bfb8bead406ef04009fe67c6529c97787edf1f5232d19"
       },
       {
         "repository_path": "data/explorer_profiles_4.js",
         "bytes": 970734,
-        "sha256": "953104124df6b3df1c0bdfe762bfdc59f03c8c9640ba657346c844e6cef4bce4"
+        "sha256": "5d039cf09e9c4a56182a49158109231f6ec45002c9d74b562c7ce3267991553d"
       },
       {
         "repository_path": "data/explorer_profiles_5.js",
         "bytes": 943440,
-        "sha256": "653bba161eb057b1c8068e81fab82e4059a9d2ab484f27a8fdc2901d0c26e403"
+        "sha256": "e4c3045d2e764afa7aa0c76dc93450b1a2528f2ab22cd24849d81f2694e1a417"
       },
       {
         "repository_path": "data/explorer_profiles_6.js",
         "bytes": 953641,
-        "sha256": "5387c79530bc847bc5ad7a95a38bd32994e9e8fed225041aa00718d59d03875b"
+        "sha256": "2578b7b17cdc10018e99a68615789a2f30585cff3c1d467cda52dac72df8a5e1"
       },
       {
         "repository_path": "data/explorer_profiles_7.js",
         "bytes": 936010,
-        "sha256": "6b813b78956bc8f8bef1a3d6df5fbb98eaa678e5b3af9ac8064144ec614ebc69"
+        "sha256": "b7f48751de241c39be262e1434095b313ef91ac4bc50893234ee3b0b52e55a71"
       }
     ]
   },
@@ -554,6 +560,12 @@
       "bytes": 671768,
       "records": 2783,
       "sha256": "70bbb7ca7fb9c4316ef2b99c92f0e93c32f90a409a2e5ab8fec8180786d97282"
+    },
+    {
+      "path": "applications_2026_aps_followup_20261224.csv",
+      "bytes": 671651,
+      "records": 2783,
+      "sha256": "6050a43ac5ae06028f21c9ec3b9cd74f6b814984d497a2fc2c6beeffa694b732"
     },
     {
       "path": "applications_2026_aps_official_listing.csv",

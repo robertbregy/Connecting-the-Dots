@@ -1,4 +1,4 @@
-<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/economics/fr/round-2026/ | Site edition: 0.8.4 | Language: fr -->
+<!-- Canonical: https://robertbregy.github.io/Connecting-the-Dots/economics/fr/round-2026/ | Site edition: 0.8.5 | Language: fr -->
 
 Analyse économique
 
@@ -365,6 +365,6 @@ ICANN prévoit de communiquer début 2027 des précisions sur le calendrier du P
 
 [Communiqué ICANN · 3 décembre 2026](https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en)
 
-**Par Robert Bregy** · Édition du site 0.8.4 · 4 décembre 2026
+**Par Robert Bregy** · Édition du site 0.8.5 · 25 décembre 2026
 
 Les dates d’observation figurent à côté des preuves. Cette édition du site ne signifie pas que toutes les sources ont été vérifiées à nouveau à cette date.
